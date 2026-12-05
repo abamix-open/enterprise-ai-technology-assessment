@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:abamix:assessment-catalogue:1.0.0:radar-entry",
+  "title": "Public radar-entry contract v1.0.0",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+$"
+    },
+    "assessment_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+$"
+    },
+    "tool_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+$"
+    },
+    "category_id": {
+      "type": "string",
+      "pattern": "^D[0-9]{2,}$"
+    },
+    "ring": {
+      "enum": [
+        "Adopt",
+        "Trial",
+        "Assess",
+        "Hold"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "review_trigger": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_review": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "id",
+    "assessment_id",
+    "tool_id",
+    "category_id",
+    "ring",
+    "date",
+    "rationale",
+    "confidence",
+    "blockers",
+    "review_trigger",
+    "next_review"
+  ],
+  "additionalProperties": false
+}

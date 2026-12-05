@@ -1,0 +1,17 @@
+{
+  "id": "RAD-AI-021-20261205-01",
+  "assessment_id": "AS-AI-021-20261205-01",
+  "tool_id": "AI-021",
+  "category_id": "D03",
+  "ring": "Assess",
+  "date": "2026-12-05",
+  "rationale": "Documented OTLP ingestion, trace inspection and offline evaluation support further investigation. Deployment-specific assurance and feasibility are unverified.",
+  "confidence": "medium",
+  "blockers": [
+    "Confirm build and current security status.",
+    "Verify the deployment’s identity, data access, egress and retention boundaries.",
+    "Assign operating ownership and agree workload, exit criteria and rollback."
+  ],
+  "review_trigger": "Review earlier upon control or workload evidence, a material release or security advisory, or a change to data, provider or use-case scope.",
+  "next_review": "2027-01-15"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "PUB-AI-021-20261205-01",
+  "date": "2026-12-05",
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.0.0",
+  "methodology_version": "1.0.0",
+  "files": [
+    {
+      "path": "assessments/individual/AI-021/2026-12-05/1/assessment.json",
+      "sha256": "6c859ce2890f9e8b1671ec30f9aa3018248979e1b0e43e96155a582fcfe6ca4a"
+    },
+    {
+      "path": "assessments/individual/AI-021/2026-12-05/1/evidence.json",
+      "sha256": "7fbbca6be6f60ae7ea931ec637ee9e6c8efef95c523e2c60aa7f3b0f18621390"
+    },
+    {
+      "path": "assessments/individual/AI-021/2026-12-05/1/report.md",
+      "sha256": "44d7244e3b553d362d448429fe2fb04cd4866075858973c57522cab2ddfd2162"
+    },
+    {
+      "path": "assessments/individual/AI-021/2026-12-05/1/review-summary.md",
+      "sha256": "ab29e2fe451490f4a571789cfd7b3b5a6eec7404219177cd777009e70929b38d"
+    },
+    {
+      "path": "catalogue/index.json",
+      "sha256": "f99108dcb7b0d82ec3c316d1f4aa549cfcf7f616ace3b3daf24b3e2fecbda5b0"
+    },
+    {
+      "path": "catalogue/tools/AI-021.json",
+      "sha256": "8f2480a8ada89f642c1e34a5f10644f7bebf0da2914978542271a4943730ea96"
+    },
+    {
+      "path": "radar/AI-021-20261205-01.json",
+      "sha256": "1d3e1f63be7b29aaae3fd16b7161112b86639f85f9924362f38afb6948f78a7d"
+    }
+  ],
+  "review_summary": "Owner approved the structured projection for local catalogue integration. Narrative and source register match the previously published assessment v1.0.",
+  "approval_reference": "Owner approval of AI-021 for local integration on 2026-12-05. External release requires separate authorization."
+}

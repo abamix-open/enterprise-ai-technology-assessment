@@ -1,0 +1,241 @@
+{
+  "taxonomy": {
+    "version": "1.0.0",
+    "stage": "candidate",
+    "domains": [
+      {
+        "id": "D01",
+        "name": "Enterprise AI and multi-model platforms",
+        "includes": "Enterprise AI workspaces spanning models",
+        "excludes": "Single-purpose applications"
+      },
+      {
+        "id": "D02",
+        "name": "AI agents and orchestration",
+        "includes": "Agent development and task orchestration",
+        "excludes": "General process mining"
+      },
+      {
+        "id": "D03",
+        "name": "LLM infrastructure, MLOps and observability",
+        "includes": "Model serving, evaluation infrastructure and telemetry",
+        "excludes": "Software coding assistants"
+      },
+      {
+        "id": "D04",
+        "name": "RAG, search and knowledge engineering",
+        "includes": "Retrieval, search and grounding",
+        "excludes": "Industry-specific extraction workflows"
+      },
+      {
+        "id": "D05",
+        "name": "Software development and integration",
+        "includes": "Developer tooling and application integration",
+        "excludes": "Model operations"
+      },
+      {
+        "id": "D06",
+        "name": "Process automation and mining",
+        "includes": "Business workflows and process discovery",
+        "excludes": "Agent-specific orchestration"
+      },
+      {
+        "id": "D07",
+        "name": "Conversational AI, communication and meetings",
+        "includes": "Conversation and meeting workflows",
+        "excludes": "Standalone media generation"
+      },
+      {
+        "id": "D08",
+        "name": "Image, video and voice generation",
+        "includes": "Media synthesis and editing",
+        "excludes": "Presentation authoring"
+      },
+      {
+        "id": "D09",
+        "name": "Content generation and marketing",
+        "includes": "Editorial and campaign workflows",
+        "excludes": "Standalone media engines"
+      },
+      {
+        "id": "D10",
+        "name": "Presentations and pitch decks",
+        "includes": "Slide-based communication",
+        "excludes": "General editorial platforms"
+      },
+      {
+        "id": "D11",
+        "name": "Cybersecurity and governance",
+        "includes": "Security, governance and assurance",
+        "excludes": "General telemetry"
+      },
+      {
+        "id": "D12",
+        "name": "Industry applications and document intelligence",
+        "includes": "Vertical applications and document extraction",
+        "excludes": "General search infrastructure"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "id": "TOOL-001",
+      "name": "Synthetic example tool",
+      "vendor": "Synthetic supplier",
+      "url": "https://example.org/product",
+      "url_status": "unverified",
+      "url_checked_on": null,
+      "aliases": [],
+      "category_ids": [
+        "D03"
+      ],
+      "lifecycle": "unknown"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "AS-001",
+      "tool_id": "TOOL-001",
+      "version": "1.0.0",
+      "schema_version": "1.0.0",
+      "methodology_version": "1.0.0",
+      "taxonomy_version": "1.0.0",
+      "edition": "Example",
+      "product_version": "1.0",
+      "deployment": "Synthetic local deployment",
+      "geography": "Illustrative region",
+      "scenario": "Example workflow",
+      "date": "2026-12-05",
+      "sections": {
+        "general_information": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "business_value": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "capabilities": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "swot": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "maturity": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "production_readiness": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "security_privacy": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "responsible_ai": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        },
+        "technology_radar": {
+          "text": "Synthetic narrative",
+          "evidence_ids": [
+            "EV-001"
+          ]
+        }
+      },
+      "limitations": [
+        "No operating evidence"
+      ],
+      "confidence": "low",
+      "recommendation": "Assess",
+      "decision_basis": "Synthetic material evidence gap",
+      "criterion_ids": [
+        "CR-001"
+      ],
+      "evidence_ids": [
+        "EV-001"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-001",
+      "issuer": "Synthetic issuer",
+      "title": "Synthetic test input",
+      "url": "https://example.org/evidence",
+      "version_or_date": "1.0",
+      "access_date": "2026-12-05",
+      "grade": "G3",
+      "independence": "Synthetic example",
+      "claims": [
+        "Fixture exercises evidence references"
+      ],
+      "limitations": "No product evidence"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "CR-001",
+      "assessment_id": "AS-001",
+      "value": "Reliability",
+      "indicator": "Accepted cases",
+      "unit": "percent",
+      "threshold": "Unapproved",
+      "observation": "No results",
+      "status": "unknown",
+      "confidence": "low",
+      "evidence_ids": []
+    }
+  ],
+  "radar": [
+    {
+      "id": "RAD-001",
+      "assessment_id": "AS-001",
+      "tool_id": "TOOL-001",
+      "category_id": "D03",
+      "ring": "Assess",
+      "date": "2026-12-05",
+      "rationale": "Synthetic evidence gap",
+      "confidence": "low",
+      "blockers": [],
+      "review_trigger": "Exercise completed",
+      "next_review": "2027-01-15"
+    }
+  ],
+  "manifests": [
+    {
+      "id": "PUB-001",
+      "date": "2026-12-05",
+      "schema_version": "1.0.0",
+      "taxonomy_version": "1.0.0",
+      "methodology_version": "1.0.0",
+      "files": [
+        {
+          "path": "assessments/individual/TOOL-001/2026-12-05/1/report.md",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "review_summary": "Synthetic manifest for schema validation only",
+      "approval_reference": "Synthetic example"
+    }
+  ]
+}

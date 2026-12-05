@@ -1,0 +1,78 @@
+{
+  "version": "1.0.0",
+  "stage": "candidate",
+  "domains": [
+    {
+      "id": "D01",
+      "name": "Enterprise AI and multi-model platforms",
+      "includes": "Enterprise AI workspaces spanning models",
+      "excludes": "Single-purpose applications"
+    },
+    {
+      "id": "D02",
+      "name": "AI agents and orchestration",
+      "includes": "Agent development and task orchestration",
+      "excludes": "General process mining"
+    },
+    {
+      "id": "D03",
+      "name": "LLM infrastructure, MLOps and observability",
+      "includes": "Model serving, evaluation infrastructure and telemetry",
+      "excludes": "Software coding assistants"
+    },
+    {
+      "id": "D04",
+      "name": "RAG, search and knowledge engineering",
+      "includes": "Retrieval, search and grounding",
+      "excludes": "Industry-specific extraction workflows"
+    },
+    {
+      "id": "D05",
+      "name": "Software development and integration",
+      "includes": "Developer tooling and application integration",
+      "excludes": "Model operations"
+    },
+    {
+      "id": "D06",
+      "name": "Process automation and mining",
+      "includes": "Business workflows and process discovery",
+      "excludes": "Agent-specific orchestration"
+    },
+    {
+      "id": "D07",
+      "name": "Conversational AI, communication and meetings",
+      "includes": "Conversation and meeting workflows",
+      "excludes": "Standalone media generation"
+    },
+    {
+      "id": "D08",
+      "name": "Image, video and voice generation",
+      "includes": "Media synthesis and editing",
+      "excludes": "Presentation authoring"
+    },
+    {
+      "id": "D09",
+      "name": "Content generation and marketing",
+      "includes": "Editorial and campaign workflows",
+      "excludes": "Standalone media engines"
+    },
+    {
+      "id": "D10",
+      "name": "Presentations and pitch decks",
+      "includes": "Slide-based communication",
+      "excludes": "General editorial platforms"
+    },
+    {
+      "id": "D11",
+      "name": "Cybersecurity and governance",
+      "includes": "Security, governance and assurance",
+      "excludes": "General telemetry"
+    },
+    {
+      "id": "D12",
+      "name": "Industry applications and document intelligence",
+      "includes": "Vertical applications and document extraction",
+      "excludes": "General search infrastructure"
+    }
+  ]
+}

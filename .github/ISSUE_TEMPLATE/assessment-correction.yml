@@ -1,0 +1,20 @@
+name: Assessment correction
+description: Propose a public catalogue change
+body:
+  - type: markdown
+    attributes:
+      value: Submit public-safe information only. Exclude credentials, client information, personal data and confidential evidence.
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Identify the report version, exact claim and proposed correction.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: Include direct links and applicable dates or versions.
+    validations:
+      required: true

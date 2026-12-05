@@ -1,0 +1,142 @@
+[
+  {
+    "id": "S-01",
+    "issuer": "Arize AI and contributors",
+    "title": "Phoenix source repository and README",
+    "url": "https://github.com/arize-ai/phoenix",
+    "version_or_date": "rolling",
+    "access_date": "2026-12-05",
+    "grade": "G3",
+    "independence": "project",
+    "claims": [
+      "Identity, features, deployment, packages and integrations."
+    ],
+    "limitations": "Rolling descriptions require version confirmation."
+  },
+  {
+    "id": "S-02",
+    "issuer": "Arize AI",
+    "title": "Phoenix releases",
+    "url": "https://github.com/arize-ai/phoenix/releases",
+    "version_or_date": "v22.0.0 and v22.0.1, 2026-11-20/21",
+    "access_date": "2026-12-05",
+    "grade": "G1",
+    "independence": "project primary release record",
+    "claims": [
+      "Version, dates, migration notice and fix."
+    ],
+    "limitations": "Release history gives no reliability or support guarantee."
+  },
+  {
+    "id": "S-03",
+    "issuer": "Arize AI",
+    "title": "Elastic License 2.0 at the assessed tag",
+    "url": "https://github.com/Arize-ai/phoenix/blob/arize-phoenix-v22.0.1/LICENSE",
+    "version_or_date": "v22.0.1",
+    "access_date": "2026-12-05",
+    "grade": "G1",
+    "independence": "project primary license",
+    "claims": [
+      "Server license grant and restrictions."
+    ],
+    "limitations": "Component terms and specific operating models need review."
+  },
+  {
+    "id": "S-04",
+    "issuer": "Arize AI",
+    "title": "Self-hosting",
+    "url": "https://arize.com/docs/phoenix/self-hosting",
+    "version_or_date": "rolling",
+    "access_date": "2026-12-05",
+    "grade": "G3",
+    "independence": "vendor",
+    "claims": [
+      "Deployment, documented fee model and configuration areas."
+    ],
+    "limitations": "No independent operational evidence."
+  },
+  {
+    "id": "S-05",
+    "issuer": "Arize AI",
+    "title": "Configuration overview",
+    "url": "https://arize.com/docs/phoenix/self-hosting/configuration",
+    "version_or_date": "rolling",
+    "access_date": "2026-12-05",
+    "grade": "G3",
+    "independence": "vendor",
+    "claims": [
+      "Database, client endpoints, retention, metrics, telemetry, optional endpoints and integrations."
+    ],
+    "limitations": "Confirm exact version and defaults."
+  },
+  {
+    "id": "S-06",
+    "issuer": "OpenTelemetry project",
+    "title": "OTLP specification",
+    "url": "https://opentelemetry.io/docs/specs/otlp/",
+    "version_or_date": "v1.12.0 as accessed",
+    "access_date": "2026-12-05",
+    "grade": "G1",
+    "independence": "independent protocol record",
+    "claims": [
+      "Trace transport specification."
+    ],
+    "limitations": "No Phoenix compatibility or loss guarantee for the proposed stack."
+  },
+  {
+    "id": "S-07",
+    "issuer": "Zheng et al.",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "url": "https://arxiv.org/abs/2306.05685",
+    "version_or_date": "v4, 2023-12-24",
+    "access_date": "2026-12-05",
+    "grade": "G2",
+    "independence": "independent empirical research",
+    "claims": [
+      "Judge bias and limitations in studied tasks."
+    ],
+    "limitations": "No inference of Phoenix-specific performance."
+  },
+  {
+    "id": "S-08",
+    "issuer": "European Union",
+    "title": "Regulation (EU) 2016/679",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+    "version_or_date": "original act, 2016",
+    "access_date": "2026-12-05",
+    "grade": "G1",
+    "independence": "independent primary law",
+    "claims": [
+      "Relevant questions under Arts."
+    ],
+    "limitations": "5, 6, 28, 32, 35 and Chapter V. Applicability depends on actual processing."
+  },
+  {
+    "id": "S-09",
+    "issuer": "European Union",
+    "title": "Regulation (EU) 2024/1689",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+    "version_or_date": "original act, 2024",
+    "access_date": "2026-12-05",
+    "grade": "G1",
+    "independence": "independent primary law",
+    "claims": [
+      "Intended-purpose and classification context."
+    ],
+    "limitations": "No applicability or timing determination for this scenario."
+  },
+  {
+    "id": "S-10",
+    "issuer": "Arize AI",
+    "title": "Self-hosting architecture",
+    "url": "https://arize.com/docs/phoenix/self-hosting/architecture",
+    "version_or_date": "rolling",
+    "access_date": "2026-12-05",
+    "grade": "G3",
+    "independence": "vendor",
+    "claims": [
+      "Storage, scaling and tenancy guidance."
+    ],
+    "limitations": "No local load or isolation evidence."
+  }
+]

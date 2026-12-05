@@ -1,0 +1,110 @@
+{
+  "id": "AS-AI-021-20261205-01",
+  "tool_id": "AI-021",
+  "version": "1.0.0",
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.0.0",
+  "methodology_version": "1.0.0",
+  "edition": "Self-hosted Phoenix",
+  "product_version": "22.0.1",
+  "deployment": "Customer-operated containers with PostgreSQL in an assumed EU environment",
+  "geography": "Germany / EU, assumed",
+  "scenario": "One internal pre-production retrieval-augmented generation application, with one operating team and a proposed synthetic-data trial",
+  "date": "2026-12-05",
+  "sections": {
+    "general_information": {
+      "text": "| Field | Finding |\n|---|---|\n| Product and ownership | Arize Phoenix, developed by Arize AI with project contributors. Official documentation is [Phoenix documentation](https://arize.com/docs/phoenix/). Category: platforms and infrastructure, specifically LLM observability and evaluation. [S-01] |\n| Edition and version | Self-hosted Phoenix server v22.0.1, published 2026-11-21 in the inspected release record. This is the assessed reference release. Confirm artifact digest, dependencies and current advisories before a trial. [S-02] |\n| Deployment and availability | Publicly distributed release. Arize documents local CLI, containers and Kubernetes/Helm. Assessed configuration is customer-operated containers with PostgreSQL in an EU environment assumed for the scenario. Capacity, exact hosting region and vendor support coverage there are unknown. Arize AX is outside scope. [S-01–S-04] |\n| Licensing | The tagged server uses Elastic License 2.0. Arize documents zero software license fees for internal self-hosting as accessed 2026-12-05. ELv2 restricts providing third parties hosted or managed access to a substantial set of features. Procurement should check the actual operating model and separately pinned component licenses. [S-03–S-04] |",
+      "evidence_ids": [
+        "S-01",
+        "S-02",
+        "S-03",
+        "S-04"
+      ]
+    },
+    "business_value": {
+      "text": "Assumed baseline: application logs and existing telemetry, plus manual review of representative RAG responses. Baseline adequacy, task volume and troubleshooting time are unknown. The value hypothesis is faster diagnosis of retrieval and generation failures and more repeatable regression review. The benefit depends on trace completeness, realistic labelled cases, staff adoption, and a rubric that reviewers can apply consistently. Measure task time and diagnostic accuracy together. No financial or productivity outcome was measured.\n\n| Option | Trade-off and decision condition |\n|---|---|\n| Retain baseline | Avoids an additional service and associated data copies. Prefer it if existing telemetry and review already meet approved goals. |\n| Assess Phoenix | A dedicated trace and evaluation workflow may reduce manual correlation. It adds infrastructure, retention and access obligations. Move to a trial only after the conditions in section 9 are met. |\n| Defer | Appropriate if the application has too little evaluation volume, no accountable operator, or insufficient capacity to address evidence gaps. |\n\nBusiness owners own the value threshold. Architecture owns instrumentation fit, Operations owns uptime and recovery, Data/AI owns rubric quality, Security and Privacy own controls, and Procurement/Finance owns license and cost review. Affected users include engineers using the interface and staff whose interactions could appear in future traces. A material conflict is diagnostic detail versus data minimization. Keep payload capture to the minimum approved fields and have Security/Privacy and the workflow owner adjudicate any request to expand it.",
+      "evidence_ids": []
+    },
+    "capabilities": {
+      "text": "Documented capability describes public product evidence. Vendor documentation is rolling except where tagged, so confirm the exact pinned image and client/provider combination before relying on any feature.\n\n| Capability | Evidence and availability | Scenario limits |\n|---|---|---|\n| Trace ingestion and inspection | Publicly documented OpenTelemetry/OpenInference tracing with OTLP endpoints and trace visualization. [S-01, S-05–S-06] | Test HTTP/protobuf or gRPC end to end through the approved ingress. Framework/version coverage, sampling, trace correlation and overhead are unverified. |\n| Offline evaluation | Vendor documents response and retrieval evaluations and an evaluator library. [S-01] | Pin evaluator version, rubric and model. This scope starts with human and deterministic checks. Any judge endpoint and data path require approval. |\n| Datasets and experiments | Vendor documents datasets and experiment runs for repeated evaluation. [S-01] | Verify import, export, annotations, provenance and deletion using the evaluated versions. |\n| Integration and deployment | Vendor documents API clients, container images, Helm, identity, trace retention and PostgreSQL. [S-01, S-04–S-05] | Local infrastructure, regional dependencies, identity mapping and exact API compatibility remain unverified. |\n| Preview and announced functionality | Rolling configuration documentation labels the remote MCP server beta. It is omitted from the scenario. No announced capability supports the decision. [S-05] | Verify availability and disable unused endpoints in the target version. |",
+      "evidence_ids": [
+        "S-01",
+        "S-04",
+        "S-05",
+        "S-06"
+      ]
+    },
+    "swot": {
+      "text": "| Factor | Evidence and implication |\n|---|---|\n| Strength | Documented OTLP ingestion, tracing and evaluation in one product make a bounded workflow plausible. Test whether the resulting trace explains the actual failure cases. [S-01, S-05–S-06] |\n| Weakness | Customer-operated storage and retention require platform effort and ownership. Evaluate upgrade, backup and recovery costs before expanding use. [S-04–S-05, S-10] |\n| Opportunity | Analyst hypothesis: pair trace inspection with a stable regression dataset to speed qualification of RAG changes. Require a timed baseline comparison and human labels before crediting savings. [S-01] |\n| Threat | Analyst judgment: detailed traces, derived datasets and optional provider calls can widen exposure. Judge bias can distort regression decisions. These risks constrain data capture and acceptance criteria. [S-01, S-05, S-07–S-08] |",
+      "evidence_ids": [
+        "S-01",
+        "S-04",
+        "S-05",
+        "S-06",
+        "S-07",
+        "S-08",
+        "S-10"
+      ]
+    },
+    "maturity": {
+      "text": "**Maturity 3/5, medium confidence**, applying the brief’s limited-scope anchor to the public distribution and documented tracing/evaluation workflow. The release record shows v22.0.0 on 2026-11-20 with a migration notice and v22.0.1 on 2026-11-21 with a server fix. Documented packages, integrations and deployment options support a deployable tool and an active maintenance signal. The record establishes neither local operating quality nor a guaranteed support window. [S-01–S-02, S-04]\n\n**Contextual production readiness U**, with high confidence that decision evidence is missing. Release provenance is available, while sustained load, recovery, security configuration and operational ownership remain unverified. Escalation SLA, security patch commitments, long-term support and a dated roadmap for desired controls are unknown. No roadmap dependency is assumed. The decision changes if required support or access segregation cannot be demonstrated.",
+      "evidence_ids": [
+        "S-01",
+        "S-02",
+        "S-04"
+      ]
+    },
+    "production_readiness": {
+      "text": "Proposed flow: instrumented RAG service → approved collector or authenticated Phoenix ingest → EU PostgreSQL → restricted analyst interface. Add an evaluation runner with explicit network and data boundaries. Arize documents PostgreSQL deployment and metrics configuration. OTLP reduces instrumentation coupling, while dataset, annotation and experiment portability need validation. [S-01, S-04–S-06, S-10]\n\nBefore production consideration, test normal and peak ingest, dropped spans, storage growth, query latency, application overhead, outage recovery and read/write authorization. Define throughput in spans/second, query latency in milliseconds, recovery target in hours, and recovery point in minutes with the platform owner. Version-pin the server, instrumentation and evaluator packages. Rehearse restoring a pre-upgrade snapshot in isolation, reverting exporters to the baseline, and exporting traces and evaluation artifacts before exit. A credible workload ceiling, availability objective and recovery evidence are currently unknown.\n\nCost model: annualized setup and integration plus compute, database, backups, networking, upgrades, security review, monitoring, training, operational support, evaluator usage and exit work. Track annual EUR and EUR per accepted diagnostic or evaluation task. Estimate low/base/high scenarios by varying trace volume, payload size, retention, evaluator calls and operator time; capacity and local unit costs are unknown, so no numerical TCO or savings estimate is supportable.",
+      "evidence_ids": [
+        "S-01",
+        "S-04",
+        "S-05",
+        "S-06",
+        "S-10"
+      ]
+    },
+    "security_privacy": {
+      "text": "| Area | Evidence and decision gap |\n|---|---|\n| Data and jurisdiction | Map span fields, prompts, outputs, retrieved text, identifiers, logs, backups, exports, reviewer access and optional provider traffic. EU hosting is an assumption. Verify actual primary and backup regions, support access, and any extra-EU path. [S-01, S-04–S-05, S-08] |\n| Retention and deletion | Rolling documentation describes configurable trace retention with an indefinite default when no period is configured. Verify v22.0.1 behavior and separately test deletion of dataset copies, exports, backups and other derived artifacts according to approved policy. [S-05] |\n| Access and audit | Documented authentication and roles support initial design. Verify per-project visibility and service credentials, authorization for export and delete, audit event coverage, attribution and protected log retention. Use one isolated team boundary until proven. [S-04–S-05, S-10] |\n| Encryption and egress | Verify TLS through ingress and database hops, encryption at rest and in backups, and credential custody. Documentation describes analytics and optional integrations. Verify telemetry state and deny-by-default egress in the actual deployment, including optional model or execution features. [S-04–S-05] |\n| Model training and contracts | No vendor-hosted evaluator is assumed. Training use, retention, processor roles, DPA terms and subprocessors for any future external provider are unknown. Before enabling one, obtain use-specific evidence of terms, processing geography and controls. [S-05, S-08] |\n| Lawful basis and IP | Before using personal or client data, the responsible organization should establish purpose and lawful basis, assess processor terms and transfers where relevant, and determine whether a DPIA is required. Confirm rights to collect, copy, retain and reuse prompts, documents and outputs. No compliance determination or AI Act classification is made. Assess the concrete application, intended purpose and operator role. [S-08–S-09] |",
+      "evidence_ids": [
+        "S-01",
+        "S-04",
+        "S-05",
+        "S-08",
+        "S-09",
+        "S-10"
+      ]
+    },
+    "responsible_ai": {
+      "text": "Intended use is engineering diagnosis and regression evaluation. Exclude individual employee scoring, automatic approval of consequential outputs and externally hosted scoring in the initial scope. If automated judges are later considered, evaluate errors by language, task and document type, and inspect disparities for relevant affected groups where appropriate. Research identifies position, verbosity and self-enhancement bias in LLM judges. It supplies a reason to test for these effects and provides no Phoenix-specific error estimate. [S-07]\n\nUse a human-labelled set, record disagreements, require human sign-off on release decisions, and test keyboard and screen-reader access for reviewers. Accessibility, consistency across affected groups, and rubric validity are unknown. Provide accessible review artifacts if interface access is inadequate. A synthetic set provides limited evidence about real users and may omit uncommon failure modes.",
+      "evidence_ids": [
+        "S-07"
+      ]
+    },
+    "technology_radar": {
+      "text": "**Platforms and infrastructure → Assess (medium confidence).** Public capability evidence supports further investigation. Material feasibility and assurance evidence is missing, and there is no confirmed product blocker for the scoped synthetic scenario. The proposed platform sponsor should assign Platform, Security/Privacy and Data/AI owners to agree workload, boundaries, mandatory controls and exit rules.\n\n**Assess → Trial:** Approve a named operator, synthetic data and fixed scope. Verify package provenance and security status, approved ingress, identity and egress boundaries, a finite retention configuration and a workable evaluator plan. Require baseline, metrics, stop conditions, and rollback ownership. **Trial → Adopt:** Require representative operational evidence, demonstrated mandatory controls and accepted economics. **Hold:** Apply if a critical blocker, mandatory prohibition or unacceptable risk is confirmed. No score overrides a hard stop.\n\n**Proposed next review:** 2027-01-15 or earlier on receipt of the control and workload evidence, a material release/advisory, or a change to data, provider or use-case scope.",
+      "evidence_ids": []
+    }
+  },
+  "limitations": [
+    "Public desk research only. No deployment, performance, control, accessibility or adversarial tests were performed.",
+    "No customer interviews, independent product benchmark or contract review.",
+    "Exact deployment behavior and local operating fit remain unverified."
+  ],
+  "confidence": "medium",
+  "recommendation": "Assess",
+  "decision_basis": "Documented tracing and evaluation support further investigation. Confirm the pinned build and security status, access, retention, egress and operating ownership before authorizing a bounded synthetic-data trial.",
+  "criterion_ids": [],
+  "evidence_ids": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10"
+  ]
+}

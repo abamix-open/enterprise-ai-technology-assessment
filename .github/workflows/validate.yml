@@ -1,0 +1,20 @@
+name: Public catalogue validation
+on:
+  pull_request:
+  push:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r scripts/validation/requirements.txt
+      - name: Validate installed catalogue, manifests and example bundle
+        run: python scripts/validation/validate.py --bundle tests/fixtures/valid-bundle.json
+      - run: python -m unittest discover -s tests/schemas -v

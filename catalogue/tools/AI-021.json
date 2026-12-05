@@ -1,0 +1,15 @@
+{
+  "id": "AI-021",
+  "name": "Arize Phoenix",
+  "vendor": "Arize AI",
+  "url": "https://arize.com/docs/phoenix/",
+  "url_status": "verified",
+  "url_checked_on": "2026-12-05",
+  "aliases": [
+    "Phoenix"
+  ],
+  "category_ids": [
+    "D03"
+  ],
+  "lifecycle": "active"
+}
