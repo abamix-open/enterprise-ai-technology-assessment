@@ -1,4 +1,5 @@
 import hashlib
+import json
 from pathlib import Path
 import shutil
 import subprocess
@@ -52,6 +53,70 @@ class CatalogueValidationTests(unittest.TestCase):
                         self.assertIn(expected, result.stderr)
                     finally:
                         path.write_bytes(original)
+
+    def test_second_release_preserves_historical_index_hashes(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("schemas", "taxonomy", "catalogue", "assessments", "radar"):
+                shutil.copytree(ROOT / name, root / name)
+            phoenix = root / "assessments/individual/AI-021/2026-12-05/1/manifest.json"
+            original = phoenix.read_bytes()
+            phoenix_release = json.loads(original)
+            old_index = root / "catalogue/history" / phoenix_release["id"] / "index.json"
+            archived_bytes = old_index.read_bytes()
+
+            tool = self.bundle["tools"][0]
+            assessment = self.bundle["assessments"][0]
+            evidence = self.bundle["evidence"]
+            criteria = self.bundle["criteria"]
+            radar = self.bundle["radar"][0]
+            manifest = self.bundle["manifests"][0]
+            snapshot = root / "assessments/individual" / tool["id"] / assessment["date"] / "1"
+            snapshot.mkdir(parents=True)
+            radar_path = root / "radar" / f"{radar['id']}.json"
+            tool_path = root / "catalogue/tools" / f"{tool['id']}.json"
+            live_index = root / "catalogue/index.json"
+            records = {
+                tool_path: tool, radar_path: radar, snapshot / "assessment.json": assessment,
+                snapshot / "criteria.json": criteria, snapshot / "evidence.json": evidence,
+                live_index: {"schema_version": "1.0.0", "tools": ["AI-021", tool["id"]]},
+            }
+            for path, record in records.items():
+                path.write_text(json.dumps(record) + "\n")
+            for name in ("report.md", "review-summary.md"):
+                (snapshot / name).write_text("Synthetic second release\n")
+            files = [*records, snapshot / "report.md", snapshot / "review-summary.md"]
+            manifest["files"] = [
+                {"path": path.relative_to(root).as_posix(),
+                 "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+                for path in files
+            ]
+            (snapshot / "manifest.json").write_text(json.dumps(manifest))
+            new_index = root / "catalogue/history" / manifest["id"] / "index.json"
+            new_index.parent.mkdir(parents=True)
+            shutil.copyfile(live_index, new_index)
+            live_bytes = live_index.read_bytes()
+
+            validate_catalogue(self.schemas, root)
+            self.assertEqual(phoenix.read_bytes(), original)
+            self.assertEqual(old_index.read_bytes(), archived_bytes)
+            self.assertNotEqual(live_bytes, archived_bytes)
+
+            old_index.write_bytes(live_bytes)
+            with self.assertRaisesRegex(ValueError, "Digest mismatch: catalogue/history/"):
+                validate_catalogue(self.schemas, root)
+            old_index.unlink()
+            with self.assertRaisesRegex(ValueError, "Missing or invalid installed manifest file: catalogue/history/"):
+                validate_catalogue(self.schemas, root)
+            old_index.write_bytes(archived_bytes)
+
+            live_index.write_bytes(archived_bytes)
+            with self.assertRaisesRegex(ValueError, "sorted canonical tool IDs"):
+                validate_catalogue(self.schemas, root)
+            live_index.write_bytes(live_bytes)
+            (snapshot / "report.md").write_text("Changed immutable report")
+            with self.assertRaisesRegex(ValueError, "Digest mismatch: assessments/"):
+                validate_catalogue(self.schemas, root)
 
     def test_valid_bundle(self):
         self.validate()

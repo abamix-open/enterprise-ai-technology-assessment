@@ -201,13 +201,18 @@ def validate_catalogue(schemas, root=ROOT):
         approved_paths = {entry["path"] for entry in manifest["files"]}
         require(required_paths <= approved_paths, f"{snapshot}: unlisted snapshot file")
         for entry in manifest["files"]:
-            path = root / entry["path"]
-            resolved = path.resolve(strict=True)
-            require(resolved.is_relative_to(resolved_root) and
-                    resolved == resolved_root / entry["path"] and path.is_file(),
-                    f"Invalid installed manifest path: {entry['path']}")
+            name = entry["path"]
+            # The live index is validated above against the canonical tool records.
+            # A release manifest binds the index as it existed for that release.
+            recorded_path = (
+                f"catalogue/history/{manifest['id']}/index.json"
+                if name == "catalogue/index.json" else name
+            )
+            path = root / recorded_path
+            require(path.is_file() and path.resolve() == resolved_root / recorded_path,
+                    f"Missing or invalid installed manifest file: {recorded_path}")
             require(hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"],
-                    f"Digest mismatch: {entry['path']}")
+                    f"Digest mismatch: {recorded_path}")
 
 
 def main():
