@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-060-20261206-D2",
+  "blockers": [
+    "Approve a fictional explainer, an equivalent static comparator and five reader tasks.",
+    "Verify that all designated critical facts remain discoverable in the archive and record reader completion, time and manual remediation.",
+    "Confirm plan entitlement, approved analytics settings and site-link revocation. Keep real recipients and viewer tracking outside scope.",
+    "Archive the readable PDF and retained source material independently. Revoke test access and confirm the fallback remains usable."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-060-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess for a hosted explainer with a static archive. Before Trial, verify that readers can complete the scoped tasks, that the PDF retains essential content, and that sharing and analytics stay within approved boundaries.",
+  "review_trigger": "Review on a material change to export entitlements, sharing or analytics, or on controlled reader and archive results.",
+  "ring": "Assess",
+  "tool_id": "AI-060"
+}

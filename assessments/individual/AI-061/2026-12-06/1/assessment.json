@@ -1,0 +1,88 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-061-CR-1",
+    "AI-061-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess for first-draft assistance and document handoff. Before Trial, verify factual fidelity, measure the effort to reconstruct charts and tables, and confirm sharing controls and an independent fallback.",
+  "deployment": "Provider-hosted web service",
+  "edition": "Candidate subscription with export entitlement, exact tier unverified",
+  "evidence_ids": [
+    "AI-061-S01",
+    "AI-061-S02",
+    "AI-061-S03",
+    "AI-061-S04"
+  ],
+  "geography": "Operating geography and processing regions unverified",
+  "id": "AS-AI-061-20261206-D2",
+  "limitations": [
+    "Assessment uses public provider documentation. No generation, subscription entitlement, export or receiving-editor behavior was tested.",
+    "The provider describes charts and tables as non-editable images in editable PowerPoint exports. Editable chart handoff requires independent source data and reconstruction.",
+    "Exact subscription, fonts, publication settings and applicable processing terms remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "One fictional investment presentation generated from an evaluator-controlled public fixture URL, followed by human correction and export. No confidential financial material, real investor sharing or advisory services.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare time to a corrected, deliverable deck against the existing PowerPoint template. Include preparation, fact-checking, export and chart reconstruction in the time budget."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-061-S01",
+        "AI-061-S02",
+        "AI-061-S04"
+      ],
+      "text": "The provider describes website-based AI drafting, PDF and PowerPoint downloads, and static and editable PowerPoint options. Even the editable option represents charts and tables as images. [AI-061-S01, AI-061-S02, AI-061-S04]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-061-S01",
+        "AI-061-S03"
+      ],
+      "text": "Scope covers a synthetic pitch deck drafted from an evaluator-owned public fixture URL and edited by a human before private handoff. Advisory services and live distribution are excluded. [AI-061-S01, AI-061-S03]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-061-S02",
+        "AI-061-S04"
+      ],
+      "text": "Confirm the export subscription, approved fonts and target editor version. Keep documented options separate from format behavior actually observed. [AI-061-S02, AI-061-S04]"
+    },
+    "production_readiness": {
+      "evidence_ids": [
+        "AI-061-S02",
+        "AI-061-S04"
+      ],
+      "text": "Compare static and editable outputs for the same fictional deck. Require preservation of all designated critical figures and units. Have a second editor reconstruct one chart from independently retained data and compare time against the baseline. [AI-061-S02, AI-061-S04]"
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Require human sign-off on all numerical and financial claims. Use approved source figures, mark uncertainty and review readability of charts and units."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-061-S01",
+        "AI-061-S03"
+      ],
+      "text": "Use only an evaluator-owned public fixture and a fictional brief. Keep the deck and reviewer access private. Check link visibility and rights to the supplied and generated material before widening use. [AI-061-S01, AI-061-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-061-S02"
+      ],
+      "text": "Drafting may shorten initial assembly. Fixing unsupported claims and rebuilding charts can consume the initial time saved. Font changes may affect final layout. [AI-061-S02]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess for first-draft assistance and document handoff. Before Trial, verify factual fidelity, measure the effort to reconstruct charts and tables, and confirm sharing controls and an independent fallback."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-061",
+  "version": "1.0.0"
+}

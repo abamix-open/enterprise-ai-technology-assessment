@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-060-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-060-S01",
+      "AI-060-S02"
+    ],
+    "id": "AI-060-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider documents static PDF and PowerPoint output on paid plans. No output was inspected.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-060-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-060-CR-2",
+    "indicator": "Reader tasks passed, content omissions and offline remediation minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

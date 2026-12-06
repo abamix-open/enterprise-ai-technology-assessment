@@ -1,0 +1,83 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-060-CR-1",
+    "AI-060-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess for a hosted explainer with a static archive. Before Trial, verify that readers can complete the scoped tasks, that the PDF retains essential content, and that sharing and analytics stay within approved boundaries.",
+  "deployment": "Provider-hosted web service",
+  "edition": "Candidate paid plan, exact tier unverified",
+  "evidence_ids": [
+    "AI-060-S01",
+    "AI-060-S02",
+    "AI-060-S03"
+  ],
+  "geography": "Operating geography and processing regions unverified",
+  "id": "AS-AI-060-20261206-D2",
+  "limitations": [
+    "Assessment uses public provider documentation. No account, runtime, audience outcome or export was tested.",
+    "Paid-plan feature entitlement, link revocation, actual analytics settings and processing terms remain unverified.",
+    "Documented PowerPoint output is static. Editable objects, reading order and export fidelity remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "One fictional sales explainer as a hosted Storydoc and an offline PDF. No real recipients, viewer tracking or editable handoff requirement.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare reader task completion and time to locate key facts against a static PDF. Record authoring and remediation time separately from reader outcomes."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-060-S01",
+        "AI-060-S02"
+      ],
+      "text": "Current help documents paid-plan PDF and static PowerPoint exports. Treat interactive elements as hosted features and maintain equivalent text in the archive. [AI-060-S01, AI-060-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-060-S01"
+      ],
+      "text": "Scope covers one hosted fictional explainer and its static PDF archive. Plan entitlement is subject to confirmation before testing. [AI-060-S01]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-060-S01",
+        "AI-060-S02"
+      ],
+      "text": "Documented export is sufficient for screening. Record the purchased entitlement, link controls and archive workflow before any Trial. [AI-060-S01, AI-060-S02]"
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Use the same fictional explainer for five pre-agreed reader tasks. Require every designated critical fact and required destination to survive in the offline archive. Verify keyboard and mobile access and measure remediation effort."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Require human approval of claims and accessible text alternatives for critical information. Engagement metrics are distinct from comprehension and are outside the scoped test."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-060-S03"
+      ],
+      "text": "Use isolated authorized testers only. Exclude real recipients and actual viewer tracking from the assessment. Stop if tracking cannot be excluded from the controlled exercise. Confirm access revocation and applicable processing and retention terms before wider use. [AI-060-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-060-S01",
+        "AI-060-S02",
+        "AI-060-S03"
+      ],
+      "text": "Hosted navigation may aid discovery. The static export loses interactivity, while hosted links and analytics create operating controls to verify. [AI-060-S01, AI-060-S02, AI-060-S03]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess for a hosted explainer with a static archive. Before Trial, verify that readers can complete the scoped tasks, that the PDF retains essential content, and that sharing and analytics stay within approved boundaries."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-060",
+  "version": "1.0.0"
+}
