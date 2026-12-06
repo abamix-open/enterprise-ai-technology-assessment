@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-038-CR-1",
+    "AI-038-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess documented defensive console workflows against benign, isolated endpoints. Verify event completeness, controls and approved handling before Trial.",
+  "deployment": "Provider-managed console with isolated evaluation endpoints",
+  "edition": "Falcon Insight XDR defensive console",
+  "evidence_ids": [
+    "AI-038-S01",
+    "AI-038-S02"
+  ],
+  "geography": "Telemetry region and retention unverified",
+  "id": "AS-AI-038-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use benign synthetic endpoint activity only. Exclude real endpoint data and autonomous response. Verify coverage, entitlement, roles, overhead and access to exported evidence."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Console and sensor versions unverified",
+  "recommendation": "Assess",
+  "scenario": "Defensive endpoint visibility and analyst review for isolated evaluation endpoints with benign activity.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare evidence retrieval against the existing endpoint event viewer and analyst checklist."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-038-S01",
+        "AI-038-S02"
+      ],
+      "text": "Check whether known benign events are recorded accurately and can be retrieved by the authorized analyst [AI-038-S01]. The technical walkthrough shows defensive analysts reviewing detection context and associated event details in the console. [AI-038-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-038-S01"
+      ],
+      "text": "Scope covers one endpoint platform, read-only assessment and benign telemetry. Response automation and other Falcon modules are outside scope [AI-038-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm supported OS, sensor version, plan and available tenant controls before a Trial."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure console availability, evidence delay, benign-event completeness and endpoint overhead."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check whether endpoint records expose user attributes beyond the approved purpose. Require human verification of conclusions."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify role separation, telemetry fields, retention, tenant region and controlled access. Use only disposable test endpoints."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Central visibility can shorten evidence collection. Sensor lifecycle, telemetry volume and review permissions add operating work."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess documented defensive console workflows against benign, isolated endpoints. Verify event completeness, controls and approved handling before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-038",
+  "version": "1.0.0"
+}

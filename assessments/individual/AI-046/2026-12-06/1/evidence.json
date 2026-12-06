@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents ingesting and managing website and file sources."
+    ],
+    "grade": "G3",
+    "id": "AI-046-S01",
+    "independence": "Provider",
+    "issuer": "CustomGPT.ai",
+    "limitations": "Indexing latency, deletion propagation and answer quality remain unknown.",
+    "title": "Manage AI agent data",
+    "url": "https://docs.customgpt.ai/docs/manage-ai-agent-data",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The product documents inline and end-of-response citation formats."
+    ],
+    "grade": "G3",
+    "id": "AI-046-S02",
+    "independence": "Provider",
+    "issuer": "CustomGPT.ai",
+    "limitations": "Citation presence does not establish that the referenced passage supports the answer.",
+    "title": "Change how citations are displayed",
+    "url": "https://docs.customgpt.ai/docs/how-to-change-the-response-source-1",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-039-CR-1",
+    "AI-039-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess a fictional helpdesk queue with one approved human handoff route. Verify escalation, fallback and transcript visibility before Trial.",
+  "deployment": "Provider-hosted test agent and authorized test queue",
+  "edition": "Hosted Helpdesk with one handoff route to confirm",
+  "evidence_ids": [
+    "AI-039-S01",
+    "AI-039-S02",
+    "AI-039-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-039-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional dialogue in an isolated test environment. Confirm queue fallback, minimum transcript transfer, role boundaries and entitlement. Exclude real customer tickets and production permissions."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build, plan and connection unverified",
+  "recommendation": "Assess",
+  "scenario": "Managed Chatbase Helpdesk for a fictional support queue and authorized handoff to a human tester.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a controlled FAQ set against manual support, including cases with no answer and cases that require escalation."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-039-S01",
+        "AI-039-S03"
+      ],
+      "text": "Review scripted handoffs for correct queue, useful context and visible status [AI-039-S01]. The provider distinguishes ticket escalation, Zendesk Messaging and live chat via Sunshine. [AI-039-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-039-S01",
+        "AI-039-S02"
+      ],
+      "text": "Scope covers one isolated support workspace. Product actions and real customer channels are excluded [AI-039-S01, AI-039-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, workspace controls and configured workflow when a test is authorized."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Exercise after-hours and unavailable-agent behavior. Measure incorrect answers, lost context and duplicate handoffs."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check equivalent treatment across paraphrases and language variants. Require reviewers to verify promised actions and escalation decisions."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-039-S02"
+      ],
+      "text": "Use fictional issues with no real identifiers. Verify workspace access and retention before considering any ticket integration [AI-039-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Combined support and escalation can reduce repeated questions. Wrong answers or dropped handoffs can shift effort to staff."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess a fictional helpdesk queue with one approved human handoff route. Verify escalation, fallback and transcript visibility before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-039",
+  "version": "1.0.0"
+}

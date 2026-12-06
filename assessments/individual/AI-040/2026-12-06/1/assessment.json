@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-040-CR-1",
+    "AI-040-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D07. Trial depends on capture boundaries and independent verification of transcript exports.",
+  "deployment": "Provider-hosted meeting assistant",
+  "edition": "Explicitly invited meeting assistant, plan unverified",
+  "evidence_ids": [
+    "AI-040-S01",
+    "AI-040-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-040-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a scripted meeting with authorized speakers. Verify join and sharing configuration, recording boundaries, export entitlement and speaker/timestamp fidelity. Exclude live client meetings."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Fireflies.ai for speaker-labeled, time-coded exports from an explicitly invited scripted meeting.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare labeled utterances and timestamps against a scripted reference and native transcript. Track the work to produce an approved action log."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-040-S01"
+      ],
+      "text": "Check SRT and one structured text format for speaker, order and reference timestamps [AI-040-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-040-S01",
+        "AI-040-S02"
+      ],
+      "text": "Scope covers human-reviewed minutes and portable transcripts for one meeting client [AI-040-S01, AI-040-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, meeting integration, language mode and export options before testing."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Use planned late arrivals, overlap and a denied companion admission to observe output quality and visible failure."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check errors across accents and overlapping speech. Review summary claims and assignees before circulation."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-040-S02"
+      ],
+      "text": "Confirm lawful basis, notices, IP and retention for real use. For the controlled test verify invite-only operation, restricted sharing and recipient visibility [AI-040-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Structured exports can support archiving. Calendar permissions and missing or partial transcripts increase operational risk."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D07. Trial depends on capture boundaries and independent verification of transcript exports."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-040",
+  "version": "1.0.0"
+}

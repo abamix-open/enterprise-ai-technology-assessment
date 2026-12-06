@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes participant photo uploads, team administration and download."
+    ],
+    "grade": "G5",
+    "id": "AI-041-S01",
+    "independence": "Provider",
+    "issuer": "Aragon AI",
+    "limitations": "The source does not establish admin visibility boundaries or faithful representation.",
+    "title": "Aragon headshots for teams",
+    "url": "https://www.aragon.ai/headshots-for-teams",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes account deletion and configurable team retention."
+    ],
+    "grade": "G5",
+    "id": "AI-041-S02",
+    "independence": "Provider",
+    "issuer": "Aragon AI",
+    "limitations": "Review binding terms, actual access controls and residual retention before testing.",
+    "title": "Aragon privacy page",
+    "url": "https://www.aragon.ai/privacy-page",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The published release note lists admin-configurable retention, remix and editing settings for Enterprise teams."
+    ],
+    "grade": "G3",
+    "id": "AI-041-S03",
+    "independence": "Provider",
+    "issuer": "Aragon AI",
+    "limitations": "The release note does not establish entitlement, effective visibility, deletion completion, rights, or suitability of test fixtures.",
+    "title": "Enterprise settings admin controls",
+    "url": "https://www.aragon.ai/changelog/enterprise-settings-admin-controls",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

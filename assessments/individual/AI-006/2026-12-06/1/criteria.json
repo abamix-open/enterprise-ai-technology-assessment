@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-006-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-006-S01",
+      "AI-006-S03"
+    ],
+    "id": "AI-006-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The company describes a dental note draft and a review workflow. Its published terms separately require customer approval before transfer.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-006-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-006-CR-2",
+    "indicator": "Material note discrepancies, unauthorized transfers and correction minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

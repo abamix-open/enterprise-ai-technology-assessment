@@ -1,0 +1,76 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-057-CR-1",
+    "AI-057-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess synthetic branded drafting and PowerPoint handoff. Verify that the selected edition exposes both capabilities and that the artifact can be edited before Trial.",
+  "deployment": "Hosted presentation workspace",
+  "edition": "Synthetic branded drafting and PPTX handoff",
+  "evidence_ids": [
+    "AI-057-S01",
+    "AI-057-S02",
+    "AI-057-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-057-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a fictional brief and template only. Technical documentation covers an API workflow; verify the selected workspace entitlement, import, editing, export, rights and fidelity before Trial."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Exact edition and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Prezent enterprise presentation drafting from a synthetic decision brief using a fictional corporate template.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a six-slide synthetic proposal with a corresponding native deck. Track time spent onboarding, drafting and correcting."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-057-S01",
+        "AI-057-S02",
+        "AI-057-S03"
+      ],
+      "text": "Check imported brand elements and source material against the receiving PowerPoint presentation [AI-057-S01, AI-057-S02]. The documented automated workflow supports template parameters and PPTX export. [AI-057-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-057-S01"
+      ],
+      "text": "Scope covers one general enterprise decision deck. Specialized industry products are outside scope [AI-057-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-057-S02"
+      ],
+      "text": "Verify availability of the enterprise workflow, editable export and selected template support [AI-057-S02]."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Inspect master layouts, headings, figures and notes after offline export and a required change."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Trace facts and figures to the approved brief. Review reading order and accessible chart descriptions."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic input and fictional branding. Review tenant permissions, data use, retention and output rights before real materials."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Shared branding may reduce formatting work. Onboarding and corrections can offset savings for occasional authors."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess synthetic branded drafting and PowerPoint handoff. Verify that the selected edition exposes both capabilities and that the artifact can be edited before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-057",
+  "version": "1.0.0"
+}

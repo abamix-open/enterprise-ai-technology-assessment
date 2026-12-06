@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-003-20261206-D2",
+  "blockers": [
+    "Approve synthetic German documents, known-answer questions and a single-model comparator.",
+    "Set thresholds for supported claims, abstention and update delay across two models.",
+    "Verify collection and model access with separate test roles. Confirm processing locations and retention.",
+    "Recreate the comparison from independently retained documents, prompts and run records."
+  ],
+  "category_id": "D01",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-003-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D01. Trial depends on reliable source grounding and verified controls.",
+  "review_trigger": "Review on a change to available models, data handling or permissions, or on controlled workspace results.",
+  "ring": "Assess",
+  "tool_id": "AI-003"
+}

@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-010-CR-1",
+    "AI-010-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess AI Sheets as a draft workbook for public product comparisons. Verify formulas, citations and portable XLSX results. Exclude account connections and unapproved data sources.",
+  "deployment": "Provider-hosted spreadsheet workspace",
+  "edition": "AI Sheets web workspace, plan unverified",
+  "evidence_ids": [
+    "AI-010-S01",
+    "AI-010-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-010-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use public product facts and human review. Exclude account connections and proprietary spreadsheets. Verify exported formulas, linked citations and data boundaries."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and model unverified",
+  "recommendation": "Assess",
+  "scenario": "Genspark AI Sheets for assembling a human-reviewed comparison from public product documentation.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a fixed set of verified attributes across three fictional fixtures with a manual spreadsheet."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-010-S01",
+        "AI-010-S02"
+      ],
+      "text": "Inspect cell values, source URLs and derived formulas after exporting [AI-010-S01]. The provider describes writing spreadsheet formulas and downloading an XLSX from the AI Sheets workflow. [AI-010-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-010-S01"
+      ],
+      "text": "Scope covers public-source research and spreadsheet export. Connected systems are outside scope [AI-010-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record interface, plan and available export controls before a test."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Compare exported formulas and cell references against the expected values and read the file in the existing editor."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Express missing values explicitly and verify that the workbook distinguishes measured values from inference."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use public fixtures and no connected accounts or private files. Verify what sources are used and how exports and project data are handled."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Combined research and spreadsheet drafting may reduce transcription. Unsupported values and hidden assumptions increase review."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess AI Sheets as a draft workbook for public product comparisons. Verify formulas, citations and portable XLSX results. Exclude account connections and unapproved data sources."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-010",
+  "version": "1.0.0"
+}

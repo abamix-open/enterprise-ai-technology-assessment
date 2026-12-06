@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-039-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-039-S01",
+      "AI-039-S03"
+    ],
+    "id": "AI-039-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider distinguishes ticket escalation, Zendesk Messaging and live chat via Sunshine.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-039-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-039-CR-2",
+    "indicator": "Incorrect answers, missing handoffs and operator minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

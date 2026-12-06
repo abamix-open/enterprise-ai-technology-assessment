@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-057-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-057-S01",
+      "AI-057-S03"
+    ],
+    "id": "AI-057-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The documented automated workflow supports template parameters and PPTX export.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-057-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-057-CR-2",
+    "indicator": "Brand defects, material factual errors and total author minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

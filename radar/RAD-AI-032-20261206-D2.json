@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-032-20261206-D2",
+  "blockers": [
+    "Approve a pinned version, synthetic documents and a single-model baseline.",
+    "Set source-support and reviewer-effort thresholds and repeat one trial after a controlled interruption.",
+    "Verify read-only access and test isolation. Stop on unintended changes or external activity.",
+    "Retain source and output logs independently. Remove the workspace and demonstrate the manual fallback."
+  ],
+  "category_id": "D02",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-032-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D02. Trial requires evidence of restricted operation and improved review efficiency.",
+  "review_trigger": "Review on runtime, project policy or model changes, or on controlled session results.",
+  "ring": "Assess",
+  "tool_id": "AI-032"
+}

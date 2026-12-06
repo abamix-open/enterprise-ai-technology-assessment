@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-003-CR-1",
+    "AI-003-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D01. Trial depends on reliable source grounding and verified controls.",
+  "deployment": "Provider-hosted workspace",
+  "edition": "Managed workspace with two candidate model choices",
+  "evidence_ids": [
+    "AI-003-S01",
+    "AI-003-S02"
+  ],
+  "geography": "Model-specific processing and regions unverified",
+  "id": "AS-AI-003-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional German-language knowledge documents only. Actual plan, model traffic, role isolation and removal propagation remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and model versions unverified",
+  "recommendation": "Assess",
+  "scenario": "Managed nele.ai workspace with two approved model options and a fictional German-language knowledge base.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare retrieval-supported answers with a single-model workflow against the same source passages and questions."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-003-S01",
+        "AI-003-S02"
+      ],
+      "text": "Test model selection, source support and whether an updated procedure replaces old answers [AI-003-S01, AI-003-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-003-S01",
+        "AI-003-S02"
+      ],
+      "text": "Scope covers one fictional collection and two workspace-approved models [AI-003-S01, AI-003-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record selected plan and model identifiers and confirm available permissions before testing."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure supported answers, update delay and response time for German-language questions."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check inconsistent handling of ambiguous questions and require human review of consequential guidance."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify role isolation, applicable processing terms and region for each model before considering sensitive data."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Centralized access can simplify administration. Model-specific behavior and changing availability increase validation effort."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D01. Trial depends on reliable source grounding and verified controls."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-003",
+  "version": "1.0.0"
+}

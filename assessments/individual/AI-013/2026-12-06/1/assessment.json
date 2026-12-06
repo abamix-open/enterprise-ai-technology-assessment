@@ -1,0 +1,71 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-013-CR-1",
+    "AI-013-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D05. Trial depends on independent build, restricted permissions and maintainable delivery.",
+  "deployment": "Hosted development workspace and separate source repository",
+  "edition": "Development workspace with GitHub synchronization",
+  "evidence_ids": [
+    "AI-013-S01",
+    "AI-013-S02"
+  ],
+  "geography": "Processing locations unverified",
+  "id": "AS-AI-013-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a read-only synthetic inventory prototype. External build reproducibility, connector permissions and service dependencies remain unverified. Exclude real records and production deployment."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Lovable for creating a read-only synthetic inventory prototype and transferring its source to a developer.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a generated app and a developer-maintained starter against identical acceptance criteria for filters, detail links and keyboard navigation."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-013-S01"
+      ],
+      "text": "Generate the initial application and use GitHub synchronization to hand off source for developer review [AI-013-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-013-S02"
+      ],
+      "text": "Scope covers one standalone Lovable project with fictional catalogue data and read-only filtering [AI-013-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, build date and dependencies. Pin what the exported repository allows the team to pin."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Build from a clean checkout outside Lovable. Measure corrections, dependency resolution and owner effort before assessing operability."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check keyboard and assistive-technology navigation and the semantics of generated labels. Keep final approval with the developer."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify narrowly scoped GitHub access. Review licenses and privacy terms before introducing any client work; use no live credentials or private content."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Rapid prototyping can shorten the first iteration. Generated dependencies and implicit platform services can lengthen handoff."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D05. Trial depends on independent build, restricted permissions and maintainable delivery."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-013",
+  "version": "1.0.0"
+}

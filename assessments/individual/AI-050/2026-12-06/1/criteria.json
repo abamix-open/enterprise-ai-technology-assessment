@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-050-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-050-S01"
+    ],
+    "id": "AI-050-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The help center documents applying a chosen Brand Voice in text tools and ChatFlash.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-050-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-050-CR-2",
+    "indicator": "Register errors, incorrect claims and editor minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The German product domain documents manual selection among chat models."
+    ],
+    "grade": "G3",
+    "id": "AI-036-S02",
+    "independence": "Provider",
+    "issuer": "ChatX",
+    "limitations": "Documentation does not establish model reproducibility or contractual data handling.",
+    "title": "KI-Modelle und Anbieter",
+    "url": "https://chatx.de/ki-modelle",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The German browser interface shows selectable model labels from several providers."
+    ],
+    "grade": "G3",
+    "id": "AI-036-S03",
+    "independence": "Provider",
+    "issuer": "ChatX",
+    "limitations": "The labels are provider descriptions and do not establish which exact model executes or which processor receives prompts.",
+    "title": "ChatX browser interface",
+    "url": "https://chatx.de/chat",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

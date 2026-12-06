@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-011-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-011-S01"
+    ],
+    "id": "AI-011-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The help center documents automatic parallel task decomposition for eligible work and describes plan and credit conditions.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-011-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-011-CR-2",
+    "indicator": "Missing subjects, supported claims and researcher minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

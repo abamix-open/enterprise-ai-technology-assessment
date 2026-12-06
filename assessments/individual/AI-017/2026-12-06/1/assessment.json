@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-017-CR-1",
+    "AI-017-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess fictional voice routing and a human handoff through one supported Voice Gateway integration. Confirm edition and measure context and fallback before Trial.",
+  "deployment": "Hosted conversational support and isolated test queue",
+  "edition": "Voice Gateway and supported transfer integration, entitlement unverified",
+  "evidence_ids": [
+    "AI-017-S01",
+    "AI-017-S02",
+    "AI-017-S03"
+  ],
+  "geography": "Processing and telephony regions unverified",
+  "id": "AS-AI-017-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional voice requests and closed test queue. Keep real calls and records out. Verify receiving integration, fallback, context transfer, recording controls and rights before wider use."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Edition and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Kore.ai conversational support assistant for fictional voice requests and human handoff in an isolated queue.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare menu routing against the assistant on fixed intents, ambiguity and requests requiring a human."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-017-S01",
+        "AI-017-S03"
+      ],
+      "text": "Inspect destination, transcript context and customer-visible status at handoff [AI-017-S01]. Integration-partner documentation describes a setup using Kore.ai Voice Gateway and separate transfer and timeout settings. [AI-017-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-017-S01",
+        "AI-017-S02"
+      ],
+      "text": "Scope covers one supported voice channel with read-only FAQ and test queue escalation [AI-017-S01, AI-017-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm current edition, transfer compatibility and supported language before testing."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure correct routes, transfer delay and missing context when a test operator is available or unavailable."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check performance across speaking styles. Offer direct human access and verify that unsupported cases escalate."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use fictional records and a closed queue. Verify call and transcript sharing, recording controls and rights before real calls."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Natural speech can simplify intake. Accent-related errors and integration gaps can affect completion."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess fictional voice routing and a human handoff through one supported Voice Gateway integration. Confirm edition and measure context and fallback before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-017",
+  "version": "1.0.0"
+}

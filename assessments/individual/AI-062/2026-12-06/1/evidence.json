@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The guide describes downloading a video and, where available, separate audio and SRT captions."
+    ],
+    "grade": "G3",
+    "id": "AI-062-S01",
+    "independence": "Provider",
+    "issuer": "HeyGen",
+    "limitations": "Availability depends on project type and plan.",
+    "title": "How to download or export a video",
+    "url": "https://help.heygen.com/en/articles/9834825-how-to-download-or-export-a-video",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider distinguishes stylized captions rendered in avatar video from separately toggleable closed captions."
+    ],
+    "grade": "G3",
+    "id": "AI-062-S02",
+    "independence": "Provider",
+    "issuer": "HeyGen",
+    "limitations": "The source establishes the rendered caption route only. Separate SRT or toggleable closed captions are outside this assessment scope.",
+    "title": "How to use captions",
+    "url": "https://help.heygen.com/en/articles/8305536-how-to-use-captions",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes team, link and Enterprise-controlled sharing options."
+    ],
+    "grade": "G3",
+    "id": "AI-062-S03",
+    "independence": "Provider",
+    "issuer": "HeyGen",
+    "limitations": "Default access and revocation behavior remain unverified.",
+    "title": "How to share your videos",
+    "url": "https://help.heygen.com/en/articles/11788079-how-to-share-your-videos",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

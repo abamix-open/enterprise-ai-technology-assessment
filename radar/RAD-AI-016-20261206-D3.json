@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-016-20261206-D3",
+  "blockers": [
+    "Approve fictional documents, expected labels and a reference classification workflow.",
+    "Set accuracy and repeatability thresholds. Retain the exact prompt, parameters, model ID and output records.",
+    "Verify tenant roles, processing location and retention. Stop on unintended sharing or disclosure.",
+    "Rebuild the experiment record from exported or independently recorded settings and rerun the reference workflow."
+  ],
+  "category_id": "D01",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-016-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D01. Trial depends on quality, reproducibility and verified runtime controls.",
+  "review_trigger": "Review on model, Runtime or notebook changes, or on controlled repeatability results.",
+  "ring": "Assess",
+  "tool_id": "AI-016"
+}

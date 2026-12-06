@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-001-20261206-D3",
+  "blockers": [
+    "Approve synthetic images, fixed motion brief and keyframe reference.",
+    "Set thresholds for visual changes and correction time. Review all designated frames.",
+    "Verify asset terms, visibility and data retention. Keep real people and confidential source graphics outside scope.",
+    "Open the export offline and verify that the same material can be regenerated with the keyframe workflow."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-001-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess short animations of fictional product illustrations. Verify expected content, export and authorized usage before Trial.",
+  "review_trigger": "Review on workflow or rights changes, or on controlled export results.",
+  "ring": "Assess",
+  "tool_id": "AI-001"
+}

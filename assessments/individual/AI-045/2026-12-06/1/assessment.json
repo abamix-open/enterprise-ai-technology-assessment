@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-045-CR-1",
+    "AI-045-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D09. Trial depends on factual freshness, editorial savings and verified workspace controls.",
+  "deployment": "Provider-hosted workspace",
+  "edition": "Brand Voice and Knowledge Base, plan unverified",
+  "evidence_ids": [
+    "AI-045-S01",
+    "AI-045-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-045-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional announcements and human review. Exclude client materials, publishing connectors and live campaigns. Effective workspace access, asset removal and propagation of corrected facts remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Jasper Brand Voice and Knowledge Base for drafting fictional product announcements for human review.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a product announcement and short social post with manual drafting from the same fact sheet and style guide."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-045-S01",
+        "AI-045-S02"
+      ],
+      "text": "Configure a fictional brand voice and reusable facts. Check that revising a fact changes subsequent drafts [AI-045-S01, AI-045-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-045-S01",
+        "AI-045-S02"
+      ],
+      "text": "Scope covers one fictional brand and two text channels. Automated publication is excluded [AI-045-S01, AI-045-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, content entry point and knowledge asset version for reproducible screening."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure unsupported claims, stale claims after a revision and minutes to an editor-approved document."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check accessibility of copy, unsupported comparative claims and stereotyped descriptions. Keep editor sign-off."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic assets. Verify role visibility, content deletion, output rights and applicable processing terms before any real work."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Reusable context could reduce repeated briefing. Stale claims and extra quality review could erase time savings."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D09. Trial depends on factual freshness, editorial savings and verified workspace controls."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-045",
+  "version": "1.0.0"
+}

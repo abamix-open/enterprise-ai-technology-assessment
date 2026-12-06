@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-005-20261206-D3",
+  "blockers": [
+    "Approve public source sets and answer rubrics. Disable connected accounts and define manual browsing as the comparator.",
+    "Set citation and completion thresholds. Include conflicting and incomplete documentation.",
+    "Verify read-only scope and stop behavior using the disposable profile. Stop on unapproved data or activity.",
+    "Save a portable source and claim log. Remove the test profile and confirm the same tasks remain possible in the current browser."
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-005-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess only read-only review of public pages in an isolated profile. No sign-ins or external actions. Verify the actual data boundary before Trial.",
+  "review_trigger": "Review on permission, processing or client changes, or on controlled browser results.",
+  "ring": "Assess",
+  "tool_id": "AI-005"
+}

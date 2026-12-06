@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-041-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-041-S01",
+      "AI-041-S03"
+    ],
+    "id": "AI-041-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The published release note lists admin-configurable retention, remix and editing settings for Enterprise teams.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-041-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-041-CR-2",
+    "indicator": "Accepted images, unintended alterations and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

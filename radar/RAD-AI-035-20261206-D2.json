@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-035-20261206-D2",
+  "blockers": [
+    "Approve synthetic images, reference masks and an editor-based comparator.",
+    "Set thresholds for alpha overlap and lost foreground details. Compare correction effort across fixtures.",
+    "Verify output rights, visibility and data handling. Do not use identifying images or confidential designs.",
+    "Open PNGs offline, verify alpha and dimensions, and retain the original images and manual masks."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-035-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D08. Trial depends on measurable segmentation quality and a portable output.",
+  "review_trigger": "Review on export, rights or retention changes, or on controlled image results.",
+  "ring": "Assess",
+  "tool_id": "AI-035"
+}

@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-008-20261206-D2",
+  "blockers": [
+    "Approve synthetic images, retained high-resolution references and interpolation comparator.",
+    "Require unchanged mandatory labels. Compare contour errors, display quality and review time.",
+    "Verify rights, private project settings and applicable processing and deletion terms.",
+    "Open approved exports offline, retain originals and demonstrate rollback with the interpolation method."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-008-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D08. Trial depends on measured fidelity and controllable handling.",
+  "review_trigger": "Review on Precision modes, entitlement or rights changes, or on controlled comparisons.",
+  "ring": "Assess",
+  "tool_id": "AI-008"
+}

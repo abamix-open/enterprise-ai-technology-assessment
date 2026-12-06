@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-036-20261206-D4",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-036-S02",
+      "AI-036-S03"
+    ],
+    "id": "AI-036-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The German browser interface shows selectable model labels from several providers.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-036-20261206-D4",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-036-CR-2",
+    "indicator": "Correct facts, reproducible model labels and review minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

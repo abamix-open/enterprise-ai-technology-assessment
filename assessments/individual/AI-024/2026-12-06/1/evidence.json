@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes forecasting using historical sales and additional factors such as promotions and holidays."
+    ],
+    "grade": "G5",
+    "id": "AI-024-S01",
+    "independence": "Provider",
+    "issuer": "Optiwiser",
+    "limitations": "Vendor material does not verify accuracy, implementation time or the intended input and export formats.",
+    "title": "Predictwiser.Cloud services",
+    "url": "https://www.optiwiser.io/en/services",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes a sector demonstration linking forecasts to planning."
+    ],
+    "grade": "G5",
+    "id": "AI-024-S02",
+    "independence": "Provider",
+    "issuer": "Optiwiser",
+    "limitations": "A reported demonstration does not establish performance on the proposed portfolio.",
+    "title": "Optiwiser 2026 catering demonstration",
+    "url": "https://www.optiwiser.io/en-news/optiwiser-at-gategroup-open-innovation-day-2026",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The externally hosted case record names Predictwiser.Cloud and describes an ERP data handoff and review of planning proposals."
+    ],
+    "grade": "G3",
+    "id": "AI-024-S03",
+    "independence": "Provider",
+    "issuer": "KLAV",
+    "limitations": "The catalogue attributes the case to Optiwiser. It corroborates workflow provenance, not forecast accuracy, independent validation, export format or general performance.",
+    "title": "KLAV case record on Predictwiser.Cloud at Hammermühle",
+    "url": "https://www.klav.de/wissensspeicher/wissensspeicher/anwendung-einer-ki-basierten-supply-chain-bei-der-hammermuehle-gmbh",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

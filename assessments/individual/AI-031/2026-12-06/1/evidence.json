@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Smithery announced shutdown of its managed proxy and identity services and continuation of a public directory."
+    ],
+    "grade": "G1",
+    "id": "AI-031-S01",
+    "independence": "Provider",
+    "issuer": "Smithery",
+    "limitations": "Announcement gives the service boundary. Individual directory entries still require issuer verification.",
+    "title": "The future of Smithery",
+    "url": "https://www.smithery.ai/future",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The public directory displays a direct provider URL on this example entry and identifies the proxy shutdown."
+    ],
+    "grade": "G3",
+    "id": "AI-031-S02",
+    "independence": "Provider",
+    "issuer": "Smithery",
+    "limitations": "One directory entry does not establish accuracy across the registry, authorization or endpoint behaviour.",
+    "title": "Smithery Linear directory entry",
+    "url": "https://www.smithery.ai/servers/linear",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

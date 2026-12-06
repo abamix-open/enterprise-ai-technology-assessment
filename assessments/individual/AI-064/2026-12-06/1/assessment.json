@@ -1,0 +1,89 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-064-CR-1",
+    "AI-064-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the documented rerank-v3.5 API for second-stage ranking of synthetic document collections. Current documentation lists the model. Measured relevance, availability in the chosen account, latency and fallback remain open before Trial.",
+  "deployment": "Provider-hosted second-stage reranking",
+  "edition": "Hosted Rerank API v2",
+  "evidence_ids": [
+    "AI-064-S01",
+    "AI-064-S02",
+    "AI-064-S03",
+    "AI-064-S04",
+    "AI-064-S05"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-064-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use synthetic queries and documents only. Exclude person-ranking and client data. Account entitlement, controls, relevance and latency remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "rerank-v3.5",
+  "recommendation": "Assess",
+  "scenario": "Cohere API v2 documentation, no invocation",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare baseline first-stage order against the same candidate set reranked. Proposed indicators are nDCG@10 by language and query type, p95 added latency in milliseconds, and charge per evaluated query. No uplift or price is claimed. Business/search owners want more relevant results; IT and AI engineering own integration and relevance labels; Operations and Procurement need latency, unit economics and fallback; Security and Privacy own the content boundary. Affected search users should adjudicate relevant results. The sponsor owns the relevance versus latency and disclosure trade-off."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-064-S01",
+        "AI-064-S02",
+        "AI-064-S03",
+        "AI-064-S05"
+      ],
+      "text": "API v2 documents a query, text candidates and results that identify candidate indices and relevance scores. It documents bearer authentication and truncation. Test a pinned client and input limits in the chosen account. Provider success claims do not establish local retrieval uplift. [AI-064-S01, AI-064-S02, AI-064-S03] Cohere currently lists rerank-v3.5 in the Rerank model catalogue and documents its text modality. [AI-064-S05]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-064-S01",
+        "AI-064-S02"
+      ],
+      "text": "Cohere released Rerank 3.5 on 2 December 2024. Scope is Cohere-hosted API v2, model identifier rerank-v3.5, for an assumed German internal knowledge-search workflow on 6 December 2026. Target tenancy, contract, processing regions and current account entitlement are unknown. [AI-064-S01, AI-064-S02]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-064-S05"
+      ],
+      "text": "Cohere lists the pinned model in its current catalogue. Verify account entitlement and applicable support before Trial [AI-064-S05]."
+    },
+    "production_readiness": {
+      "evidence_ids": [
+        "AI-064-S02",
+        "AI-064-S03"
+      ],
+      "text": "Readiness is U for the target tenant. Test bounded candidate lists, long-text behavior, timeout, instrumentation, p95 added latency, error budget, retry bounds and fallback to baseline order. Assess usage, integration, monitoring, contractual support and exit costs. No load or recovery test was run. [AI-064-S02, AI-064-S03]"
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Use is internal retrieval support; exclude consequential person-ranking. Assess errors and relevance across German and other in-scope languages, jargon and ambiguous queries. Preserve baseline fallback and human adjudication. Actual disparity and accessibility effects are unverified."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-064-S02",
+        "AI-064-S04"
+      ],
+      "text": "Queries and candidates cross the proposed hosted-service boundary. Vendor commitments vary with account and deployment. Verify region, retention, training use, subprocessors, access, encryption, key management and deletion against actual terms before any client data. Establish lawful basis where relevant and rights to process query and document content. No contractual or compliance assurance is inferred. [AI-064-S02, AI-064-S04]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-064-S02",
+        "AI-064-S03"
+      ],
+      "text": "Strength: bounded integration over an existing candidate set. Weakness: runtime dependency and input limits. Opportunity: evaluate improved ordering without replacing first-stage search. Threat: service failure or truncated context degrades results. These are scenario judgments grounded in the documented interface. [AI-064-S02, AI-064-S03]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the documented rerank-v3.5 API for second-stage ranking of synthetic document collections. Current documentation lists the model. Measured relevance, availability in the chosen account, latency and fallback remain open before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-064",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-004-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-004-S01",
+      "AI-004-S03"
+    ],
+    "id": "AI-004-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "An independent educational resource describes PDF import and read-aloud in Speechify.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-004-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-004-CR-2",
+    "indicator": "Reading order errors, correctly retrieved facts and task time",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]

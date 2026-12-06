@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-019-20261206-D2",
+  "blockers": [
+    "Approve read-only synthetic fixtures and a single-model reference workflow.",
+    "Set thresholds before execution. Compare supported statements, corrections and per-run cost against the reference.",
+    "Verify approved endpoints and telemetry settings. Confirm each result remains local until a reviewer acts.",
+    "Show that restarts preserve review state, record failures and permit restoration of the reference workflow."
+  ],
+  "category_id": "D02",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-019-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D02. Trial requires evidence of quality, review enforcement and recoverability.",
+  "review_trigger": "Review on pinned runtime, model or telemetry changes, or on controlled workflow results.",
+  "ring": "Assess",
+  "tool_id": "AI-019"
+}

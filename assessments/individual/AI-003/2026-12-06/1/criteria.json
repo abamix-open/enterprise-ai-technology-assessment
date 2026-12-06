@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-003-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-003-S01"
+    ],
+    "id": "AI-003-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The administration guide describes knowledge collections used as model context.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-003-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-003-CR-2",
+    "indicator": "Supported answers, stale responses and admin minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

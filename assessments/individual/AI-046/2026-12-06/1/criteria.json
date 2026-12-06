@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-046-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-046-S01"
+    ],
+    "id": "AI-046-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider documents ingesting and managing website and file sources.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-046-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-046-CR-2",
+    "indicator": "Supported claims, stale answers and policy update latency",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-011-20261206-D2",
+  "blockers": [
+    "Approve public sources, expected topics and a manual reference log.",
+    "Set claim-level accuracy and effort thresholds. Verify that contradictory and unavailable information is identified.",
+    "Verify source scope, usage limits and private storage. Stop on unapproved data access, actions or sharing.",
+    "Preserve an independent claim-to-source log and demonstrate that a reviewer can reconstruct the comparison."
+  ],
+  "category_id": "D02",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-011-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D02. Trial depends on completeness, bounded execution and reproducible evidence.",
+  "review_trigger": "Review on changes to trigger behavior or source handling, or on controlled comparison results.",
+  "ring": "Assess",
+  "tool_id": "AI-011"
+}

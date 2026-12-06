@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-049-CR-1",
+    "AI-049-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D09. Trial requires evidence of brand separation, accurate text and practical editorial savings.",
+  "deployment": "Hosted copywriting workspace",
+  "edition": "AI Assistants and project Brand Identity, plan unverified",
+  "evidence_ids": [
+    "AI-049-S01",
+    "AI-049-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-049-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use two fictional brand profiles and keep live campaigns, client facts and distribution outside scope. Actual multi-profile entitlement, access separation, deletion and copy portability remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service and model versions unverified",
+  "recommendation": "Assess",
+  "scenario": "Creaitor purpose-specific assistants to draft a product description and headline for a fictional campaign.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare drafts against human-written reference copy from the same structured briefs. Have reviewers assess brand attribution independently."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-049-S01",
+        "AI-049-S02"
+      ],
+      "text": "Select the matching assistant and brand profile. Verify supplied facts and required caveats in each output [AI-049-S01, AI-049-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-049-S01",
+        "AI-049-S02"
+      ],
+      "text": "Scope covers two fictional brands and human-reviewed headline and product description drafts [AI-049-S01, AI-049-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify current availability, languages, pricing and role options for the intended plan before a test."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Track repeatability across sessions and time to approved copy after a brand or fact change."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review factual and inclusive language. Require human disposition before any copy can be distributed."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic brands and no external connectors. Review source processing, role visibility and IP terms before real data use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Channel-specific templates can reduce setup. Repeated generic phrasing or mismatched brand details may increase editing."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D09. Trial requires evidence of brand separation, accurate text and practical editorial savings."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-049",
+  "version": "1.0.0"
+}

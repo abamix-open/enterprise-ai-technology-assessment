@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents generation of titles, descriptions and related shop content."
+    ],
+    "grade": "G5",
+    "id": "AI-048-S01",
+    "independence": "Provider",
+    "issuer": "Conversionmaker.ai",
+    "limitations": "Performance and uplift claims are vendor claims and cannot be carried into this assessment.",
+    "title": "Conversionmaker.ai product information",
+    "url": "https://conversionmaker.ai/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes plan-specific text generation and API access."
+    ],
+    "grade": "G3",
+    "id": "AI-048-S02",
+    "independence": "Provider",
+    "issuer": "Conversionmaker.ai",
+    "limitations": "Current entitlements and actual handoff require verification.",
+    "title": "Pricing and features",
+    "url": "https://conversionmaker.ai/en/tarife",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider lists CSV and XML import and export alongside product content features."
+    ],
+    "grade": "G3",
+    "id": "AI-048-S03",
+    "independence": "Provider",
+    "issuer": "Conversionmaker.ai",
+    "limitations": "Selected plan, stable identifier preservation and copy fidelity remain unverified. No conversion performance is claimed.",
+    "title": "Tarife und Features",
+    "url": "https://conversionmaker.ai/tarife",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

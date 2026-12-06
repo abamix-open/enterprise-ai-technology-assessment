@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-066-20261206-D3",
+  "blockers": [
+    "Approve a fictional company fact sheet, template and human editing rubric.",
+    "Require every material fact to trace to the brief. Measure correction time and export editability against manual drafting.",
+    "Confirm written rights for organizational use and the applicable processing terms. Use fictional material only.",
+    "Reopen the exported deck offline, complete required edits and retain a separate source-of-truth fact sheet."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-066-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess the published fictional pitch-deck drafting workflow. Enterprise access and use require separate written rights confirmation before Trial.",
+  "review_trigger": "Review when license, export or processing terms change, or on authorized handoff results.",
+  "ring": "Assess",
+  "tool_id": "AI-066"
+}

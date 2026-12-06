@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-064-20261206-D3",
+  "blockers": [
+    "Freeze evaluation corpus, thresholds and approved test scope",
+    "Verify pinned model access, relevance and latency",
+    "Verify data flow and account terms",
+    "Demonstrate baseline fallback and stop rules"
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-064-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess the documented rerank-v3.5 API for second-stage ranking of synthetic document collections. Current documentation lists the model. Measured relevance, availability in the chosen account, latency and fallback remain open before Trial.",
+  "review_trigger": "Review on model lifecycle or terms changes, or on controlled comparisons.",
+  "ring": "Assess",
+  "tool_id": "AI-064"
+}

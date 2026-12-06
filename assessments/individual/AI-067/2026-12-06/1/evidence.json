@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Visme documents outline review, generation and editing in AI Creation Studio."
+    ],
+    "grade": "G3",
+    "id": "AI-067-S01",
+    "independence": "Provider",
+    "issuer": "Visme",
+    "limitations": "The guide does not establish accuracy, reviewer effort or account entitlement.",
+    "title": "Create a presentation with AI from a prompt",
+    "url": "https://support.visme.co/ai-creation-studio-how-to-create-a-presentation-with-ai-from-a-prompt/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The guide documents editable PPTX export and identifies font and effect limitations."
+    ],
+    "grade": "G3",
+    "id": "AI-067-S02",
+    "independence": "Provider",
+    "issuer": "Visme",
+    "limitations": "Chart editability and layout fidelity in the selected receiving editor remain unverified.",
+    "title": "Download an editable PPTX",
+    "url": "https://support.visme.co/how-to-export-your-project-in-editable-pptx-format/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-050-CR-1",
+    "AI-050-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D09. Trial depends on measured German copy consistency, approved handling and portable source records.",
+  "deployment": "Provider-hosted writing workspace",
+  "edition": "Brand Hub and ChatFlash, entitlement unverified",
+  "evidence_ids": [
+    "AI-050-S01",
+    "AI-050-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-050-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional German copy and one formal-address profile. Actual facts, register fidelity, account visibility, removal and editorial effort remain unverified. Exclude client materials, publishing integrations and live campaigns."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "neuroflash Brand Hub and ChatFlash for German-language campaign copy with formal address from a fictional brief.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare native-editor drafting from a glossary and fact sheet against ChatFlash using the same materials."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-050-S01",
+        "AI-050-S02"
+      ],
+      "text": "Configure the approved fictional brand context. Test formal address, glossary terms and qualifiers after an update [AI-050-S01, AI-050-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-050-S01",
+        "AI-050-S02"
+      ],
+      "text": "Scope covers German-language product introduction copy and a follow-up email drafted for review [AI-050-S01, AI-050-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record the selected model, plan, brand profile and prompt for each run."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Have German-language editors score address, terminology and factual accuracy. Measure correction time across both formats."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check inclusive wording and unsupported claims across audience variants. Record human approval independently of any product-generated score."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic assets and no sending integrations. Confirm plan-specific data handling, IP terms and workspace visibility before real use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Reusable brand context may speed revisions. Inconsistent register and omitted qualifiers create review cost."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D09. Trial depends on measured German copy consistency, approved handling and portable source records."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-050",
+  "version": "1.0.0"
+}

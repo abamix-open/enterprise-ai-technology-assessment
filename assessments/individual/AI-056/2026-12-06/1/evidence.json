@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents a PowerPoint add-in, drafting from supplied material and export options."
+    ],
+    "grade": "G3",
+    "id": "AI-056-S01",
+    "independence": "Provider",
+    "issuer": "SlidesAI",
+    "limitations": "The documentation does not establish accuracy, entitlement or template fidelity.",
+    "title": "What is SlidesAI?",
+    "url": "https://help.slidesai.io/what-is-slidesai-0gye5",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor provides app-specific installation instructions, including PowerPoint."
+    ],
+    "grade": "G3",
+    "id": "AI-056-S02",
+    "independence": "Provider",
+    "issuer": "SlidesAI",
+    "limitations": "Administrative access and actual add-in permissions require review.",
+    "title": "Install SlidesAI",
+    "url": "https://help.slidesai.io/install-slidesai-on-your-preferred-app-zaj9c",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

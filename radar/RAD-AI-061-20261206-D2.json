@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-061-20261206-D2",
+  "blockers": [
+    "Approve an evaluator-owned public fixture URL, fictional chart data and a reference deck with identical edit tasks.",
+    "Require preservation of material facts. Compare total correction effort and chart reconstruction time against the reference.",
+    "Verify subscription rights, asset rights and private sharing settings before controlled testing.",
+    "Open the accepted export offline and rebuild a chart from the independently retained source table."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-061-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess for first-draft assistance and document handoff. Before Trial, verify factual fidelity, measure the effort to reconstruct charts and tables, and confirm sharing controls and an independent fallback.",
+  "review_trigger": "Review on changes to URL-based drafting, export entitlement or documented editability, or when controlled handoff evidence becomes available.",
+  "ring": "Assess",
+  "tool_id": "AI-061"
+}

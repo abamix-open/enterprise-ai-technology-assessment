@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Ideogram describes generation and editing that can incorporate text in images."
+    ],
+    "grade": "G3",
+    "id": "AI-015-S01",
+    "independence": "Provider",
+    "issuer": "Ideogram",
+    "limitations": "This establishes a capability claim. Exact text, privacy settings and final export quality are unverified.",
+    "title": "Ideogram API overview",
+    "url": "https://developer.ideogram.ai/v1/ideogram-api/api-overview",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The web documentation describes text in images and distinguishes unpublished generation on eligible plans from public generation on certain credit types."
+    ],
+    "grade": "G3",
+    "id": "AI-015-S02",
+    "independence": "Provider",
+    "issuer": "Ideogram",
+    "limitations": "Actual plan, visibility, text accuracy and export fidelity are unverified.",
+    "title": "Create Images",
+    "url": "https://docs.ideogram.ai/create/create",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

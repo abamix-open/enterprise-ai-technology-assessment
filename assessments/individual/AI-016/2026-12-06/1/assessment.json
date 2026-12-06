@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-016-CR-1",
+    "AI-016-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D01. Trial depends on quality, reproducibility and verified runtime controls.",
+  "deployment": "IBM Cloud project and Runtime instance",
+  "edition": "Prompt Lab and Runtime, entitlement unverified",
+  "evidence_ids": [
+    "AI-016-S01",
+    "AI-016-S02"
+  ],
+  "geography": "Operating and processing regions unverified",
+  "id": "AS-AI-016-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Classify fictional document excerpts. The notebook asset supports a documented representation of prompt settings. Actual runtime, regional availability, role enforcement and portability remain unverified. Separate from any governance product assessment."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Managed IBM watsonx.ai Prompt Lab and Runtime for classifying fictional document excerpts against a fixed rubric.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a controlled classification prompt with a simple reference workflow on the same fictional documents and frozen expected labels."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-016-S01",
+        "AI-016-S02"
+      ],
+      "text": "Record model selection, prompt and parameters for two repeated runs. Check which experiment details can be retained outside the service [AI-016-S01]. IBM documents saving prompt settings and variables as a standard notebook. Verify whether the selected setup can be reproduced independently [AI-016-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-016-S01"
+      ],
+      "text": "Scope covers Prompt Lab and associated managed Runtime [AI-016-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm selected model version, target region and service entitlement. Keep a versioned test fixture."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure accuracy, elapsed time and reproduction effort. Check behavior when a model option is unavailable."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Report errors by document style and ambiguous labels. Retain the review rationale and never use these classifications to make decisions about people."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify role boundaries and applicable terms and processing locations for the chosen runtime. Use no client data."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Shared projects may simplify collaboration. Availability changes and provider-specific prompt assets can complicate replay."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D01. Trial depends on quality, reproducibility and verified runtime controls."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-016",
+  "version": "1.0.0"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The upstream documentation describes configurable workspace boundaries and project permissions."
+    ],
+    "grade": "G3",
+    "id": "AI-032-S01",
+    "independence": "Provider",
+    "issuer": "Kortix",
+    "limitations": "The effective settings and version lineage from historical Suna need direct verification.",
+    "title": "Kortix project manifest",
+    "url": "https://github.com/kortix-ai/suna/blob/main/apps/web/content/docs/project/manifest.mdx",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The upstream project describes session workspaces and runtime state."
+    ],
+    "grade": "G3",
+    "id": "AI-032-S02",
+    "independence": "Provider",
+    "issuer": "Kortix",
+    "limitations": "Provider documentation does not demonstrate session isolation or the ability to reproduce work.",
+    "title": "Kortix runtime",
+    "url": "https://github.com/kortix-ai/suna/blob/main/apps/web/content/docs/work/runtime.mdx",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

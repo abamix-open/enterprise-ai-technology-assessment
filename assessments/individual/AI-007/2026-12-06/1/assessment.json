@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-007-CR-1",
+    "AI-007-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial depends on hardware feasibility, license clearance and controllable local operation.",
+  "deployment": "Locally managed workstation",
+  "edition": "Local inference",
+  "evidence_ids": [
+    "AI-007-S01",
+    "AI-007-S02"
+  ],
+  "geography": "Workstation location and dependency traffic unverified",
+  "id": "AS-AI-007-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "License eligibility, input and output rights, workstation feasibility and outbound traffic remain unverified. No model weights, test prompts or sample assets are included."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "3.5 Medium, checkpoint digest unverified",
+  "recommendation": "Assess",
+  "scenario": "Locally operated Stability AI 3.5 Medium for non-personal, synthetic editorial illustrations.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a synthetic illustration brief with a curated stock-image workflow. Score reviewer acceptance and operator time."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-007-S01"
+      ],
+      "text": "Record model digest, software versions and generation parameters. Review exported images against the approved brief [AI-007-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-007-S01"
+      ],
+      "text": "Scope covers one checkpoint and one locally managed inference stack. Hosted variants and fine-tuning are outside scope [AI-007-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-007-S01",
+        "AI-007-S02"
+      ],
+      "text": "Confirm supported stack, checkpoint provenance and applicable license before obtaining weights [AI-007-S01, AI-007-S02]."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure peak memory, generation times, crashes and variation in usable results after a restart."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review harmful stereotypes, lookalikes and misleading photorealism. Keep approval with a human editor."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic prompts and approved dependencies. Verify outbound network behavior and separate artifact storage."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Local operation can limit prompt egress. Hardware, dependency updates and model governance require an operating owner."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial depends on hardware feasibility, license clearance and controllable local operation."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-007",
+  "version": "1.0.0"
+}

@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-036-CR-1",
+    "AI-036-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the German ChatX text interface using fictional prompts only. Verify accurate model labels, reproducibility, portability and processing terms before Trial.",
+  "deployment": "Hosted web chat",
+  "edition": "German browser text interface, selected model unverified",
+  "evidence_ids": [
+    "AI-036-S02",
+    "AI-036-S03"
+  ],
+  "geography": "Processing entity and locations unverified",
+  "id": "AS-AI-036-20261206-D4",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use only fictional prompts on the German domain. Exclude other similarly named services. Actual labels, reproducibility, export, processor and retention remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "ChatX at chatx.de for comparing selectable text models using fictional prompts.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Use one synthetic prompt set and compare answer correctness and effort with the standard single-model workflow."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-036-S02",
+        "AI-036-S03"
+      ],
+      "text": "Record chosen model labels and compare fact extraction and structured formatting [AI-036-S02]. The German browser interface shows selectable model labels from several providers. [AI-036-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-036-S02"
+      ],
+      "text": "Scope covers text chat in the inventory-listed web service. Media tools are outside scope [AI-036-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm current vendor identity, available models and terms during intake for any test."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure reproducibility of fixed outputs and availability of conversation records."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check error patterns across model choices and preserve reviewer judgment on which answers are usable."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use fictional prompts and verify retention, processor handling and export controls before real data."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "A shared interface can simplify comparison. Ambiguous model versions and processing paths weaken reproducibility."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the German ChatX text interface using fictional prompts only. Verify accurate model labels, reproducibility, portability and processing terms before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-036",
+  "version": "1.0.0"
+}

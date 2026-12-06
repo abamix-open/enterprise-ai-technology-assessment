@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Retresco describes automated generation and updates of product descriptions across several writing instrument categories."
+    ],
+    "grade": "G5",
+    "id": "AI-047-S01",
+    "independence": "Provider",
+    "issuer": "Retresco",
+    "limitations": "Vendor announcement establishes the use case without verifying accuracy or performance.",
+    "title": "STABILO content automation announcement",
+    "url": "https://www.retresco.de/en/press/stabilo-content-automation/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes line-specific text models and updates triggered by changed product data."
+    ],
+    "grade": "G5",
+    "id": "AI-047-S02",
+    "independence": "Provider",
+    "issuer": "Retresco",
+    "limitations": "Vendor case study cannot establish performance in the proposed catalogue or integration.",
+    "title": "GROHE case study",
+    "url": "https://www.retresco.de/en/wp-content/uploads/sites/2/2025/10/retresco_Case_Study_Grohe.pdf#page=3",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes structured Excel and JSON inputs and a human quality-control step for data-based text generation."
+    ],
+    "grade": "G3",
+    "id": "AI-047-S03",
+    "independence": "Provider",
+    "issuer": "Retresco",
+    "limitations": "The source establishes the documented workflow. Exact field mappings, entitlement, fidelity and performance remain unverified.",
+    "title": "Retresco structured-data text automation",
+    "url": "https://www.retresco.de/en/text-automation/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

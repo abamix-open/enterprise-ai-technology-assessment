@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-056-20261206-D2",
+  "blockers": [
+    "Approve a fictional lesson, reference PPTX and required content rubric.",
+    "Set time and fidelity targets. Require preservation of figures, qualifications and source notes.",
+    "Verify add-in administrative permissions, data handling and output rights in a test environment.",
+    "Remove the add-in and reopen and revise the approved deck offline in PowerPoint."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-056-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D10. Trial requires evidence of accurate source transfer and independent editability.",
+  "review_trigger": "Review on permissions, add-in or export changes, or on offline handoff results.",
+  "ring": "Assess",
+  "tool_id": "AI-056"
+}

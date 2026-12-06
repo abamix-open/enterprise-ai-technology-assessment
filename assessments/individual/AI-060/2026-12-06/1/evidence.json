@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents paid-plan PDF and PowerPoint downloads and an option to remove the tracking QR code from the export."
+    ],
+    "grade": "G3",
+    "id": "AI-060-S01",
+    "independence": "Provider",
+    "issuer": "Storydoc",
+    "limitations": "File export drops interactivity. The selected plan, accessible reading order and final exported content remain unverified.",
+    "title": "How to export your story as a file",
+    "url": "https://help.storydoc.com/en/articles/15461610-how-to-export-your-story-as-a-file",
+    "version_or_date": "Provider help article"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents static PowerPoint and other file exports. Embedded media, animations and interactive elements do not carry over."
+    ],
+    "grade": "G3",
+    "id": "AI-060-S02",
+    "independence": "Provider",
+    "issuer": "Storydoc",
+    "limitations": "The article does not establish object editability or fidelity in a receiving editor.",
+    "title": "Download a story as PowerPoint or Google Slides",
+    "url": "https://help.storydoc.com/en/articles/12284251-can-i-download-my-story-as-powerpoint-or-google-slides",
+    "version_or_date": "Provider help article"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes engagement metrics and browser-based reader identification."
+    ],
+    "grade": "G3",
+    "id": "AI-060-S03",
+    "independence": "Provider",
+    "issuer": "Storydoc",
+    "limitations": "Documentation does not establish that tracking can be disabled or that any selected processing meets the intended requirements.",
+    "title": "How to use Storydoc analytics",
+    "url": "https://help.storydoc.com/en/articles/15120648-how-to-use-storydoc-analytics",
+    "version_or_date": "Provider help article"
+  }
+]

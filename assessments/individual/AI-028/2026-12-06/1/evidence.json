@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes returning Markdown and metadata from rendered web pages."
+    ],
+    "grade": "G5",
+    "id": "AI-028-S01",
+    "independence": "Provider",
+    "issuer": "Firecrawl",
+    "limitations": "The provider description does not establish exact preservation of text, links or table semantics.",
+    "title": "Firecrawl Scrape",
+    "url": "https://www.firecrawl.dev/scrape",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents a single-page Markdown response with HTTP failure cases."
+    ],
+    "grade": "G3",
+    "id": "AI-028-S02",
+    "independence": "Provider",
+    "issuer": "Firecrawl",
+    "limitations": "No extraction fidelity, access terms or operating performance were tested.",
+    "title": "Scrape API reference",
+    "url": "https://docs.firecrawl.dev/api-reference/endpoint/scrape",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

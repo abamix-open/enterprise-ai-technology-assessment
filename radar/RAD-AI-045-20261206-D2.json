@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-045-20261206-D2",
+  "blockers": [
+    "Approve a fictional style guide, versioned fact sheet and manual reference texts.",
+    "Set targets for factual completeness, brand adherence and correction effort. Retest after changing a product fact.",
+    "Verify asset visibility, access separation and removal using synthetic assets. Keep real client material and publishing connectors outside scope.",
+    "Export approved text to the normal editor with its provenance and verify manual drafting remains available."
+  ],
+  "category_id": "D09",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-045-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D09. Trial depends on factual freshness, editorial savings and verified workspace controls.",
+  "review_trigger": "Review when visibility, knowledge assets or plan terms change, or on controlled editorial results.",
+  "ring": "Assess",
+  "tool_id": "AI-045"
+}

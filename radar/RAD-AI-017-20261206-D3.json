@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-017-20261206-D3",
+  "blockers": [
+    "Approve a fictional intent set, disconnected test queue and explicit menu comparator.",
+    "Set thresholds for intent accuracy, transfer delay and preservation of approved context.",
+    "Verify role boundaries and test-only destinations. Stop on unintended call routing or recording.",
+    "Export a bounded evidence record, disable the test integration and verify the manual routing fallback."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-017-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess fictional voice routing and a human handoff through one supported Voice Gateway integration. Confirm edition and measure context and fallback before Trial.",
+  "review_trigger": "Review on edition or integration changes, or on controlled routing results.",
+  "ring": "Assess",
+  "tool_id": "AI-017"
+}

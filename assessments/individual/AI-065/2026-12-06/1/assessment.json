@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-065-CR-1",
+    "AI-065-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial depends on evidence of quality, provenance and approved handling.",
+  "deployment": "Provider-hosted web service",
+  "edition": "Firefly web text-to-image with one Adobe model",
+  "evidence_ids": [
+    "AI-065-S01",
+    "AI-065-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-065-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Scope is synthetic illustration with one Adobe model. Exclude partner models, client imagery and personal inputs. The exact model and plan, reference and output rights, and persistence of Content Credentials through export and editing remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Exact Adobe model and version unverified",
+  "recommendation": "Assess",
+  "scenario": "Firefly web text-to-image with one Adobe model for synthetic illustration briefs.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a synthetic campaign illustration brief against stock-image selection and editing. Score time to an acceptable asset and review workload."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-065-S01"
+      ],
+      "text": "Generate multiple candidates from approved briefs and inspect image fidelity and attribution on export [AI-065-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-065-S01",
+        "AI-065-S02"
+      ],
+      "text": "Scope covers one named Adobe image model and excludes partner models [AI-065-S01, AI-065-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record model label, plan and generation date. The hosted model may change during evaluation."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Check export dimensions, file sizes and provenance through the same asset storage path used by the manual reference."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review stereotype patterns and accidental lookalikes. Check credits and require human approval before use."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-065-S02"
+      ],
+      "text": "Use synthetic prompts and rights-cleared reference inputs. Verify model selection and retention before considering client assets [AI-065-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Variation can speed exploration. The reviewer must reject artifacts, misleading depictions and unsupported rights assumptions."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial depends on evidence of quality, provenance and approved handling."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-065",
+  "version": "1.0.0"
+}

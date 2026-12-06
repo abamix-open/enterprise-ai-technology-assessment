@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor documents guided risk assessments, linked registers and remediation tasks."
+    ],
+    "grade": "G5",
+    "id": "AI-054-S01",
+    "independence": "Provider",
+    "issuer": "Cynomi",
+    "limitations": "The source does not establish scoring validity or client separation.",
+    "title": "Cynomi vCISO platform",
+    "url": "https://cynomi.com/platform/vciso-platform/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The guide describes multitenant roles and exportable progress reports."
+    ],
+    "grade": "G5",
+    "id": "AI-054-S02",
+    "independence": "Provider",
+    "issuer": "Cynomi",
+    "limitations": "Current role granularity and complete export need verification.",
+    "title": "Cynomi platform guide",
+    "url": "https://go.cynomi.com/hubfs/Cynomi-eBook-7-vCISO-tips.pdf#page=16",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The release note documents scoped templates, reviewer disposition of suggested answers, and how answers feed tasks and risk reports."
+    ],
+    "grade": "G3",
+    "id": "AI-054-S03",
+    "independence": "Provider",
+    "issuer": "Cynomi",
+    "limitations": "No independent verification of evidence traceability, scoring, role separation or completeness was performed.",
+    "title": "New Assessment Experience",
+    "url": "https://cynomi.com/product-updates/2026-09-new-assessment-experience/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

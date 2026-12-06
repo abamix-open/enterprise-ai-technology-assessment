@@ -1,0 +1,30 @@
+[
+  {
+    "assessment_id": "AS-AI-061-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-061-S01",
+      "AI-061-S02",
+      "AI-061-S04"
+    ],
+    "id": "AI-061-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider documents URL-based drafting and lists download formats. It describes charts and tables as images in editable PowerPoint exports.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-061-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-061-CR-2",
+    "indicator": "Unsupported statements, chart reconstruction minutes and export defects",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

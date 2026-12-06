@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-041-20261206-D3",
+  "blockers": [
+    "Approve a vendor-permitted non-personal test fixture and equivalent reference workflow. Defer execution if no such fixture is available.",
+    "Set style and preservation standards. Compare rejection rates and correction time.",
+    "Verify access, processing location, deletion and usage rights. Exclude real photos and employee information from exploratory testing.",
+    "Verify offline export and deletion with test material. Keep the independent conventional workflow ready."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-041-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess only documented team invitation, administration and headshot handoff. No image upload or personal participation. Trial requires an authorized rights-cleared test route and verification of access and deletion.",
+  "review_trigger": "Review on role, retention or asset terms changes, or on authorized non-production evidence.",
+  "ring": "Assess",
+  "tool_id": "AI-041"
+}

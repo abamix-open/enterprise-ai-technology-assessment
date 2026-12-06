@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-066-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-066-S01",
+      "AI-066-S03"
+    ],
+    "id": "AI-066-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The terms describe styled PPTX export and a default personal, non-commercial platform use license unless otherwise agreed.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-066-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-066-CR-2",
+    "indicator": "Unsupported assertions, editable slide elements and editor minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

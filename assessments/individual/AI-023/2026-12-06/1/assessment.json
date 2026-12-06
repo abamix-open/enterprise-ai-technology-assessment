@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-023-CR-1",
+    "AI-023-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the documented current read-only assistant design for fictional policy documents. Exclude roadmap features, connectors with write access and real deployment.",
+  "deployment": "Customer-tenant deployment design",
+  "edition": "Current Supporthub read-only assistant design",
+  "evidence_ids": [
+    "AI-023-S01",
+    "AI-023-S02",
+    "AI-023-S03"
+  ],
+  "geography": "Actual inference and processing locations unverified",
+  "id": "AS-AI-023-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Desk assessment limited to fictional policy documents and the documented current assistant design. Exclude roadmap features, external writers, production connectors and any deployment. Publisher descriptions do not establish tenant isolation or actual model data flow."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Edition, inference model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "plugnpl.ai in an isolated Azure evaluation environment for read-only answers over a synthetic policy collection.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare the same fictional policy questions against a minimal managed retrieval workflow with identical source documents."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-023-S01",
+        "AI-023-S03"
+      ],
+      "text": "Record infrastructure inventory, chosen model, permissions and document update behavior [AI-023-S01]. The provider identifies the tenant deployment model and distinguishes the customer, deployer, Azure and model provider roles. [AI-023-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-023-S01",
+        "AI-023-S02"
+      ],
+      "text": "Scope covers an isolated tenant project and read-only synthetic document retrieval. Agents that act on other systems are outside scope [AI-023-S01, AI-023-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify deployment entitlement, maintainership and supported upgrade and removal procedures."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure deployment effort, correctness, response latency and ability to restore before expanding scope."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check source attribution and handling of ambiguous policies. Retain human review for business decisions."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify actual endpoint and data paths as well as workload roles and retention. Use no client data or production credentials."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Tenant deployment may improve visibility. Additional services and model configuration add operating responsibilities."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the documented current read-only assistant design for fictional policy documents. Exclude roadmap features, connectors with write access and real deployment."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-023",
+  "version": "1.0.0"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-010-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-010-S01",
+      "AI-010-S02"
+    ],
+    "id": "AI-010-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider describes writing spreadsheet formulas and downloading an XLSX from the AI Sheets workflow.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-010-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-010-CR-2",
+    "indicator": "Unsupported cells, export defects and reviewer time",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

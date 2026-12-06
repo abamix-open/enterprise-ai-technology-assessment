@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-024-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-024-S01",
+      "AI-024-S03"
+    ],
+    "id": "AI-024-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The externally hosted case record names Predictwiser.Cloud and describes an ERP data handoff and review of planning proposals.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-024-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-024-CR-2",
+    "indicator": "Mean absolute error, signed bias and planner minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "units and minutes",
+    "value": "Decision readiness"
+  }
+]

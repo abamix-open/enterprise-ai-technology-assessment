@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-006-20261206-D3",
+  "blockers": [
+    "Approve fully fictional scripts and reference notes prepared with a dental domain reviewer.",
+    "Use a clinical reviewer for fictional note fidelity and verify approval before any transfer. Exclude billing submission and all patient data.",
+    "Confirm test access, retention and review controls. Stop on unintended transmission and keep all billing submissions and production systems out of scope.",
+    "Verify reviewers can retain fictional source notes and abandon automated drafting without any transfer to a practice system."
+  ],
+  "category_id": "D12",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-006-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess only the documented fictional note drafting and reviewer workflow. Clinical recommendations, billing submission and use of patient records are excluded.",
+  "review_trigger": "Review on workflow, terms or approval changes, or on authorized fictional note review.",
+  "ring": "Assess",
+  "tool_id": "AI-006"
+}

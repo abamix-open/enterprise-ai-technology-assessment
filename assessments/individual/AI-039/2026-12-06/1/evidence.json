@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes tickets and live human handoff with conversation context."
+    ],
+    "grade": "G5",
+    "id": "AI-039-S01",
+    "independence": "Provider",
+    "issuer": "Chatbase",
+    "limitations": "Actual queue routing, context fidelity and entitlement need controlled verification.",
+    "title": "Chatbase Helpdesk",
+    "url": "https://www.chatbase.com/features/helpdesk",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Chatbase describes private agent visibility and publishes its security and data handling statements."
+    ],
+    "grade": "G3",
+    "id": "AI-039-S02",
+    "independence": "Provider",
+    "issuer": "Chatbase",
+    "limitations": "Provider statements require contract and configuration review for a selected plan.",
+    "title": "Chatbase Security",
+    "url": "https://www.chatbase.com/security",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider distinguishes ticket escalation, Zendesk Messaging and live chat via Sunshine."
+    ],
+    "grade": "G3",
+    "id": "AI-039-S03",
+    "independence": "Provider",
+    "issuer": "Chatbase",
+    "limitations": "Actual entitlement, queue fallback and transcript disclosure remain untested.",
+    "title": "Chatbase integration guide for Zendesk",
+    "url": "https://www.chatbase.co/blog/ai-agents-zendesk-integration",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

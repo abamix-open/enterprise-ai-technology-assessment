@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-047-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-047-S01",
+      "AI-047-S03"
+    ],
+    "id": "AI-047-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider describes structured Excel and JSON inputs and a human quality-control step for data-based text generation.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-047-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-047-CR-2",
+    "indicator": "Incorrect facts, unintended changes and operator minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

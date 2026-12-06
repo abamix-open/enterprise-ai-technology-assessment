@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-059-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-059-S01"
+    ],
+    "id": "AI-059-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider documents Smart Slides and export to editable PowerPoint.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-059-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-059-CR-2",
+    "indicator": "Correction minutes and editable objects preserved",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "minutes and counts",
+    "value": "Decision readiness"
+  }
+]

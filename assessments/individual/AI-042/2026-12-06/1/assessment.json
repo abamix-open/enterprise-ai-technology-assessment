@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-042-CR-1",
+    "AI-042-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial depends on intelligibility, revision cost and audio portability.",
+  "deployment": "Provider-hosted narration editor",
+  "edition": "Genny Short Voiceover, entitlement unverified",
+  "evidence_ids": [
+    "AI-042-S01",
+    "AI-042-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-042-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a built-in voice and fictional script. Exclude cloning and real recordings. WAV is documented for Short Voiceover. Actual entitlement, usage rights, pronunciation, editor compatibility and effort remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service and voice versions unverified",
+  "recommendation": "Assess",
+  "scenario": "Built-in Genny voice for a short fictional training narration. Voice cloning and real recordings are outside scope.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a scripted module with the same passage recorded by an authorized narrator. Review dates, abbreviations and fictional names against the approved text."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-042-S01",
+        "AI-042-S02"
+      ],
+      "text": "Generate a short narration and apply script-level pronunciation corrections where needed [AI-042-S01, AI-042-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-042-S01"
+      ],
+      "text": "Scope covers one built-in voice and short voiceover WAV output [AI-042-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm selected voice, project mode and plan limits before testing."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure time to approve both initial audio and a revised line. Inspect for pacing changes and cuts."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Have suitable listeners review pronunciation, naturalness and suitability for the audience. Retain the approved written transcript."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use only synthetic script and built-in voices. Verify processing terms and usage rights before considering external use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Quick retakes can improve turnaround. Phonetic rewrites can diverge from the approved script and require separate version tracking."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial depends on intelligibility, revision cost and audio portability."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-042",
+  "version": "1.0.0"
+}

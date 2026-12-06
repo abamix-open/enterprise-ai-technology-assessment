@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-028-CR-1",
+    "AI-028-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the documented single-page Markdown interface on evaluator-owned public fixtures. Confirm fidelity, explicit failure behaviour and an approved collection boundary before Trial.",
+  "deployment": "Provider-hosted document extraction",
+  "edition": "Hosted single-page Scrape API v2",
+  "evidence_ids": [
+    "AI-028-S01",
+    "AI-028-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-028-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Scope covers Markdown extraction from evaluator-owned public fixtures only. Exclude credentials, private targets, crawling, and browser actions. Fidelity, failure handling and processing terms remain to be verified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and plan unverified",
+  "recommendation": "Assess",
+  "scenario": "Managed Firecrawl single-page Markdown extraction on a small allowlist of public test pages controlled by the evaluator.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a basic parser and Firecrawl on the same fixtures, including an ordinary page, a rendered page and a page with a table."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-028-S01",
+        "AI-028-S02"
+      ],
+      "text": "Compare extracted headings, links and cell values with a hand-checked reference [AI-028-S01]. The provider documents a single-page Markdown response with HTTP failure cases. [AI-028-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-028-S01"
+      ],
+      "text": "Scope covers one request per allowed page and Markdown plus metadata [AI-028-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record interface version, parameters and selected plan. Measure time on the same fixture set."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Test explicit failure on unavailable content and attribute successful records to their correct URLs and timestamps."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review missing footnotes, caveats and source attributions before extracted text feeds a downstream tool."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use only evaluator-owned public fixtures and document access authorization. Stop on any unapproved URL or data transfer."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Hosted rendering may reduce parser upkeep. Content filtering can discard qualifications or change reading order."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the documented single-page Markdown interface on evaluator-owned public fixtures. Confirm fidelity, explicit failure behaviour and an approved collection boundary before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-028",
+  "version": "1.0.0"
+}

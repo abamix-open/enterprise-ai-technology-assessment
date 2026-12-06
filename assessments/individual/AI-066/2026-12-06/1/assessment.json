@@ -1,0 +1,77 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-066-CR-1",
+    "AI-066-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the published fictional pitch-deck drafting workflow. Enterprise access and use require separate written rights confirmation before Trial.",
+  "deployment": "Provider-hosted presentation drafting",
+  "edition": "Pitch deck drafting and styled PPTX export",
+  "evidence_ids": [
+    "AI-066-S01",
+    "AI-066-S02",
+    "AI-066-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-066-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a fictional founder brief only. Exclude live fundraising, third-party materials and investor matching. Terms describe default personal and non-commercial use unless otherwise agreed. Enterprise rights, export fidelity and processing terms remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Plan and service version unverified",
+  "recommendation": "Assess",
+  "scenario": "PitchGrade pitch-deck drafting from a fictional founder brief.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare the draft against the existing investor-deck template using a fixed fictional company brief and a human editor."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-066-S01",
+        "AI-066-S03"
+      ],
+      "text": "Draft from source facts and review the resulting slides. Measure which elements can still be edited in PPTX [AI-066-S01]. The terms describe styled PPTX export and a default personal, non-commercial platform use license unless otherwise agreed. [AI-066-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-066-S01"
+      ],
+      "text": "Scope covers first-draft slides in one language and PPTX handoff [AI-066-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-066-S02"
+      ],
+      "text": "Record plan and export entitlement at the time of any future test [AI-066-S02]."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Check repeatability of required sections and whether the same deck opens offline in the intended editor."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Treat scores and recommendations as drafting feedback. Human reviewers check every numerical and market claim."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-066-S02"
+      ],
+      "text": "Exclude fundraising data and personal information. Confirm sharing, deletion and processor terms for the test account [AI-066-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "An initial structure can reduce blank-page effort. Invented traction and market figures would add review cost."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the published fictional pitch-deck drafting workflow. Enterprise access and use require separate written rights confirmation before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-066",
+  "version": "1.0.0"
+}

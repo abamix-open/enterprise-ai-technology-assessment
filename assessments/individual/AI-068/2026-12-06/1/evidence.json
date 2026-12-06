@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents native vector editing and SVG export."
+    ],
+    "grade": "G3",
+    "id": "AI-068-S01",
+    "independence": "Provider",
+    "issuer": "Recraft",
+    "limitations": "No SVG was inspected, reopened or edited independently.",
+    "title": "Vector Editor",
+    "url": "https://www.recraft.ai/vector-editor",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes plan-dependent visibility and commercial-use terms."
+    ],
+    "grade": "G3",
+    "id": "AI-068-S02",
+    "independence": "Provider",
+    "issuer": "Recraft",
+    "limitations": "No account entitlement, applicable agreement or rights to particular inputs and outputs were verified.",
+    "title": "Plans and pricing",
+    "url": "https://www.recraft.ai/pricing",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

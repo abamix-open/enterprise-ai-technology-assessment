@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-007-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-007-S01"
+    ],
+    "id": "AI-007-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Stability AI distributes a named text-to-image checkpoint with documented inference support.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-007-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-007-CR-2",
+    "indicator": "Accepted assets, peak accelerator memory and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts, gigabytes and minutes",
+    "value": "Decision readiness"
+  }
+]

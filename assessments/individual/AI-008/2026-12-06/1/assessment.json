@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-008-CR-1",
+    "AI-008-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial depends on measured fidelity and controllable handling.",
+  "deployment": "Provider-hosted image upscaler",
+  "edition": "Precision image upscaling, plan unverified",
+  "evidence_ids": [
+    "AI-008-S01",
+    "AI-008-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-008-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use rights-cleared synthetic images only. Keep real product imagery out of scope. Verify plan entitlement, usage rights, retention and fidelity against the reference before Trial."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Magnific Precision upscaling for synthetic catalogue illustrations with a known high-resolution reference.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Downsample original synthetic illustrations, upscale them with Magnific and ordinary interpolation, and compare both to the retained originals."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-008-S01"
+      ],
+      "text": "Check label accuracy, silhouette and visual noise at the same target resolution [AI-008-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-008-S01"
+      ],
+      "text": "Scope covers one Precision configuration and synthetic objects. Creative enhancement is outside the fidelity test [AI-008-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-008-S01",
+        "AI-008-S02"
+      ],
+      "text": "Record selected plan, model, preset and scale before execution [AI-008-S01, AI-008-S02]."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure material changes and correction time on text, fine lines and high-contrast shapes."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Keep original provenance and avoid representing enhanced details as evidence of actual appearance."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic, rights-cleared artwork. Check visibility, retention and output licensing before introducing real design material."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Higher-resolution outputs may reduce manual retouching. Added or distorted detail can misrepresent a product."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial depends on measured fidelity and controllable handling."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-008",
+  "version": "1.0.0"
+}

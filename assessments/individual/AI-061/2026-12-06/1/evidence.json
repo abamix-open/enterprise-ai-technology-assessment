@@ -1,0 +1,58 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The documented AI drafting workflow uses a website URL as input and allows subsequent editing. The provider describes downloads as a subscription feature."
+    ],
+    "grade": "G3",
+    "id": "AI-061-S01",
+    "independence": "Provider",
+    "issuer": "Slidebean",
+    "limitations": "No reproduction or validation of generated content was performed.",
+    "title": "AI Pitch Deck Generator",
+    "url": "https://slidebean.com/knowledge-base/article/ai-pitch-deck-generator",
+    "version_or_date": "Last updated 2025-05-29"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider distinguishes static and editable PowerPoint files. It documents image-only charts and tables and possible premium-font substitution."
+    ],
+    "grade": "G3",
+    "id": "AI-061-S02",
+    "independence": "Provider",
+    "issuer": "Slidebean",
+    "limitations": "Check the selected editor, exact fonts, material data values and reconstruction effort.",
+    "title": "Editable PPT exports",
+    "url": "https://slidebean.com/knowledge-base/article/editable-ppt-exports",
+    "version_or_date": "Last updated 2025-01-15"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes public, link-based and team sharing options, plus separately assigned editing rights."
+    ],
+    "grade": "G3",
+    "id": "AI-061-S03",
+    "independence": "Provider",
+    "issuer": "Slidebean",
+    "limitations": "The documentation does not establish actual access or processing settings for the intended tenant.",
+    "title": "Sharing and Collaborating",
+    "url": "https://slidebean.com/knowledge-base/article/sharing-and-collaborating",
+    "version_or_date": "Last updated 2025-05-29"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents subscription-based downloads in PowerPoint, PDF and offline HTML and lists limitations by format."
+    ],
+    "grade": "G3",
+    "id": "AI-061-S04",
+    "independence": "Provider",
+    "issuer": "Slidebean",
+    "limitations": "The account entitlement and fidelity of generated files remain unverified.",
+    "title": "Download a presentation",
+    "url": "https://slidebean.com/knowledge-base/article/download-a-presentation",
+    "version_or_date": "Last updated 2025-01-15"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-031-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-031-S01",
+      "AI-031-S02"
+    ],
+    "id": "AI-031-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The public directory displays a direct provider URL on this example entry and identifies the proxy shutdown.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-031-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-031-CR-2",
+    "indicator": "Verified pointers, mismatches and search time",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

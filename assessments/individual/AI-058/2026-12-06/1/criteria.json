@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-058-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-058-S01",
+      "AI-058-S02"
+    ],
+    "id": "AI-058-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Current provider documentation describes editable hosted slides and PDF export.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-058-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-058-CR-2",
+    "indicator": "Unsupported assertions, critical PDF content omissions and correction minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

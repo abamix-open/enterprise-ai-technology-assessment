@@ -1,0 +1,76 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-022-CR-1",
+    "AI-022-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the documented Process.Science Power BI visual and event-log inputs. Confirm role isolation, output counts, refresh and egress before Trial.",
+  "deployment": "Power BI visual and synthetic event log",
+  "edition": "ps4pbi Power BI integration",
+  "evidence_ids": [
+    "AI-022-S01",
+    "AI-022-S02",
+    "AI-022-S03"
+  ],
+  "geography": "Model hosting and visual data egress unverified",
+  "id": "AS-AI-022-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use only synthetic invoice events. Verify mapping, compatibility, egress and actual row-level security. Provider describes the visual and the native documentation supports only the reference comparator."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Visual and environment versions unverified",
+  "recommendation": "Assess",
+  "scenario": "Process mining in Power BI for synthetic invoice approval event logs.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare the custom visual against a native Power BI report using the same synthetic variant counts and cycle-time calculations."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-022-S01",
+        "AI-022-S02",
+        "AI-022-S03"
+      ],
+      "text": "Model case ID, activity and timestamp. Use held-out traces for variant and duration checks [AI-022-S01, AI-022-S02]. Microsoft corroborates event-log input conventions for its native process-mining capability. [AI-022-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-022-S01"
+      ],
+      "text": "Scope is limited to the Power BI integration [AI-022-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify intended Power BI mode, visual version and licensing with the vendor."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure refresh and interaction time on representative volumes. Test ambiguous timestamps and missing events."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Use aggregate process indicators. Missing events and different teams' workload mixes can distort comparisons."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-022-S01"
+      ],
+      "text": "Test two scoped roles and inspect visual data flows before introducing real event data [AI-022-S01]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Existing BI models can simplify access. Missing or misordered events can produce misleading process maps."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the documented Process.Science Power BI visual and event-log inputs. Confirm role isolation, output counts, refresh and egress before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-022",
+  "version": "1.0.0"
+}

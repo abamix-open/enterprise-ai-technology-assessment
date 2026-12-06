@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents Smart Slides and export to editable PowerPoint."
+    ],
+    "grade": "G3",
+    "id": "AI-059-S01",
+    "independence": "Provider",
+    "issuer": "Beautiful.ai",
+    "limitations": "Product information does not establish fidelity for the selected template.",
+    "title": "Beautiful.ai PowerPoint integration",
+    "url": "https://www.beautiful.ai/integrations/powerpoint",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The export guide distinguishes editable PowerPoint from image exports and identifies font and animation limitations."
+    ],
+    "grade": "G3",
+    "id": "AI-059-S02",
+    "independence": "Provider",
+    "issuer": "Beautiful.ai",
+    "limitations": "Export entitlement and fidelity require verification in the planned subscription.",
+    "title": "Exporting your slides and presentations",
+    "url": "https://support.beautiful.ai/hc/en-us/articles/30629528652685-Exporting-your-slides-and-presentations",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

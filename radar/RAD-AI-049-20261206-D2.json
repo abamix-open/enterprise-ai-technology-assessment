@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-049-20261206-D2",
+  "blockers": [
+    "Approve two fictional fact sets, brand profiles, channel constraints and manual reference materials.",
+    "Set thresholds for accuracy and edit time. Alternate projects to verify that brand facts stay distinct.",
+    "Confirm tenant access and deletion controls. Use synthetic materials and keep distribution outside scope.",
+    "Export accepted copy and retain portable briefs and profiles. Reproduce the workflow using the standard editor."
+  ],
+  "category_id": "D09",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-049-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D09. Trial requires evidence of brand separation, accurate text and practical editorial savings.",
+  "review_trigger": "Review on Brand Identity, project access or export changes, or on controlled editorial results.",
+  "ring": "Assess",
+  "tool_id": "AI-049"
+}

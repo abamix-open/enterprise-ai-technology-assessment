@@ -1,0 +1,75 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-034-CR-1",
+    "AI-034-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence for documented workflow fit. Trial requires an authorized workspace and controlled evidence for character error rate, reviewer effort and structured export fidelity.",
+  "deployment": "Provider-hosted browser workflow",
+  "edition": "Browser transcription with PAGE XML export",
+  "evidence_ids": [
+    "AI-034-S01",
+    "AI-034-S02",
+    "AI-034-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-034-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Desk assessment only, restricted to the documented workflow for synthetic German handwriting. No samples were uploaded. Accuracy, reviewer effort, PAGE XML fidelity and institutional rights and processing remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model, plan and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Documented browser transcription and PAGE XML export for a synthetic German handwriting workflow with human review.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare reviewer minutes and character error rate against independently prepared manual reference transcriptions."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-034-S01",
+        "AI-034-S02",
+        "AI-034-S03"
+      ],
+      "text": "Current guidance documents browser recognition, correction and PAGE XML download. Historical research independently describes the XML coordinate linkage [AI-034-S01, AI-034-S02, AI-034-S03]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-034-S01",
+        "AI-034-S02"
+      ],
+      "text": "Scope covers READ-COOP Transkribus browser recognition, human correction and PAGE XML download for a synthetic German archive exercise [AI-034-S01, AI-034-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify the account entitlement, model ID and availability of the exact browser export path before any controlled activity."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Check page linkage, coordinates, reading order and batch completeness on a held-out synthetic set. Verify manual recovery."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Compare error rates across synthetic handwriting and scan quality. Require human review of names, dates and uncertain passages."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "No samples were uploaded. Verify permitted workspace, access, retention and processing terms. Keep real archival material and identifiable data outside the proposed test."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Structured export permits a bounded portability check. Reading order, critical names and manual correction effort remain unknown."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence for documented workflow fit. Trial requires an authorized workspace and controlled evidence for character error rate, reviewer effort and structured export fidelity."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-034",
+  "version": "1.0.0"
+}

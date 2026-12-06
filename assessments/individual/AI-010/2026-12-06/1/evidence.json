@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Genspark documents web and file inputs, data analysis and XLSX export."
+    ],
+    "grade": "G3",
+    "id": "AI-010-S01",
+    "independence": "Provider",
+    "issuer": "Genspark",
+    "limitations": "This does not establish citation preservation, formula correctness or bounded data collection.",
+    "title": "AI Sheets help center",
+    "url": "https://www.genspark.ai/helpcenter/ai-sheets",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes writing spreadsheet formulas and downloading an XLSX from the AI Sheets workflow."
+    ],
+    "grade": "G3",
+    "id": "AI-010-S02",
+    "independence": "Provider",
+    "issuer": "Genspark",
+    "limitations": "The same provider supplies both sources. Formula accuracy, citation survival and live data boundaries remain unverified.",
+    "title": "Genspark AI spreadsheet generator",
+    "url": "https://secc2.genspark.ai/tools/ai-spreadsheet-generator",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

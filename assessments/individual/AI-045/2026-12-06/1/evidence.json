@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Jasper documents constructing a brand voice from supplied text, files or URLs and choosing visibility."
+    ],
+    "grade": "G3",
+    "id": "AI-045-S01",
+    "independence": "Provider",
+    "issuer": "Jasper",
+    "limitations": "Tone adherence and actual workspace access require testing.",
+    "title": "Brand Voice",
+    "url": "https://help.jasper.ai/hc/en-us/articles/18618693085339-Brand-Voice",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Jasper documents storing reusable context and selecting knowledge asset visibility."
+    ],
+    "grade": "G3",
+    "id": "AI-045-S02",
+    "independence": "Provider",
+    "issuer": "Jasper",
+    "limitations": "The guide does not establish faithful use of facts or immediate propagation of changes.",
+    "title": "Knowledge Base",
+    "url": "https://help.jasper.ai/hc/en-us/articles/18618707176347-Knowledge-Base",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]
