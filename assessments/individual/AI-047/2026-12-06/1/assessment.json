@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-047-CR-1",
+    "AI-047-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess drafting catalogue copy from synthetic structured records and human review. Keep production integrations and publishing outside scope. Compare field fidelity and updates before Trial.",
+  "deployment": "Hosted content automation",
+  "edition": "Structured-data drafting workspace",
+  "evidence_ids": [
+    "AI-047-S01",
+    "AI-047-S02",
+    "AI-047-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-047-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use synthetic product attribute records only. Exclude live integrations and publishing. Exact data mappings, rights, entitlement, output fidelity, update propagation and editorial effort remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Edition and engine build unverified",
+  "recommendation": "Assess",
+  "scenario": "Draft catalogue descriptions for synthetic writing instruments using structured attributes and human review.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a template-driven baseline and Retresco using the same product records and revisions."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-047-S02",
+        "AI-047-S03"
+      ],
+      "text": "Map approved attributes to candidate text. Check that edits to selected inputs change only the expected descriptions [AI-047-S02]. The provider describes structured Excel and JSON inputs and a human quality-control step for data-based text generation. [AI-047-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-047-S01"
+      ],
+      "text": "Scope covers one fictional product family and one locale. Live catalogue integration is outside scope [AI-047-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm supported import, plan, export format and revision controls before test execution."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure template setup time, reviewer corrections, propagation delay and handling of null attributes."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check that outputs preserve units and qualifiers and do not invent performance or environmental claims."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic descriptions and attribute data. Verify contracts, rights, role access and workspace removal before considering commercial data."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Reusable text models may reduce repeated work. Upfront mapping and incorrect inheritance across product variants can offset savings."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess drafting catalogue copy from synthetic structured records and human review. Keep production integrations and publishing outside scope. Compare field fidelity and updates before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-047",
+  "version": "1.0.0"
+}

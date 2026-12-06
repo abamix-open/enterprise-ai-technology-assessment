@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-047-20261206-D3",
+  "blockers": [
+    "Approve synthetic catalogue rows, attribute rules and a manual template comparator.",
+    "Require accurate mandatory attributes. Compare setup and review time, including after updating one shared and one variant-level field.",
+    "Confirm workspace controls and data handling. Keep live catalogue writes and client information outside scope.",
+    "Export approved descriptions with record identifiers, retain mappings independently and restore the reference templates."
+  ],
+  "category_id": "D09",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-047-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess drafting catalogue copy from synthetic structured records and human review. Keep production integrations and publishing outside scope. Compare field fidelity and updates before Trial.",
+  "review_trigger": "Review on changes to data inputs or export, or on controlled catalogue drafting results.",
+  "ring": "Assess",
+  "tool_id": "AI-047"
+}
