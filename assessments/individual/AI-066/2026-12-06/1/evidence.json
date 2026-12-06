@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes prompt-based deck drafting, a slide review feature and PPTX download."
+    ],
+    "grade": "G5",
+    "id": "AI-066-S01",
+    "independence": "Provider",
+    "issuer": "PitchGrade",
+    "limitations": "Operating results and export quality are unverified.",
+    "title": "AI Pitch Deck Generator",
+    "url": "https://pitchgrade.com/ai-pitch-deck-generator",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes third-party model processing and plan-specific export options."
+    ],
+    "grade": "G3",
+    "id": "AI-066-S02",
+    "independence": "Provider",
+    "issuer": "PitchGrade",
+    "limitations": "The applicable contract, processing terms and current UI entitlement require review.",
+    "title": "PitchGrade FAQ",
+    "url": "https://www.pitchgrade.com/faq",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The terms describe styled PPTX export and a default personal, non-commercial platform use license unless otherwise agreed."
+    ],
+    "grade": "G3",
+    "id": "AI-066-S03",
+    "independence": "Provider",
+    "issuer": "PitchGrade",
+    "limitations": "A public description does not establish enterprise-use rights, export editability, processing configuration or client confidentiality.",
+    "title": "PitchGrade terms",
+    "url": "https://pitchgrade.com/terms",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

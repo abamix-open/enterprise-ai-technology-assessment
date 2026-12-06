@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-036-20261206-D4",
+  "blockers": [
+    "Confirm account and plan scope. Approve a synthetic prompt set and comparator.",
+    "Set accuracy and record-completeness thresholds and verify repeat runs under distinct selected model labels.",
+    "Confirm processing terms, access and record deletion. Exclude client content and external connections.",
+    "Retain prompt, outputs and model metadata outside the service and repeat using the reference workflow."
+  ],
+  "category_id": "D01",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-036-20261206-D4",
+  "next_review": "2027-03-06",
+  "rationale": "Assess the German ChatX text interface using fictional prompts only. Verify accurate model labels, reproducibility, portability and processing terms before Trial.",
+  "review_trigger": "Review on text model labels, domain or data handling changes, or on controlled comparisons.",
+  "ring": "Assess",
+  "tool_id": "AI-036"
+}
