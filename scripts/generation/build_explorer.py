@@ -14,6 +14,24 @@ sys.path.insert(0, str(ROOT / "scripts/validation"))
 from validate import read_json, validate_catalogue, validators
 
 
+SITE_POLICY = "default-src 'none'; script-src 'self' https://js.hsforms.net https://js-eu1.hsforms.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' https://forms-eu1.hsforms.com; connect-src https://forms-eu1.hsforms.com https://api-eu1.hsforms.com; frame-src 'self' https://forms-eu1.hsforms.com https://js-eu1.hsforms.net; base-uri 'none'; form-action https://forms-eu1.hsforms.com https://api-eu1.hsforms.com"
+
+
+def site_frame(html, prefix="", *, catalogue=False):
+    home = prefix + "index.html"
+    for part in ("header", "footer"):
+        template = (ROOT / "explorer" / f"{part}.html").read_text(encoding="utf-8")
+        markup = template.format(
+            home=home,
+            catalogue="" if catalogue else home,
+            logo=prefix + "abamix-logo.svg",
+            contact=prefix + "kontakt/",
+            forms_script=prefix + "forms.js",
+        )
+        html = html.replace(f"@@SITE_{part.upper()}@@", markup)
+    return html.replace("@@SITE_POLICY@@", SITE_POLICY)
+
+
 def write_reading_view(output, report, assessment_id, title):
     source = output / report
     page = source.with_suffix(".html")
@@ -24,23 +42,34 @@ def write_reading_view(output, report, assessment_id, title):
     markdown = mistune.create_markdown(escape=True, plugins=["table"])
     body = markdown(source.read_text(encoding="utf-8"))
     page.write_text(
-        f'''<!doctype html>
-<html lang="en">
+        site_frame(f'''<!doctype html>
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>{label} · Assessment report</title>
+<meta http-equiv="Content-Security-Policy" content="@@SITE_POLICY@@">
+<title>{label} · Bewertungsbericht | abamix</title>
 <link rel="stylesheet" href="{prefix}style.css">
 </head>
 <body class="report-page">
+<a class="skip" href="#report">Zum Bewertungsbericht</a>
+@@SITE_HEADER@@
 <main>
-<a class="back" lang="de" href="{back}">← Zurück zu {label} im Katalog</a>
-<div class="report-body">{body}</div>
+  <header class="page-header">
+    <div class="container">
+      <p class="eyebrow">Bewertungsbericht · Englisch</p>
+      <p class="report-title">{label}</p>
+      <a class="back btn secondary compact" href="{back}">Zurück zu {label} im Katalog</a>
+    </div>
+  </header>
+  <div class="container report-container">
+    <article id="report" class="report-body panel" lang="en">{body}</article>
+  </div>
 </main>
+@@SITE_FOOTER@@
 </body>
 </html>
-''', encoding="utf-8",
+''', prefix), encoding="utf-8",
     )
 
 
@@ -68,10 +97,16 @@ def build(output):
     template = (ROOT / "explorer/index.html").read_text()
     output.mkdir(parents=True, exist_ok=False)
     (output / "index.html").write_text(
-        template.replace("@@PUBLIC_RECORDS@@", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")),
+        site_frame(template, catalogue=True).replace("@@PUBLIC_RECORDS@@", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")),
         encoding="utf-8",
     )
-    for name in ("app.js", "style.css"):
+    contact = output / "kontakt" / "index.html"
+    contact.parent.mkdir()
+    contact_template = (ROOT / "explorer/contact.html").read_text(encoding="utf-8")
+    contact.write_text(site_frame(contact_template, "../"), encoding="utf-8")
+    form_template = (ROOT / "explorer/contact-form.html").read_text(encoding="utf-8")
+    contact.with_name("formular.html").write_text(site_frame(form_template), encoding="utf-8")
+    for name in ("app.js", "style.css", "abamix-logo.svg", "forms.js", "forms.css"):
         shutil.copyfile(ROOT / "explorer" / name, output / name)
     shutil.copytree(ROOT / "explorer/fonts", output / "fonts")
     reports = set(report_sources.values())

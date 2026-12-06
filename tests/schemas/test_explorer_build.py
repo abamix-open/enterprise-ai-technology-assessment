@@ -46,7 +46,8 @@ class ExplorerBuildTests(unittest.TestCase):
             paths |= {path.with_suffix(".md") for path in paths}
             paths.add(Path("assessments/AI-021/arize-phoenix-assessment-v1.0.md"))
             assets = {
-                "index.html", "app.js", "style.css", "LICENSE", "fonts/LICENSE",
+                "index.html", "app.js", "style.css", "abamix-logo.svg", "forms.js",
+                "forms.css", "kontakt/index.html", "kontakt/formular.html", "LICENSE", "fonts/LICENSE", "fonts/fonts.css",
                 "fonts/ibm-plex-sans-latin-400-normal.woff2",
                 "fonts/ibm-plex-sans-latin-600-normal.woff2",
             }

@@ -51,8 +51,12 @@ function renderRecord(record) {
   const top = document.createElement('div');
   top.className = 'card-header';
   article.append(top);
-  add(top, 'h3', tool.name);
-  add(top, 'span', assessment ? recommendation(record) : 'Ohne Bewertung').className = 'ring';
+  const marker = add(top, 'span', tool.name.slice(0, 1));
+  marker.className = 'card-icon';
+  marker.setAttribute('aria-hidden', 'true');
+  const identity = add(top, 'div', '');
+  add(identity, 'h3', tool.name);
+  add(identity, 'span', assessment ? recommendation(record) : 'Ohne Bewertung').className = 'badge';
   add(article, 'p', domains.map(id => domainNames.get(id)).join(' · ')).className = 'muted';
   if (!assessment) return article;
 
@@ -96,8 +100,10 @@ function renderRecord(record) {
   actions.className = 'card-actions';
   const link = add(actions, 'a', 'Bericht lesen (Englisch)');
   link.href = assessment.report;
+  link.className = 'btn primary compact';
   const compare = add(actions, 'button', 'Zum Vergleich hinzufügen');
   compare.type = 'button';
+  compare.className = 'btn secondary compact';
   compare.addEventListener('click', () => {
     if (!selectors.some(select => select.value === assessment.id)) {
       const slot = selectors.find(select => !select.value) ?? selectors[1];

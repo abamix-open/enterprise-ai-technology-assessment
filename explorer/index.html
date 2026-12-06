@@ -4,42 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="KI-Technologien anhand veröffentlichter Bewertungen, Quellen und Voraussetzungen für einen Praxistest einordnen.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="@@SITE_POLICY@@">
 <title>KI-Technologiekatalog | abamix</title>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#browse">Zu den Bewertungen</a>
-<div class="masthead">
-  <div class="mast-inner"><a class="brand" href="index.html">abamix<span> / </span>KI-Technologiekatalog</a>
-  <nav aria-label="Katalognavigation"><a href="#browse">Bewertungen</a><a href="#radar-title">Radar</a><a href="#comparison-title">Vergleichen</a></nav></div>
-</div>
+@@SITE_HEADER@@
 <main>
-<header class="hero">
-  <div>
-    <p class="edition">Version 1.0</p>
-    <h1>KI-Technologien<br>fundiert bewerten</h1>
+<header class="page-header">
+  <div class="container">
+    <p class="eyebrow">KI-Technologiekatalog</p>
+    <h1>KI-Technologien fundiert bewerten</h1>
     <p class="intro">Prüfen Sie, für welchen Einsatz eine KI-Technologie bewertet wurde, worauf die Empfehlung beruht und welche Nachweise für einen Praxistest fehlen.</p>
-    <div class="actions"><a class="primary" href="#browse">Bewertungen ansehen</a><a class="secondary" href="#radar-title">Technologieradar öffnen <span aria-hidden="true">↗</span></a></div>
+    <div class="actions">
+      <a class="btn primary" href="#browse">Bewertungen ansehen</a>
+      <a class="btn secondary" href="#radar-title">Technologieradar öffnen</a>
+    </div>
   </div>
-  <aside class="snapshot" aria-label="Katalog auf einen Blick"><p>Veröffentlichte Bewertungen</p>
-    <strong id="snapshot-count"></strong><span>Bewertungsstände</span><strong id="domain-count"></strong><span>Technologiebereiche</span>
-  </aside>
 </header>
+<div class="container catalogue-content">
+<div class="catalogue-stats" aria-label="Katalog auf einen Blick">
+  <span class="badge"><strong id="snapshot-count"></strong>&nbsp;Bewertungen</span>
+  <span class="badge"><strong id="domain-count"></strong>&nbsp;Technologiebereiche</span>
+</div>
 <section aria-labelledby="browse">
 <div class="section-head"><h2 id="browse">Bewertungen durchsuchen</h2><p>Filtern Sie nach Technologiebereich oder Empfehlung. Die Bewertungsinhalte und Berichte liegen auf Englisch vor.</p></div>
 <div class="filters">
 <label>Suche<input id="search" type="search" placeholder="Technologie, Anbieter oder Anwendungsfall"></label>
 <label>Technologiebereich<select id="domain"><option value="">Alle Bereiche</option></select></label>
 <label>Empfehlung<select id="ring"><option value="">Alle Empfehlungen</option></select></label>
-<button id="reset" type="button">Filter zurücksetzen</button>
 </div>
-<p id="count" role="status"></p>
+<div class="catalogue-status">
+  <p id="count" role="status"></p>
+  <button id="reset" class="btn secondary compact" type="button">Filter zurücksetzen</button>
+</div>
 <noscript><p>Die Katalogfilter benötigen JavaScript. <a href="assessments/AI-021/arize-phoenix-assessment-v1.0.md">Phoenix-Bewertung lesen (Englisch)</a>.</p></noscript>
 <div id="results"></div>
 </section>
-<section class="radar" aria-labelledby="radar-title">
+<section class="radar panel" aria-labelledby="radar-title">
 <h2 id="radar-title">Technologieradar</h2>
 <p>Die Ringe zeigen von innen nach außen die Empfehlungen Adopt, Trial, Assess und Hold. Öffnen Sie eine Bewertung über einen Punkt oder die Liste. Ihre Katalogfilter gelten auch für das Radar.</p>
 <div class="radar-layout">
@@ -53,7 +57,7 @@
 </div>
 </div>
 </section>
-<section class="comparison" aria-labelledby="comparison-title">
+<section class="comparison panel" aria-labelledby="comparison-title">
 <h2 id="comparison-title">Bewertungen vergleichen</h2>
 <p>Vergleichen Sie Empfehlungen, Einsatzszenarien und Evidenzlücken. Ein Leistungsvergleich setzt vergleichbare Szenarien und Nachweise voraus.</p>
 <div class="filters">
@@ -62,7 +66,8 @@
 </div>
 <div class="table-scroll" id="comparison-result" role="region" aria-label="Vergleichsergebnis" tabindex="0"></div>
 </section>
-<footer><a href="https://abamix.com/tools/tool-explorer/">Zum abamix Tool Explorer</a> · Version 1.0</footer>
+</div>
 </main>
+@@SITE_FOOTER@@
 <script type="application/json" id="data">@@PUBLIC_RECORDS@@</script>
 </body></html>
