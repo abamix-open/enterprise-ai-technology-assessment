@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-042-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-042-S01"
+    ],
+    "id": "AI-042-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider documents a short voiceover mode and WAV download.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-042-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-042-CR-2",
+    "indicator": "Pronunciation errors, retakes and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

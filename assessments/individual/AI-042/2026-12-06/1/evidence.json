@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents a short voiceover mode and WAV download."
+    ],
+    "grade": "G3",
+    "id": "AI-042-S01",
+    "independence": "Provider",
+    "issuer": "LOVO AI",
+    "limitations": "Plan entitlements and output quality require current verification.",
+    "title": "Genny project types",
+    "url": "https://help.lovo.ai/hc/en-us/articles/25793013527833-What-is-the-difference-between-AI-Voice-and-Video-Short-Voiceover-and-Auto-Subtitle-projects",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Genny documents workarounds for pronunciation of numbers, acronyms and place names."
+    ],
+    "grade": "G3",
+    "id": "AI-042-S02",
+    "independence": "Provider",
+    "issuer": "LOVO AI",
+    "limitations": "The guide does not establish error rates or the effort to retain edits.",
+    "title": "Correct pronunciation",
+    "url": "https://help.lovo.ai/hc/en-us/articles/31119529143833-How-can-I-get-the-correct-pronunciation",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

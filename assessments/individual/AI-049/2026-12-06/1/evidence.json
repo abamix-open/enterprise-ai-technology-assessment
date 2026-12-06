@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Creaitor documents specialized templates for headlines, product descriptions and other copy."
+    ],
+    "grade": "G3",
+    "id": "AI-049-S01",
+    "independence": "Provider",
+    "issuer": "Creaitor",
+    "limitations": "No evidence establishes accuracy or stylistic performance on the chosen briefs.",
+    "title": "AI Assistants",
+    "url": "https://help.creaitor.ai/en/articles/6797232-ai-assistants",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Creaitor documents managing project-level brand identity and tone settings."
+    ],
+    "grade": "G3",
+    "id": "AI-049-S02",
+    "independence": "Provider",
+    "issuer": "Creaitor",
+    "limitations": "The older guide requires checking current entitlement and feature coverage.",
+    "title": "Using Brand Identity and Voice",
+    "url": "https://help.creaitor.ai/en/articles/8702267-using-brand-identity-voice",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

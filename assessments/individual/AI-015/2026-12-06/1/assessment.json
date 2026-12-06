@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-015-CR-1",
+    "AI-015-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial requires copy accuracy, private handling and a clean editing fallback.",
+  "deployment": "Provider-hosted image generation",
+  "edition": "Hosted Image app, private-generation entitlement unverified",
+  "evidence_ids": [
+    "AI-015-S01",
+    "AI-015-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-015-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional signage; exclude client assets and personal material. Visibility varies by plan and credit type. Verify private generation, input and output rights, exact text and export fidelity before Trial."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Hosted text-in-image generation for fictional internal signage concepts with a manually typeset reference.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare initial generation plus correction against laying out the same copy in the existing design editor."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-015-S01",
+        "AI-015-S02"
+      ],
+      "text": "Use a fixed list of required labels and manually verify words, character order, accents and punctuation [AI-015-S01]. The web guide documents text in images and plan- or credit-dependent visibility [AI-015-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-015-S01"
+      ],
+      "text": "Scope covers short fictional labels and non-personal graphics from a scoped hosted account [AI-015-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record selected model or interface, plan and available privacy settings before execution."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure exact-text match, usable variations and time to replace incorrect wording. Inspect image import in the standard editor."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check legibility and contrast with a human review. Keep essential wording available as real editable text in delivery materials."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify asset visibility, processing terms and rights before any business content is entered. Use only fictional names and slogans."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Visual exploration can be quick. Rasterized wording can be hard to correct or adapt."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial requires copy accuracy, private handling and a clean editing fallback."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-015",
+  "version": "1.0.0"
+}

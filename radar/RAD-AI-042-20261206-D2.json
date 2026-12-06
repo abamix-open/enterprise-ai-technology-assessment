@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-042-20261206-D2",
+  "blockers": [
+    "Approve a short fictional training passage and a human-recorded reference with authorized use.",
+    "Set thresholds for intelligibility, exact rendering of material values and elapsed time after one revision.",
+    "Verify approved voice and intended output rights, project sharing and deletion. Keep uploads and voice cloning outside scope.",
+    "Open WAV in the standard editor, confirm it matches the approved transcript and re-create the module with the reference narration."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-042-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D08. Trial depends on intelligibility, revision cost and audio portability.",
+  "review_trigger": "Review on voice, project types or export changes, or on controlled narration results.",
+  "ring": "Assess",
+  "tool_id": "AI-042"
+}
