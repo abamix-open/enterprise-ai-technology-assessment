@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents structured export formats and optional speaker and timestamp fields."
+    ],
+    "grade": "G3",
+    "id": "AI-040-S01",
+    "independence": "Provider",
+    "issuer": "Fireflies.ai",
+    "limitations": "Export entitlement and fidelity for the selected meeting platform remain unverified.",
+    "title": "Download transcripts, summaries, and recordings",
+    "url": "https://guide.fireflies.ai/articles/3319752033-Downloading-Transcripts",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The guide describes invite-only behavior and conditions that can prevent a transcript."
+    ],
+    "grade": "G3",
+    "id": "AI-040-S02",
+    "independence": "Provider",
+    "issuer": "Fireflies.ai",
+    "limitations": "Actual calendar behavior and capture failure handling depend on configuration.",
+    "title": "Troubleshoot transcription issues",
+    "url": "https://guide.fireflies.ai/articles/5736968288-troubleshooting-transcription-issues",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

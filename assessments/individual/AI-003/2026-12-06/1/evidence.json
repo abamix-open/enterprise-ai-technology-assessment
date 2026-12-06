@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The handbook describes administration of members, models and knowledge collections."
+    ],
+    "grade": "G3",
+    "id": "AI-003-S01",
+    "independence": "Provider",
+    "issuer": "nele.ai",
+    "limitations": "Access separation, answer quality and removal propagation require controlled verification.",
+    "title": "Team administration",
+    "url": "https://www.nele.ai/de/funktionen/infos-fuer-die-administration",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The guide describes model choices and administrative control of access."
+    ],
+    "grade": "G3",
+    "id": "AI-003-S02",
+    "independence": "Provider",
+    "issuer": "nele.ai",
+    "limitations": "Model availability and permissions can differ by tenant and plan.",
+    "title": "KI-Modelle",
+    "url": "https://www.nele.ai/de/funktionen/wissenswertes/ki-modelle",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

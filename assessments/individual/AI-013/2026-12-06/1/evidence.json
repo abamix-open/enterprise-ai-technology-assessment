@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Lovable documents synchronizing project code with GitHub."
+    ],
+    "grade": "G3",
+    "id": "AI-013-S01",
+    "independence": "Provider",
+    "issuer": "Lovable",
+    "limitations": "Repository access, external build reproducibility and service dependencies require verification.",
+    "title": "Sync your Lovable project with GitHub",
+    "url": "https://docs.lovable.dev/integrations/github",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes generating an initial application from instructions and iterating in Lovable."
+    ],
+    "grade": "G5",
+    "id": "AI-013-S02",
+    "independence": "Provider",
+    "issuer": "Lovable",
+    "limitations": "This describes a supported entry point. The assessment does not require the ChatGPT integration.",
+    "title": "Lovable ChatGPT app",
+    "url": "https://docs.lovable.dev/tips-tricks/chatgpt-app",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-002-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-002-S01"
+    ],
+    "id": "AI-002-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The administrative guide documents schedules, call flows, role restrictions and text-to-speech greetings.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-002-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-002-CR-2",
+    "indicator": "Correct destinations, failed transfers and time to answer",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]

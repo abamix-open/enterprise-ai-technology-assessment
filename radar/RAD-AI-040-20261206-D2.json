@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-040-20261206-D2",
+  "blockers": [
+    "Approve synthetic scripts, informed speakers, one test meeting platform and the native transcript comparator.",
+    "Set thresholds for word and speaker errors, export timestamps and correction effort. Verify missing-capture handling.",
+    "Run invite and no-invite controls. Confirm sharing, recipients, permissions and retention. Stop on unexpected recording or disclosure.",
+    "Import an authorized export into the reference archive, check speakers and timestamps, then disconnect and verify artifact removal."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-040-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D07. Trial depends on capture boundaries and independent verification of transcript exports.",
+  "review_trigger": "Review on meeting-platform, invite or export changes, or on controlled transcript results.",
+  "ring": "Assess",
+  "tool_id": "AI-040"
+}

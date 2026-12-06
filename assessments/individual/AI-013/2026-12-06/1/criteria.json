@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-013-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-013-S01"
+    ],
+    "id": "AI-013-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Lovable documents synchronizing project code with GitHub.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-013-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-013-CR-2",
+    "indicator": "Acceptance cases passed, developer correction minutes and external build failures",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

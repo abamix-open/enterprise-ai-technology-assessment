@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-013-20261206-D2",
+  "blockers": [
+    "Approve a read-only synthetic fixture and a starter-repository reference. Define filter, detail and accessibility acceptance cases.",
+    "Require clean external builds and matching acceptance results. Compare correction time and dependency burden.",
+    "Verify repository permission boundaries and generated dependency provenance. Keep the fixture free of client content and credentials.",
+    "Disconnect the test integration and rerun the documented build and acceptance checks from the exported revision."
+  ],
+  "category_id": "D05",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-013-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D05. Trial depends on independent build, restricted permissions and maintainable delivery.",
+  "review_trigger": "Review on Git integration or export changes, or on independent build results.",
+  "ring": "Assess",
+  "tool_id": "AI-013"
+}

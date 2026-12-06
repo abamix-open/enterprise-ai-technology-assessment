@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-002-CR-1",
+    "AI-002-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D07 as a deterministic routing baseline. Trial requires evidence of access, reliability and operational fit.",
+  "deployment": "Hosted business telephony",
+  "edition": "Virtual Receptionist, regional entitlement unverified",
+  "evidence_ids": [
+    "AI-002-S01",
+    "AI-002-S02"
+  ],
+  "geography": "Call metadata handling and region unverified",
+  "id": "AS-AI-002-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Rules-based scheduled routing and text-to-speech greetings on an isolated test number. No real caller data. Regional entitlement, role restrictions, failure routing and metadata handling remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Vonage Virtual Receptionist for scheduled routing and text-to-speech greetings on an isolated test number.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a predefined set of fictional callers with the current phone menu and manual reception workflow."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-002-S01"
+      ],
+      "text": "Configure expected destinations for open hours, closed hours and unanswered calls in a test tenant [AI-002-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-002-S01",
+        "AI-002-S02"
+      ],
+      "text": "Scope covers standard Virtual Receptionist menus and greetings in Vonage Business Communications [AI-002-S01, AI-002-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm regional service availability, plan entitlement and test number options."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure destination accuracy, time to human contact and fallback behavior when a test extension is unavailable."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check greeting intelligibility and accessible fallback for callers unable to use menu prompts."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Keep recording and business numbers outside scope. Verify administrator roles and any call metadata retention before wider use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Rules can make routing predictable. Language constraints and upkeep of schedule overrides can reduce fit."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D07 as a deterministic routing baseline. Trial requires evidence of access, reliability and operational fit."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-002",
+  "version": "1.0.0"
+}

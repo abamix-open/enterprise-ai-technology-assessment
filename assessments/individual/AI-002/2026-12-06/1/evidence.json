@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The administrative guide documents schedules, call flows, role restrictions and text-to-speech greetings."
+    ],
+    "grade": "G3",
+    "id": "AI-002-S01",
+    "independence": "Provider",
+    "issuer": "Vonage",
+    "limitations": "Regional entitlement and correct routing under failure remain unverified.",
+    "title": "Virtual Receptionist administration",
+    "url": "https://businesssupport.vonage.com/articles/answer/Virtual-Receptionist-1110",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Vonage describes preconfigured menus for routing by schedule and availability."
+    ],
+    "grade": "G3",
+    "id": "AI-002-S02",
+    "independence": "Provider",
+    "issuer": "Vonage",
+    "limitations": "This scope provides a rules-based comparison for conversational systems.",
+    "title": "Virtual Receptionist product page",
+    "url": "https://www.vonage.com/unified-communications/features/virtual-receptionist/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

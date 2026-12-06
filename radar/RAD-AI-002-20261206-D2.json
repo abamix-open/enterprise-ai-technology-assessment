@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-002-20261206-D2",
+  "blockers": [
+    "Approve an isolated test number, fictional calls and a routing and schedule matrix.",
+    "Require correct destinations at schedule boundaries and measure fallback behavior and caller effort.",
+    "Verify administrator permissions, metadata handling and test-only destination controls.",
+    "Restore the reference call flow and demonstrate that test number and configuration removal leave existing routing unaffected."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-002-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D07 as a deterministic routing baseline. Trial requires evidence of access, reliability and operational fit.",
+  "review_trigger": "Review on changes to routing, entitlement or metadata terms, or on controlled call-flow results.",
+  "ring": "Assess",
+  "tool_id": "AI-002"
+}
