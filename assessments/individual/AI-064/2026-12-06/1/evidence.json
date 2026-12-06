@@ -1,0 +1,72 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Release announcement and API changes"
+    ],
+    "grade": "G5",
+    "id": "AI-064-S01",
+    "independence": "Provider",
+    "issuer": "Cohere",
+    "limitations": "Vendor release artifact; performance descriptions are vendor claims.",
+    "title": "Announcing Rerank-v3.5",
+    "url": "https://docs.cohere.com/changelog/rerank-v3.5",
+    "version_or_date": "2024-12-02"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documented inputs, authentication, result order and truncation"
+    ],
+    "grade": "G3",
+    "id": "AI-064-S02",
+    "independence": "Provider",
+    "issuer": "Cohere",
+    "limitations": "Endpoint documentation covers multiple models.",
+    "title": "Rerank API v2",
+    "url": "https://docs.cohere.com/reference/rerank",
+    "version_or_date": "Rolling documentation"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Model-specific limits and score interpretation"
+    ],
+    "grade": "G3",
+    "id": "AI-064-S03",
+    "independence": "Provider",
+    "issuer": "Cohere",
+    "limitations": "No target latency, quality or tenant results.",
+    "title": "Best practices for using Rerank",
+    "url": "https://docs.cohere.com/docs/reranking-best-practices",
+    "version_or_date": "Rolling documentation"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Vendor describes account- and deployment-dependent commitments"
+    ],
+    "grade": "G3",
+    "id": "AI-064-S04",
+    "independence": "Provider",
+    "issuer": "Cohere",
+    "limitations": "No negotiated terms, tenant or model-specific confirmation.",
+    "title": "Enterprise Data Commitments",
+    "url": "https://cohere.com/enterprise-data-commitments?hsa_mt=b",
+    "version_or_date": "Rolling vendor statement"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Cohere currently lists rerank-v3.5 in the Rerank model catalogue and documents its text modality."
+    ],
+    "grade": "G3",
+    "id": "AI-064-S05",
+    "independence": "Provider",
+    "issuer": "Cohere",
+    "limitations": "Account entitlement, real tenant controls, support terms and measured quality are unverified.",
+    "title": "Overview of Cohere models",
+    "url": "https://docs.cohere.com/docs/models",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

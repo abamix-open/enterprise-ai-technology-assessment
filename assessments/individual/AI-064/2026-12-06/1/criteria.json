@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-064-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-064-S02",
+      "AI-064-S05"
+    ],
+    "id": "AI-064-CR-1",
+    "indicator": "Documented order mapped to inputs",
+    "observation": "Cohere currently lists rerank-v3.5 in the Rerank model catalogue and documents its text modality.",
+    "status": "pass",
+    "threshold": "Ranked result identifies input index",
+    "unit": "required interface behavior",
+    "value": "Integration"
+  },
+  {
+    "assessment_id": "AS-AI-064-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-064-CR-2",
+    "indicator": "Paired nDCG@10",
+    "observation": "No ranking run",
+    "status": "unknown",
+    "threshold": "Sponsor threshold unapproved",
+    "unit": "nDCG points",
+    "value": "Relevance"
+  }
+]

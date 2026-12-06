@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-028-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-028-S01",
+      "AI-028-S02"
+    ],
+    "id": "AI-028-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider documents a single-page Markdown response with HTTP failure cases.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-028-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-028-CR-2",
+    "indicator": "Missing sections, incorrect table cells and extraction latency",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]
