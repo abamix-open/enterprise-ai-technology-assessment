@@ -43,12 +43,29 @@ class ExplorerBuildTests(unittest.TestCase):
             data = json.loads("".join(parser.content))
             assessments = data["assessments"]
             paths = {Path(item["report"]) for item in assessments.values()}
+            paths |= {path.with_suffix(".md") for path in paths}
             paths.add(Path("assessments/AI-021/arize-phoenix-assessment-v1.0.md"))
             self.assertEqual(files, paths | {Path(name) for name in ("index.html", "app.js", "style.css", "LICENSE")})
             phoenix = assessments["AS-AI-021-20261205-01"]
             self.assertEqual(len(phoenix["evidence"]), 10)
             self.assertEqual(phoenix["criteria"], [])
+            page = (first / phoenix["report"]).read_text()
+            self.assertIn("<h1>", page)
+            self.assertIn("index.html#snapshot-AS-AI-021-20261205-01", page)
             self.assertEqual(phoenix["recommendation"], "Assess")
+
+    def test_reading_view_escapes_raw_html_and_unsafe_links(self):
+        from scripts.generation.build_explorer import write_reading_view
+        with TemporaryDirectory() as directory:
+            output = Path(directory)
+            (output / "report.md").write_text(
+                "# Report\n\n<script>alert(1)</script>\n\n[Unsafe](javascript:alert)"
+            )
+            write_reading_view(output, "report.md", "AS-001", "Report")
+            page = (output / "report.html").read_text()
+            self.assertIn("&lt;script&gt;", page)
+            self.assertNotIn("<script>", page)
+            self.assertNotIn('href="javascript:', page)
 
     def test_build_with_catalogue_scale_and_preserved_history(self):
         with TemporaryDirectory() as directory:

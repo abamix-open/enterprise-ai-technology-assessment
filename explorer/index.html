@@ -10,13 +10,25 @@
 <script src="app.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#browse">Skip to assessments</a>
+<div class="masthead">
+  <div class="mast-inner"><a class="brand" href="index.html">Enterprise AI<span> / </span>Assessment</a>
+  <nav aria-label="Catalogue"><a href="#browse">Catalogue</a><a href="#radar-title">Radar</a><a href="#comparison-title">Compare</a></nav></div>
+</div>
 <main>
-<header>
-<h1>AI Technology Catalogue</h1>
-<p>Explore published assessments by technology domain and recommendation. Each assessment applies to its stated use case and date.</p>
+<header class="hero">
+  <div>
+    <p class="edition">Version 1.0</p>
+    <h1>Enterprise AI<br>Technology Catalogue</h1>
+    <p class="intro">Find a technology, inspect the evidence behind its recommendation, and compare what each assessment actually covers.</p>
+    <div class="actions"><a class="primary" href="#browse">Explore assessments</a><a class="secondary" href="#radar-title">View technology radar <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <aside class="snapshot" aria-label="Catalogue at a glance"><p>Published catalogue</p>
+    <strong id="snapshot-count"></strong><span>assessment snapshots</span><strong id="domain-count"></strong><span>represented technology domains</span>
+  </aside>
 </header>
 <section aria-labelledby="browse">
-<h2 id="browse">Browse assessments</h2>
+<div class="section-head"><h2 id="browse">Browse assessments</h2><p>Filter the catalogue, then open a record to review its evidence and what would move it to Trial.</p></div>
 <div class="filters">
 <label>Search<input id="search" type="search" placeholder="Technology, vendor or use case"></label>
 <label>Domain<select id="domain"><option value="">All domains</option></select></label>
@@ -29,7 +41,7 @@
 </section>
 <section class="radar" aria-labelledby="radar-title">
 <h2 id="radar-title">Technology radar</h2>
-<p>Rings from the center outward: Adopt, Trial, Assess, Hold. A point links to its assessment and evidence gaps.</p>
+<p>From the center outward: Adopt, Trial, Assess, Hold. Select a point or list entry to open its assessment. The radar follows your catalogue filters.</p>
 <div class="radar-layout">
 <svg id="radar-chart" viewBox="0 0 440 440" role="group" aria-label="Technology radar by domain and recommendation"></svg>
 <div>
@@ -50,6 +62,7 @@
 </div>
 <div class="table-scroll" id="comparison-result" role="region" aria-label="Comparison results" tabindex="0"></div>
 </section>
+<footer>Enterprise AI Technology Catalogue · Version 1.0</footer>
 </main>
 <script type="application/json" id="data">@@PUBLIC_RECORDS@@</script>
 </body></html>

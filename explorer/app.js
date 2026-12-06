@@ -8,6 +8,9 @@ const results = document.querySelector('#results');
 const count = document.querySelector('#count');
 const domainNames = new Map(catalogue.domains.map(item => [item.id, item.name]));
 const rings = ['Adopt', 'Trial', 'Assess', 'Hold'];
+document.querySelector('#snapshot-count').textContent = Object.keys(catalogue.assessments).length;
+document.querySelector('#domain-count').textContent = new Set(catalogue.radar.map(item => item.category_id)).size;
+
 const radarByAssessment = new Map(catalogue.radar.map(item => [item.assessment_id, item]));
 const records = catalogue.tools.flatMap(tool => {
   const versions = Object.values(catalogue.assessments).filter(item => item.tool_id === tool.id);
@@ -57,7 +60,7 @@ function renderRecord(record) {
   add(article, 'p', entry?.rationale ?? assessment.decision_basis);
   const detail = document.createElement('details');
   article.append(detail);
-  add(detail, 'summary', 'Evidence gaps and review');
+  add(detail, 'summary', 'Evidence and conditions for Trial');
   const blockers = add(detail, 'ul', '');
   for (const blocker of entry?.blockers ?? assessment.limitations) add(blockers, 'li', blocker);
   if (entry?.review_trigger) add(detail, 'p', entry.review_trigger);
@@ -88,8 +91,24 @@ function renderRecord(record) {
     }
     add(item, 'span', ' · ' + source.grade + ' · ' + source.limitations);
   }
-  const link = add(detail, 'a', 'Read full assessment');
+  const actions = add(detail, 'div', '');
+  actions.className = 'card-actions';
+  const link = add(actions, 'a', 'Read full assessment');
   link.href = assessment.report;
+  const compare = add(actions, 'button', 'Add to comparison');
+  compare.type = 'button';
+  compare.addEventListener('click', () => {
+    if (!selectors.some(select => select.value === assessment.id)) {
+      const slot = selectors.find(select => !select.value) ?? selectors[1];
+      slot.value = assessment.id;
+    }
+    renderComparison();
+    const next = selectors.find(select => !select.value);
+    const target = next ?? comparison;
+    target.focus();
+    target.scrollIntoView({block: 'center'});
+  });
+
   return article;
 }
 
@@ -176,6 +195,11 @@ document.querySelector('#reset').addEventListener('click', () => {
   search.focus();
 });
 render();
+
+const initialCard = document.getElementById(location.hash.slice(1));
+if (initialCard?.matches('#results article')) {
+  initialCard.querySelector('details').open = true;
+}
 
 const selectors = ['#compare-first', '#compare-second'].map(id => document.querySelector(id));
 const comparableRecords = records.filter(record => record.assessment);

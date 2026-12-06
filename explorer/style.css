@@ -41,3 +41,38 @@ thead th { background:#e2eee3 }
 #radar-list { padding-left:1.3rem }
 @media (max-width:45rem) { .radar-layout { grid-template-columns:1fr } }
 @media (max-width:30rem) { #radar-chart { display:none } }
+
+:root{--text:#142722;--muted:#4b6258;--edge:#d8dfd6;--accent:#185d46;--paper:#f6f7f2;--forest:#16382e;--lime:#d8efad}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(calc(100% - 3rem),75rem);padding:2rem 0 3rem}
+.skip{position:absolute;left:1rem;top:-5rem;background:white;padding:.65rem;z-index:3}.skip:focus{top:.5rem}
+.masthead{color:white;background:#102d25}
+.mast-inner{width:min(calc(100% - 3rem),75rem);margin:auto;min-height:4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.masthead a{color:white;text-decoration:none}.brand{font-weight:760;letter-spacing:-.02em}.brand span{color:var(--lime)}
+nav{display:flex;gap:clamp(.65rem,3vw,1.8rem);flex-wrap:wrap;font-size:.92rem}nav a:hover{text-decoration:underline}
+.hero{background:var(--forest);color:#fff;border:0;border-radius:1.55rem;padding:clamp(1.6rem,6vw,4.7rem);margin:0 0 3rem;display:grid;grid-template-columns: minmax(0,1fr) minmax(10rem,16rem);gap:clamp(1.4rem,4vw,4rem);align-items:end;box-shadow:0 1rem 2rem #14362b13}
+.hero h1{font-size:clamp(2.35rem,6.1vw,5.25rem);line-height:.98;letter-spacing:-.058em;margin:.6rem 0 1.2rem}
+.edition{color:var(--lime);font-weight:680;letter-spacing:.045em;font-size:.85rem;margin:0}
+.intro{color:#e1ece0;max-width:49ch;margin:0 0 1.55rem}
+.actions,.card-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.actions a,.card-actions a{padding:.68rem .9rem;border-radius:.55rem;font-weight:700;text-decoration:none}
+.actions .primary{background:var(--lime);color:#183628}.actions .secondary{color:white;border:1px solid #a3bbaf}
+.actions a:focus-visible,.masthead a:focus-visible{outline-color:var(--lime)}
+.snapshot{background:#ffffff0b;border:1px solid #779b85;border-radius:1rem;padding:1.2rem 1.35rem;display:grid}
+.snapshot p{font-size:.86rem;color:#deeadf;margin:0 0 .45rem}.snapshot strong{color:var(--lime);font:2.6rem/1 Georgia,serif;margin-top:.4rem}.snapshot span{color:#edf4e9;font-size:.9rem;margin:.13rem 0 .65rem}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.035em}h2,[id^=snapshot-]{scroll-margin-top:1rem}
+.section-head p,.radar>p,.comparison>p{color:var(--muted);max-width:75ch}
+.filters{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;background:#ebf0e9;border:1px solid var(--edge);border-radius:.9rem;padding:1rem;gap:.85rem}
+.filters input,.filters select{width:100%;min-width:0;background:#fff}.filters button,.card-actions button{background:#fff;font-weight:650}.comparison .filters{grid-template-columns:1fr 1fr}
+#results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:1rem}
+article{margin:0;border-radius:.95rem;padding:1.2rem 1.35rem;box-shadow:0 .2rem .8rem #16382e09;overflow-wrap:anywhere}
+article h3{font-size:1.28rem}.ring{background:#e5efce;color:#264932;border-radius:2rem;font-size:.85rem}
+article details{border-top:1px solid var(--edge);padding-top:.75rem}article details[open]{margin-bottom:.4rem}
+article details h4{margin-bottom:.35rem}article details dd{margin-left:1rem}article .muted{font-size:.9rem}
+.card-actions{margin-top:1rem}.card-actions a{background:#e3efe4}.card-actions button{font-size:.91rem}
+.radar,.comparison{margin-top:3rem;padding:clamp(1.2rem,4vw,2.2rem);background:white;border:1px solid var(--edge);border-radius:1rem}
+#radar-list{max-height:23rem;overflow:auto}#radar-list li{margin:.5rem 0}
+footer{color:var(--muted);padding:1.1rem 0;margin-top:3rem;border-top:1px solid var(--edge);font-size:.9rem}
+.report-page main{max-width:55rem}.report-body{margin-top:1rem;background:white;border:1px solid var(--edge);border-radius:1rem;padding:clamp(1.1rem,5vw,3rem);overflow-wrap:anywhere}.report-body h1{font-size:clamp(2rem,6vw,3.8rem)}.report-body h2{font-size:1.65rem;margin-top:1.55rem}.back{font-weight:700}
+@media(max-width:55rem){.filters{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr 11rem}}
+@media(max-width:42rem){main,.mast-inner{width:calc(100% - 1.5rem)}.mast-inner{align-items:flex-start;flex-direction:column;gap:.35rem;padding:.7rem 0}.hero,#results{grid-template-columns:1fr}.snapshot{grid-template-columns:1fr 1fr;gap:0 .5rem}.snapshot p{grid-column:span 2}.snapshot strong{font-size:1.8rem}.snapshot span{align-self:end;margin:0}.filters,.comparison .filters{grid-template-columns:1fr}}
