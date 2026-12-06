@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-035-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-035-S01"
+    ],
+    "id": "AI-035-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The product interface describes accepting common raster formats for transparent background output.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-035-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-035-CR-2",
+    "indicator": "Mask overlap, foreground defects and correction time",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "percent, counts and minutes",
+    "value": "Decision readiness"
+  }
+]

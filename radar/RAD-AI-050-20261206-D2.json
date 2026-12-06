@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-050-20261206-D2",
+  "blockers": [
+    "Approve fictional copy briefs, a German terminology guide and an equivalent manual comparison.",
+    "Agree limits for register and factual errors. Measure correction time and repeat after replacing one glossary or fact entry.",
+    "Verify content handling, configured roles and visibility. Keep all test drafts disconnected from publishing or delivery.",
+    "Retain source facts, glossary and reviewed copy outside the tool and demonstrate manual reconstruction."
+  ],
+  "category_id": "D09",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-050-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D09. Trial depends on measured German copy consistency, approved handling and portable source records.",
+  "review_trigger": "Review on Brand Hub, model or access changes, or on controlled editorial results.",
+  "ring": "Assess",
+  "tool_id": "AI-050"
+}

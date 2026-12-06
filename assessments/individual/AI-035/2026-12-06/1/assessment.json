@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-035-CR-1",
+    "AI-035-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial depends on measurable segmentation quality and a portable output.",
+  "deployment": "Provider-hosted image editor",
+  "edition": "Hosted background remover, plan unverified",
+  "evidence_ids": [
+    "AI-035-S01",
+    "AI-035-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-035-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use only synthetic product images. Transparent PNG is documented. Actual dimensions, alpha channel, edge fidelity, retention and input/output rights remain unverified. Exclude real assets."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "AI Ease background removal on synthetic product images, exporting transparent PNG for an internal catalogue.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare automated results against manual masks on thin edges, transparent areas and contrasting backgrounds."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-035-S02"
+      ],
+      "text": "Inspect the alpha channel and image dimensions after import into the standard editor [AI-035-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-035-S01",
+        "AI-035-S02"
+      ],
+      "text": "Scope covers non-personal, synthetic product images and PNG output [AI-035-S01, AI-035-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, input constraints and output settings before a controlled test."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure mask overlap and time to a corrected result. Include a difficult fine-edge example."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review whether masking removes functional parts or changes the apparent product. Keep human approval."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use only rights-cleared synthetic images. Review handling, deletion and output rights before any use with client assets."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Automated masking can save time on simple assets. Halos or deleted edges can create rework."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial depends on measurable segmentation quality and a portable output."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-035",
+  "version": "1.0.0"
+}

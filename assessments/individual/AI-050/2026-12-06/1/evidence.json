@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The help center documents applying a chosen Brand Voice in text tools and ChatFlash."
+    ],
+    "grade": "G3",
+    "id": "AI-050-S01",
+    "independence": "Provider",
+    "issuer": "neuroflash",
+    "limitations": "The documentation does not establish German register adherence or consistency across contexts.",
+    "title": "What is the Brand Hub?",
+    "url": "https://helpcenter-en.neuroflash.com/article/184-what-is-the-brand-hub",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes saving brand voice and knowledge for use in writing tools."
+    ],
+    "grade": "G5",
+    "id": "AI-050-S02",
+    "independence": "Provider",
+    "issuer": "neuroflash",
+    "limitations": "Source grounding and role boundaries need tenant-specific testing.",
+    "title": "Brand Hub",
+    "url": "https://neuroflash.com/brand-hub",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

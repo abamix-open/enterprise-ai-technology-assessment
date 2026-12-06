@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "IBM documents prompting hosted foundation models in a project with an associated Runtime instance and role requirements."
+    ],
+    "grade": "G3",
+    "id": "AI-016-S01",
+    "independence": "Provider",
+    "issuer": "IBM",
+    "limitations": "Available models, residency, costs and actual role enforcement are unverified.",
+    "title": "IBM watsonx.ai Prompt Lab",
+    "url": "https://www.ibm.com/docs/en/watsonx/saas?topic=prompts-prompt-lab",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "IBM documents saving prompt settings in templates or a standard Python notebook."
+    ],
+    "grade": "G3",
+    "id": "AI-016-S02",
+    "independence": "Provider",
+    "issuer": "IBM",
+    "limitations": "This does not establish a portable runtime or tenant-specific region, roles and entitlement.",
+    "title": "Saving prompts",
+    "url": "https://www.ibm.com/docs/en/watsonx/saas?topic=lab-saving-prompts",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]
