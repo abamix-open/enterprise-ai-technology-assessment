@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-010-20261206-D3",
+  "blockers": [
+    "Approve a fixed source set, expected workbook and reference workflow.",
+    "Require source support for material cells and compare correction time and formula preservation.",
+    "Verify source boundaries, private visibility and no connected systems. Stop on unintended access or sharing.",
+    "Reopen the workbook offline and reproduce its comparison from the source register."
+  ],
+  "category_id": "D02",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-010-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess AI Sheets as a draft workbook for public product comparisons. Verify formulas, citations and portable XLSX results. Exclude account connections and unapproved data sources.",
+  "review_trigger": "Review on workbook export or collection changes, or on controlled spreadsheet results.",
+  "ring": "Assess",
+  "tool_id": "AI-010"
+}

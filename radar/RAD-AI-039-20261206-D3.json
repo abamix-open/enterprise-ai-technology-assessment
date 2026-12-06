@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-039-20261206-D3",
+  "blockers": [
+    "Approve a fictional catalogue, support policy and expected escalation outcomes with a manual comparator.",
+    "Set thresholds for supported answers and complete handoff. Test repeated requests and unavailable operators.",
+    "Verify workspace access, data removal and an isolated queue. Stop on unintended sharing or a real outbound action.",
+    "Disable the test workflow, recover allowed fixture transcripts and demonstrate that manual service remains usable."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-039-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess a fictional helpdesk queue with one approved human handoff route. Verify escalation, fallback and transcript visibility before Trial.",
+  "review_trigger": "Review on plan, handoff channel or retention changes, or on controlled queue results.",
+  "ring": "Assess",
+  "tool_id": "AI-039"
+}

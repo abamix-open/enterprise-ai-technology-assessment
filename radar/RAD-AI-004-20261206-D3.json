@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-004-20261206-D3",
+  "blockers": [
+    "Approve native and scanned fictional handouts with reference text and the device read-aloud comparator.",
+    "Set limits for missed instructions and measure listening comprehension across column and table layouts.",
+    "Verify account, sync and local cache behavior. Keep protected or confidential documents outside the test.",
+    "Remove fixture documents and restore the original accessible handouts and device reading workflow."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-004-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess PDF narration for synthetic training handouts. Test native and scanned pages on the chosen device against the existing reader before Trial.",
+  "review_trigger": "Review on client, accessibility or storage changes, or on controlled reading results.",
+  "ring": "Assess",
+  "tool_id": "AI-004"
+}

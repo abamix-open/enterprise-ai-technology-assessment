@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-004-CR-1",
+    "AI-004-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess PDF narration for synthetic training handouts. Test native and scanned pages on the chosen device against the existing reader before Trial.",
+  "deployment": "Device client with provider services to verify",
+  "edition": "PDF reader on selected device, plan unverified",
+  "evidence_ids": [
+    "AI-004-S01",
+    "AI-004-S02",
+    "AI-004-S03"
+  ],
+  "geography": "Storage and processing locations unverified",
+  "id": "AS-AI-004-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Synthetic PDFs only. Availability, scan quality, reading order, permissions and data handling on the selected platform remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Client build unverified",
+  "recommendation": "Assess",
+  "scenario": "Speechify personal PDF read-aloud for synthetic training handouts with both native and scanned text.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a scanned and native handout with the device's read-aloud workflow. Ask listeners to recover the same reference facts."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-004-S01",
+        "AI-004-S03"
+      ],
+      "text": "Check reading order, pronunciation, highlighting and resume behavior against an accessible source document [AI-004-S01]. An independent educational resource describes PDF import and read-aloud in Speechify. [AI-004-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-004-S01",
+        "AI-004-S02"
+      ],
+      "text": "Scope covers personal reading on one managed device. Voice production and automated summaries are outside scope [AI-004-S01, AI-004-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record device, app version, voice and plan. Verify documented behavior on that device."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure skipped or reordered lines and errors in dates, procedures and tables. Compare time to find the required passage."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Include keyboard and assistive-technology users in the evaluation. Preserve an accessible original alongside the reading option."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic documents and verify sync, cache, visibility and deletion behavior before considering internal material."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Read-aloud provides an additional access path. OCR and layout errors can omit warnings, reorder columns or misread values."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess PDF narration for synthetic training handouts. Test native and scanned pages on the chosen device against the existing reader before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-004",
+  "version": "1.0.0"
+}

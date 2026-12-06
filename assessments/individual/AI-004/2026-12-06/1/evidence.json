@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes OCR for scanned PDFs, synchronized highlighting and playback controls."
+    ],
+    "grade": "G5",
+    "id": "AI-004-S01",
+    "independence": "Provider",
+    "issuer": "Speechify",
+    "limitations": "The article does not establish reading order, OCR quality or device-specific storage behavior.",
+    "title": "PDF Voice Reader",
+    "url": "https://speechify.com/blog/pdf-to-voice-reader/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Speechify documents reading PDFs and scanned text across supported apps."
+    ],
+    "grade": "G5",
+    "id": "AI-004-S02",
+    "independence": "Provider",
+    "issuer": "Speechify",
+    "limitations": "Check selected platform, permission requirements and plan before relying on advertised features.",
+    "title": "Speechify Read Aloud",
+    "url": "https://speechify.com/read-aloud/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "An independent educational resource describes PDF import and read-aloud in Speechify."
+    ],
+    "grade": "G3",
+    "id": "AI-004-S03",
+    "independence": "Provider",
+    "issuer": "Middlesex Community College",
+    "limitations": "Device build, scanned-page reading order, storage and accessibility outcomes remain unverified.",
+    "title": "U.S. college accessibility resource on apps",
+    "url": "https://www.middlesex.mass.edu/disabilityservices/downloads/apps.pdf#page=2",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]
