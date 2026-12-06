@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-024-CR-1",
+    "AI-024-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess the documented demand planning workflow for a synthetic weekly product portfolio. Verify cutoff controls, export and planner comparison before Trial.",
+  "deployment": "Provider-hosted forecasting workflow",
+  "edition": "Weekly demand planning with planner review",
+  "evidence_ids": [
+    "AI-024-S01",
+    "AI-024-S02",
+    "AI-024-S03"
+  ],
+  "geography": "Processing, storage and transfer locations unverified",
+  "id": "AS-AI-024-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Desk assessment of workflow fit on a synthetic portfolio. No customer data, procurement decisions or production changes. The published case does not establish accuracy, cutoff-safe evaluation, exact import or export formats, entitlement or measured savings."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Optiwiser demand forecasts for one synthetic product portfolio and a fixed weekly planning horizon.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare predictions against a seasonal naive baseline using rolling cutoffs, identical horizons and held-out actuals."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-024-S01",
+        "AI-024-S02",
+        "AI-024-S03"
+      ],
+      "text": "Measure errors by demand profile and distinguish forecasts from inventory recommendations. Check promotional inputs available at prediction time [AI-024-S01, AI-024-S02]. The externally hosted case record names Predictwiser.Cloud and describes an ERP data handoff and review of planning proposals. [AI-024-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-024-S01"
+      ],
+      "text": "Scope covers read-only weekly forecasting on synthetic demand. Automated inventory orders and staffing decisions are excluded [AI-024-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm supported import, forecast horizon, entitlement and export before access is arranged."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure absolute error and signed bias by volume group. Include intermittent demand and a simulated promotion."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Report weak performance on low-volume products. Require human disposition of changes to demand plans."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Keep business sales and supplier records outside scope. Verify access, processing location and correction of uploaded test data."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "External demand drivers may help on promotional weeks. Sparse or shifting demand can produce biased forecasts."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess the documented demand planning workflow for a synthetic weekly product portfolio. Verify cutoff controls, export and planner comparison before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-024",
+  "version": "1.0.0"
+}

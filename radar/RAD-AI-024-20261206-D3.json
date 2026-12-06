@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-024-20261206-D3",
+  "blockers": [
+    "Approve synthetic weekly series, rolling cutoff dates and seasonal naive reference formulas.",
+    "Set thresholds for accuracy and bias by demand group. Exclude inputs unavailable at each cutoff.",
+    "Verify data handling and roles with synthetic inputs. Keep production integrations and automatic procurement outside scope.",
+    "Export forecasts with the cutoffs, horizons and product IDs and reproduce the backtest independently."
+  ],
+  "category_id": "D12",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-024-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess the documented demand planning workflow for a synthetic weekly product portfolio. Verify cutoff controls, export and planner comparison before Trial.",
+  "review_trigger": "Review after a material input, export or model change, or on controlled paired forecast results.",
+  "ring": "Assess",
+  "tool_id": "AI-024"
+}
