@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-063-CR-1",
+    "AI-063-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D10. Trial requires measurable gain and reproducible reconciliation with the source plan.",
+  "deployment": "Provider-hosted drafting workspace",
+  "edition": "Pitch Studio with export entitlement to verify",
+  "evidence_ids": [
+    "AI-063-S01",
+    "AI-063-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-063-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional plan assumptions without live financial or investor information. The provider documents assisted or manual reuse across separate tools. Actual editability, figure fidelity, entitlement, and processing terms remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Upmetrics Pitch Studio for adapting a fictional business plan into a pitch deck.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare transferring a fictional plan's assumptions, tables and caveats into Pitch Studio and standard PowerPoint."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-063-S01",
+        "AI-063-S02"
+      ],
+      "text": "Use the documented AI assistant for drafting and link each material figure back to the source plan. Inspect editable export [AI-063-S01, AI-063-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-063-S01",
+        "AI-063-S02"
+      ],
+      "text": "Scope covers Pitch Studio drafting and export. Forecast modeling is outside scope [AI-063-S01, AI-063-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify current entitlements and available plan-to-pitch functions in the intended environment."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Exercise an updated revenue assumption and verify propagation through deck revisions and exports."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check that the deck labels projections, periods, units and assumptions. Require human verification of each material claim."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Keep fictional financial material outside live workspaces. Confirm retention, sharing and IP terms before use with real plans."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Dedicated layouts can structure a pitch. Manual transfer creates a risk of stale numbers and missing caveats."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D10. Trial requires measurable gain and reproducible reconciliation with the source plan."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-063",
+  "version": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-063-20261206-D2",
+  "blockers": [
+    "Approve a fictional plan, underlying worksheet and native reference deck.",
+    "Require zero material discrepancies and compare revision time after a controlled change in assumptions.",
+    "Verify plan entitlement, project visibility and processing terms. Keep real financing and personal data outside scope.",
+    "Export, open and edit the deck offline. Retain the source plan and numerical reconciliation independently."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-063-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D10. Trial requires measurable gain and reproducible reconciliation with the source plan.",
+  "review_trigger": "Review on plan-to-pitch import or export changes, or on controlled handoff results.",
+  "ring": "Assess",
+  "tool_id": "AI-063"
+}

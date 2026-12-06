@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The help center documents automatic parallel task decomposition for eligible work and describes plan and credit conditions."
+    ],
+    "grade": "G3",
+    "id": "AI-011-S01",
+    "independence": "Provider",
+    "issuer": "Manus",
+    "limitations": "Trigger behavior, completeness and scope controls require direct verification.",
+    "title": "What is Wide Research?",
+    "url": "https://help.manus.im/en/articles/11960169-what-is-wide-research",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Manus describes synthesizing parallel research into one report."
+    ],
+    "grade": "G5",
+    "id": "AI-011-S02",
+    "independence": "Provider",
+    "issuer": "Manus",
+    "limitations": "Provider explanation does not establish coverage or reliable source attribution.",
+    "title": "Wide Research overview",
+    "url": "https://www.manus.im/uk/blog/manus-wide-research-solve-context-problem",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

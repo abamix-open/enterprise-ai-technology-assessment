@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes separate plan and deck tools, and documents AI-assisted or manual reuse of plan content without direct conversion."
+    ],
+    "grade": "G3",
+    "id": "AI-063-S01",
+    "independence": "Provider",
+    "issuer": "Upmetrics",
+    "limitations": "Verify the selected workflow and current feature availability.",
+    "title": "Use a business plan to create a pitch deck",
+    "url": "https://help.upmetrics.co/article/526-can-i-upload-or-use-my-business-plan-to-create-a-pitch-deck-on-upmetrics",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Pitch Studio documents PDF and editable PowerPoint exports."
+    ],
+    "grade": "G3",
+    "id": "AI-063-S02",
+    "independence": "Provider",
+    "issuer": "Upmetrics",
+    "limitations": "The documented formats do not establish editable chart objects or numerical integrity.",
+    "title": "Get your pitch download",
+    "url": "https://help.upmetrics.co/article/169-get-your-pitch-download",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

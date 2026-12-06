@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-063-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-063-S01"
+    ],
+    "id": "AI-063-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider describes separate plan and deck tools, and documents AI-assisted or manual reuse of plan content without direct conversion.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-063-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-063-CR-2",
+    "indicator": "Numerical discrepancies, missing assumptions and revision minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

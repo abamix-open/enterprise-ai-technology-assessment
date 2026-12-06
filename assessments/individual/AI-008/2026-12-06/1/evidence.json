@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The manual distinguishes Precision modes from Creative enhancement and describes downloadable results."
+    ],
+    "grade": "G3",
+    "id": "AI-008-S01",
+    "independence": "Provider",
+    "issuer": "Magnific",
+    "limitations": "Mode naming does not guarantee preservation of labels, contours or colours.",
+    "title": "Magnific image upscaler",
+    "url": "https://www.magnific.com/ai/docs/image-upscaler",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The documentation describes plan-specific credits and licensing attributes."
+    ],
+    "grade": "G3",
+    "id": "AI-008-S02",
+    "independence": "Provider",
+    "issuer": "Magnific",
+    "limitations": "Verify the applicable plans and terms for this workflow.",
+    "title": "Magnific plans",
+    "url": "https://www.magnific.com/ai/docs/plans-and-pricing",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-011-CR-1",
+    "AI-011-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D02. Trial depends on completeness, bounded execution and reproducible evidence.",
+  "deployment": "Provider-hosted research service",
+  "edition": "Paid Wide Research feature, plan unverified",
+  "evidence_ids": [
+    "AI-011-S01",
+    "AI-011-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-011-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use only public non-sensitive documents and human review. Exclude credentials, private connectors and external actions. Automatic triggering is documented. Speed, attribution, coverage and actual cost remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Manus Wide Research for assembling a draft comparison of public, non-sensitive documentation under human review.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a fixed set of public documentation questions against a manual research log. Include unanswered and contradictory questions."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-011-S02"
+      ],
+      "text": "Review whether required subjects are covered and whether each claim points to the exact supporting material [AI-011-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-011-S01",
+        "AI-011-S02"
+      ],
+      "text": "Scope covers a research draft from a predetermined public source list [AI-011-S01, AI-011-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, execution mode and task scope. Confirm trigger behavior and cost limits before a pilot."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure throughput, missed items and unsupported claims across repeated synthetic runs."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Represent disagreement and explicitly mark no-evidence answers. Require human verification of conclusions."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Keep external integrations and real accounts outside the workflow. Verify allowed data access, retention and sharing."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Parallel drafting may improve coverage. Hidden omissions and inconsistent attribution can add review effort."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D02. Trial depends on completeness, bounded execution and reproducible evidence."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-011",
+  "version": "1.0.0"
+}
