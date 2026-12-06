@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-067-20261206-D3",
+  "blockers": [
+    "Approve a fictional fact sheet, a synthetic chart and the manual PowerPoint comparator.",
+    "Set thresholds for factual fidelity, correction time and accessibility before the test.",
+    "Verify the selected plan, sharing controls, rights and data handling before any upload.",
+    "Reopen the exported deck offline, edit the chart and verify that the source material remains usable without the service."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-067-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess with medium confidence for documented fit. Trial requires evidence of factual fidelity, editable handoff and approved access controls.",
+  "review_trigger": "Review on major changes to generation, PPTX export or plan rights, or on controlled handoff evidence.",
+  "ring": "Assess",
+  "tool_id": "AI-067"
+}

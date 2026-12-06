@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-068-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-068-S01",
+      "AI-068-S02"
+    ],
+    "id": "AI-068-CR-1",
+    "indicator": "Documented drafting, editing and export workflow",
+    "observation": "Provider documentation describes the scoped workflow. No artifact was inspected.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-068-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-068-CR-2",
+    "indicator": "Accepted assets, SVG portability failures and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

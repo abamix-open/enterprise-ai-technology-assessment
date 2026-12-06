@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-068-20261206-D3",
+  "blockers": [
+    "Approve a fictional web illustration brief and manual vector comparator.",
+    "Set thresholds for visual fidelity, SVG portability and correction effort.",
+    "Verify plan, asset visibility, input and output rights and retention before generation.",
+    "Open the SVG offline in an independent editor, edit one path and verify a local fallback."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-068-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess with medium confidence for documented fit. Trial requires evidence of usable SVG handoff, acceptable correction effort and approved rights and visibility.",
+  "review_trigger": "Review on material vector export, plan or rights changes, or on controlled handoff evidence.",
+  "ring": "Assess",
+  "tool_id": "AI-068"
+}

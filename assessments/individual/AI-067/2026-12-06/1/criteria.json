@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-067-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-067-S01",
+      "AI-067-S02"
+    ],
+    "id": "AI-067-CR-1",
+    "indicator": "Documented drafting, editing and export workflow",
+    "observation": "Provider documentation describes the scoped workflow. No artifact was inspected.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-067-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-067-CR-2",
+    "indicator": "Corrected facts, chart objects preserved and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

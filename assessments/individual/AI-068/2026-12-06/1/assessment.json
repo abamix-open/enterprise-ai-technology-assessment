@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-068-CR-1",
+    "AI-068-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess with medium confidence for documented fit. Trial requires evidence of usable SVG handoff, acceptable correction effort and approved rights and visibility.",
+  "deployment": "Hosted studio with offline SVG editor",
+  "edition": "Vector generation and SVG export",
+  "evidence_ids": [
+    "AI-068-S01",
+    "AI-068-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-068-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a fictional web illustration and no external assets. The provider documents different visibility and usage rights by plan. Entitlement, SVG fidelity and rights for a specific output remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model, plan and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Generate one synthetic website illustration as a vector, edit it and hand it off as an SVG to an independent editor.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare accepted illustrations and time to a corrected SVG with a manually drawn reference in the receiving editor."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-068-S01",
+        "AI-068-S02"
+      ],
+      "text": "The provider documents editing individual vector paths and exporting SVG. The plan page describes different visibility and rights for free and paid generation [AI-068-S01, AI-068-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-068-S01"
+      ],
+      "text": "The scoped browser workflow covers vector generation and editing in Recraft Studio [AI-068-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Pin the chosen model and plan and confirm the vector workflow is available before a controlled exercise."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Reopen the export in the reference editor, change one path and verify appearance and render compatibility. Record correction time."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Inspect unintended likenesses, stereotypes and misleading details. Require human approval before use."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-068-S02"
+      ],
+      "text": "Exclude client assets, personal data and third-party marks. Verify output visibility, rights and retention for the chosen plan before generation [AI-068-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Path editing offers a way to correct a first draft. Visual fidelity, SVG complexity and receiving-editor compatibility remain open."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess with medium confidence for documented fit. Trial requires evidence of usable SVG handoff, acceptable correction effort and approved rights and visibility."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-068",
+  "version": "1.0.0"
+}

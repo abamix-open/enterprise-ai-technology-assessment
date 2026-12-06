@@ -1,0 +1,71 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-067-CR-1",
+    "AI-067-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess with medium confidence for documented fit. Trial requires evidence of factual fidelity, editable handoff and approved access controls.",
+  "deployment": "Hosted presentation workspace and offline PPTX editor",
+  "edition": "AI Creation Studio and editable PPTX",
+  "evidence_ids": [
+    "AI-067-S01",
+    "AI-067-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-067-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use one fictional deck and synthetic chart. No real decks, third-party media or public links. Actual plan, rights, charts and visual fidelity remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Plan and service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Draft one fictional business pitch, review its outline and edit the deck before an offline PowerPoint handoff.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare time to a corrected, editable deck with manually drafting the same fictional brief in PowerPoint."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-067-S02"
+      ],
+      "text": "The help centre describes editable PPTX export and warns that fonts and effects may differ, with transitions and animations omitted [AI-067-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-067-S01"
+      ],
+      "text": "Visme documents an outline review and editing workflow in AI Creation Studio [AI-067-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify the chosen plan and the current export option before any controlled activity."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Check chart object editability, figure fidelity, font substitutions and time to make a material offline revision."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Require a reviewer to reconcile numbers and claims against the fictional brief. Review readability and accessible alternatives for charts."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Exclude client decks, licensed third-party media and public links. Verify access, input rights and retention before considering broader use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Outline review offers an early correction point. Font, charts and layout fidelity remain open."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess with medium confidence for documented fit. Trial requires evidence of factual fidelity, editable handoff and approved access controls."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-067",
+  "version": "1.0.0"
+}
