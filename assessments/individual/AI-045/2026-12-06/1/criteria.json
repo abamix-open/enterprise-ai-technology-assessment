@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-045-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-045-S01"
+    ],
+    "id": "AI-045-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Jasper documents constructing a brand voice from supplied text, files or URLs and choosing visibility.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-045-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-045-CR-2",
+    "indicator": "Unsupported claims, outdated claims and editor minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

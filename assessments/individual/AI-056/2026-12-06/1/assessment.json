@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-056-CR-1",
+    "AI-056-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D10. Trial requires evidence of accurate source transfer and independent editability.",
+  "deployment": "PowerPoint add-in with provider-hosted processing",
+  "edition": "PowerPoint add-in, plan unverified",
+  "evidence_ids": [
+    "AI-056-S01",
+    "AI-056-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-056-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use synthetic training notes in PowerPoint. Exclude real records and company templates. Add-in permissions, data handling, output rights, template fidelity and offline editability after removal remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Add-in version unverified",
+  "recommendation": "Assess",
+  "scenario": "SlidesAI PowerPoint add-in for drafting a short internal training deck from synthetic notes.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a drafted lesson with manual assembly from the same notes, tables and organizational template."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-056-S01"
+      ],
+      "text": "Generate a short deck, then verify every quoted figure and perform the same revision tasks in PowerPoint [AI-056-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-056-S01"
+      ],
+      "text": "Scope covers one controlled PowerPoint environment and synthetic training notes [AI-056-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record add-in version, PowerPoint version and plan entitlements before testing."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure template compliance, time to correct defects and export behavior with the add-in unavailable."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check reading order, contrast and whether all instructional claims trace to the supplied notes."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-056-S02"
+      ],
+      "text": "Verify add-in permissions and processing terms. Use synthetic materials and exclude client documents [AI-056-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "In-editor drafting can reduce transfer effort. Incorrect headings, omitted source notes and layout drift can increase review."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D10. Trial requires evidence of accurate source transfer and independent editability."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-056",
+  "version": "1.0.0"
+}

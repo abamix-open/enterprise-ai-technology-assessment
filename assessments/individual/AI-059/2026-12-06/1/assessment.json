@@ -1,0 +1,75 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-059-CR-1",
+    "AI-059-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D10. Trial depends on content accuracy and practical portability.",
+  "deployment": "Provider-hosted drafting with PowerPoint handoff",
+  "edition": "Hosted Smart Slides with editable PowerPoint export",
+  "evidence_ids": [
+    "AI-059-S01",
+    "AI-059-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-059-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Scope covers hosted drafting and editable export for a synthetic deck. The PowerPoint add-in is outside scope. Historical attribution to the name Schön.ai remains unverified. Actual entitlement, sharing, fonts, layout, figures and notes require verification."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and subscription unverified",
+  "recommendation": "Assess",
+  "scenario": "Hosted slide drafting and Smart Slides layout for a synthetic internal decision deck.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a synthetic decision brief converted into slides with a manually composed corporate PowerPoint deck. Give both outputs the same revision tasks."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-059-S01",
+        "AI-059-S02"
+      ],
+      "text": "Smart Slides support automated layout. Editable export presents a path to the receiving editor [AI-059-S01, AI-059-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-059-S01",
+        "AI-059-S02"
+      ],
+      "text": "Scope covers web drafting and editable PowerPoint handoff [AI-059-S01, AI-059-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record tested subscription, template and version of the receiving Office application."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Exercise font substitution, slide notes, chart labels and layout after revisions. Measure designer time to an approved export."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Verify every number and source note against the approved brief. Review headings, reading order and meaningful chart descriptions."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic business content. Verify sharing defaults, deletion and training terms before any client material is considered."
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-059-S02"
+      ],
+      "text": "Layout automation may reduce manual alignment. Font and animation loss can create handoff work [AI-059-S02]."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D10. Trial depends on content accuracy and practical portability."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-059",
+  "version": "1.0.0"
+}

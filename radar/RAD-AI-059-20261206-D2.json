@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-059-20261206-D2",
+  "blockers": [
+    "Approve a synthetic deck, brand fixture, receiving editor and manual reference process.",
+    "Require preserved figures and notes. Set tolerance for layout defects and compare time to approved handoff.",
+    "Confirm eligible subscription, restricted sharing and synthetic prompt and asset handling.",
+    "Reopen the exported deck offline and complete an edit without using Beautiful.ai. Record any lost elements."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-059-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D10. Trial depends on content accuracy and practical portability.",
+  "review_trigger": "Review on entitlement or export changes, or on controlled handoff results.",
+  "ring": "Assess",
+  "tool_id": "AI-059"
+}
