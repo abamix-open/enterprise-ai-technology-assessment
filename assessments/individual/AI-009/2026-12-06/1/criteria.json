@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-009-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-009-S01"
+    ],
+    "id": "AI-009-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The service documents hybrid search over its research corpus and paper-linked synthesis.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-009-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-009-CR-2",
+    "indicator": "Known eligible papers found, supported summary statements and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

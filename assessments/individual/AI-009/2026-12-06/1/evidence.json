@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The service documents hybrid search over its research corpus and paper-linked synthesis."
+    ],
+    "grade": "G3",
+    "id": "AI-009-S01",
+    "independence": "Provider",
+    "issuer": "Consensus",
+    "limitations": "Coverage and synthesis accuracy for the selected inquiry have not been independently measured.",
+    "title": "How Consensus Works",
+    "url": "https://help.consensus.app/en/articles/9922673-how-consensus-works",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The meter classifies a limited group of returned studies and can omit nuance."
+    ],
+    "grade": "G3",
+    "id": "AI-009-S02",
+    "independence": "Provider",
+    "issuer": "Consensus",
+    "limitations": "The meter can miss contrary or differently scoped findings and does not assess risk of bias.",
+    "title": "The Consensus Meter",
+    "url": "https://help.consensus.app/en/articles/10069920-the-consensus-meter",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

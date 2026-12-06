@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Stability AI distributes a named text-to-image checkpoint with documented inference support."
+    ],
+    "grade": "G3",
+    "id": "AI-007-S01",
+    "independence": "Provider",
+    "issuer": "Stability AI",
+    "limitations": "Provider evidence. Workstation compatibility, runtime and output quality remain unmeasured.",
+    "title": "Stable Diffusion 3.5 Medium model card",
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes separate Community and Enterprise terms for Core Models."
+    ],
+    "grade": "G1",
+    "id": "AI-007-S02",
+    "independence": "Provider",
+    "issuer": "Stability AI",
+    "limitations": "Eligibility and obligations depend on the exact use and organization. No legal determination was made.",
+    "title": "Stability AI license",
+    "url": "https://stability.ai/license",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-009-CR-1",
+    "AI-009-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D04. Trial requires comparative evidence of incremental discovery and reviewability.",
+  "deployment": "Provider-hosted web service",
+  "edition": "Hosted literature search, plan unverified",
+  "evidence_ids": [
+    "AI-009-S01",
+    "AI-009-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-009-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use public, non-sensitive questions only. Coverage, citation support, reviewer effort and actual query handling remain unverified. The meter summarizes a subset of returned papers."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and corpus snapshot unverified",
+  "recommendation": "Assess",
+  "scenario": "Hosted literature discovery for public, non-sensitive enterprise research questions.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare against a librarian-reviewed query of an appropriate subject database using a hand-screened set of known papers."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-009-S01",
+        "AI-009-S02"
+      ],
+      "text": "Search, citation links and yes/no synthesis can accelerate screening. Eligibility and methods still require direct review [AI-009-S01, AI-009-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-009-S01"
+      ],
+      "text": "Scope covers paper discovery and the linked synthesis interface [AI-009-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record interface, plan and query date for reproducibility. Index changes may alter repeated results."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Freeze search questions, inclusion criteria and review depth. Measure corpus recall, extract accuracy and reviewer time."
+    },
+    "responsible_ai": {
+      "evidence_ids": [
+        "AI-009-S02"
+      ],
+      "text": "Check coverage of negative results, languages and different populations. Review what the returned papers actually support [AI-009-S02]."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use public topics and synthetic queries. Verify account retention and sharing before approving any internal query use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Convenient retrieval may save review time. Corpus and ranking limits can suppress relevant work."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D04. Trial requires comparative evidence of incremental discovery and reviewability."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-009",
+  "version": "1.0.0"
+}

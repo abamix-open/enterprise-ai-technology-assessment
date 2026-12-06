@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Flows provide event-driven control and can combine individual model calls and role-based Crews."
+    ],
+    "grade": "G3",
+    "id": "AI-019-S01",
+    "independence": "Provider",
+    "issuer": "CrewAI",
+    "limitations": "Upstream description. It does not establish run quality, privacy or reliability.",
+    "title": "CrewAI source repository and README",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The repository describes telemetry behavior and configuration."
+    ],
+    "grade": "G3",
+    "id": "AI-019-S02",
+    "independence": "Provider",
+    "issuer": "CrewAI",
+    "limitations": "Actual network behavior depends on the pinned version and runtime setup.",
+    "title": "CrewAI telemetry disclosure",
+    "url": "https://github.com/crewAIInc/crewAI#telemetry",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

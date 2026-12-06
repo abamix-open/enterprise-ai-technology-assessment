@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-007-20261206-D2",
+  "blockers": [
+    "Approve a checkpoint, synthetic prompt set, target workstation and stock reference workflow.",
+    "Set acceptance and time thresholds. Measure memory and failure rates under repeated runs.",
+    "Confirm applicable license and approved artifacts. Demonstrate that approved inference sends no prompts outside the workstation.",
+    "Archive approved images and versioned generation records. Demonstrate deletion of the test model and return to stock assets."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-007-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D08. Trial depends on hardware feasibility, license clearance and controllable local operation.",
+  "review_trigger": "Review on a material checkpoint or license change, or on controlled workstation results.",
+  "ring": "Assess",
+  "tool_id": "AI-007"
+}

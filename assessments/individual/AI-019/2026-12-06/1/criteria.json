@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-019-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-019-S01"
+    ],
+    "id": "AI-019-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Flows provide event-driven control and can combine individual model calls and role-based Crews.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-019-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-019-CR-2",
+    "indicator": "Supported statements and review bypasses per fixture",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "count",
+    "value": "Decision readiness"
+  }
+]

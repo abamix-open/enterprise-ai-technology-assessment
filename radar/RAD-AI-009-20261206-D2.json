@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-009-20261206-D2",
+  "blockers": [
+    "Approve public benchmark questions, inclusion criteria, reference database and a blinded review procedure.",
+    "Set thresholds before execution. Compare recall, citation support and reviewer time with the reference search.",
+    "Verify query handling and account settings. Keep proprietary questions and unpublished materials outside the service.",
+    "Produce a portable query, DOI and reviewer-decision log that can be used after removing the service."
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-009-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D04. Trial requires comparative evidence of incremental discovery and reviewability.",
+  "review_trigger": "Review on a material change to search, the meter or query handling, or on controlled benchmark results.",
+  "ring": "Assess",
+  "tool_id": "AI-009"
+}
