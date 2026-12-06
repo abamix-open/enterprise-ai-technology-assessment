@@ -1,0 +1,88 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-026-CR-1",
+    "AI-026-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence for further investigation. Pin the build, model and workstation, verify an offline authorized scope, and run bounded interoperability and recovery checks. Review on an approved configuration or material build or terms change.",
+  "deployment": "Single workstation, local desktop API",
+  "edition": "Desktop release",
+  "evidence_ids": [
+    "AI-026-S01",
+    "AI-026-S02",
+    "AI-026-S03",
+    "AI-026-S04"
+  ],
+  "geography": "No operating region assessed",
+  "id": "AS-AI-026-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No installation, tenant, output quality, operating performance or effective controls were tested."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Exact 0.4.x build and model unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope is a desktop workstation candidate with an exact 0.4.x build and model to be selected before testing. Element Labs is the entity named by the desktop terms. Local desktop assessment excludes headless deployment and remotely exposed services. [AI-026-S01, AI-026-S02, AI-026-S04]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a single-user local API workflow against the team's existing approved model sandbox. Measure latency to first token, peak memory and representative task quality side by side. Engineering owns fit, Operations owns patch and recovery, Procurement reviews terms, and Security owns boundary controls. Developers and downstream reviewers are affected. Local convenience versus control consistency is the platform sponsor's decision."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-026-S01",
+        "AI-026-S02",
+        "AI-026-S03"
+      ],
+      "text": "Vendor documents local inference and a local server after model acquisition. Authentication is added by configuration and described as off by default. Verify selected runtime and client compatibility. Disable unneeded network and integration options within the planned scope. [AI-026-S01, AI-026-S02, AI-026-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-026-S01",
+        "AI-026-S02",
+        "AI-026-S04"
+      ],
+      "text": "Scope is a desktop workstation candidate with an exact 0.4.x build and model to be selected before testing. Element Labs is the entity named by the desktop terms. Local desktop assessment excludes headless deployment and remotely exposed services. [AI-026-S01, AI-026-S02, AI-026-S04]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-026-S02",
+        "AI-026-S04"
+      ],
+      "text": "Maturity is U in the target workstation scope. A versioned authentication feature is documented, while an installed build, maintenance process, hardware fit and model support remain unverified. [AI-026-S02, AI-026-S04]"
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Pin the binary, runtime and model revision. On a synthetic set measure cold and repeated requests, memory, supported API subset and recovery from unload or restart. Compare operational effort against the baseline. No runtime, scaling or recovery test has been performed."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Exclude decisions about individuals and external autonomous actions. Test the chosen model for representative failures and accessibility, and retain human review and the baseline sandbox."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-026-S01",
+        "AI-026-S02",
+        "AI-026-S03",
+        "AI-026-S04"
+      ],
+      "text": "Verify local binding, access controls, model provenance and licenses, logs, network egress and artifact cleanup. Offline operation is a documented capability; the proposed build and its configuration have not been tested. Where applicable, confirm lawful basis and rights before using private prompts or files. [AI-026-S01, AI-026-S02, AI-026-S03, AI-026-S04]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-026-S01",
+        "AI-026-S02",
+        "AI-026-S03"
+      ],
+      "text": "Strength: offline workflow is documented. Weakness: performance depends on workstation and model. Opportunity: repeatable synthetic prompts on one approved machine. Threat: opening network or integration scope changes the boundary. [AI-026-S01, AI-026-S02, AI-026-S03]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence for further investigation. Pin the build, model and workstation, verify an offline authorized scope, and run bounded interoperability and recovery checks. Review on an approved configuration or material build or terms change."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-026",
+  "version": "1.0.0"
+}

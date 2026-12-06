@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-052-20261206-D2",
+  "blockers": [
+    "Approve a synthetic vault, a plain Markdown convention and a reference set of retrieval tasks.",
+    "Set thresholds for lookup time, valid links, and operation in a standard Markdown editor.",
+    "Verify managed-device controls, vault placement and disabled plugin and sync settings. Inspect local caches and file egress.",
+    "Restore the vault to a clean directory and verify all evidence notes, relative links and attachments in a second editor."
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-052-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D04 for the local notebook use case. Trial depends on measured retrieval and portable handover.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-052"
+}

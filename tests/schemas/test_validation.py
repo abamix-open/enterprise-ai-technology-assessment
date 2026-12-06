@@ -76,10 +76,12 @@ class CatalogueValidationTests(unittest.TestCase):
             radar_path = root / "radar" / f"{radar['id']}.json"
             tool_path = root / "catalogue/tools" / f"{tool['id']}.json"
             live_index = root / "catalogue/index.json"
+            existing_index = read_json(live_index)
+            existing_index["tools"] = sorted([*existing_index["tools"], tool["id"]])
             records = {
                 tool_path: tool, radar_path: radar, snapshot / "assessment.json": assessment,
                 snapshot / "criteria.json": criteria, snapshot / "evidence.json": evidence,
-                live_index: {"schema_version": "1.0.0", "tools": ["AI-021", tool["id"]]},
+                live_index: existing_index,
             }
             for path, record in records.items():
                 path.write_text(json.dumps(record) + "\n")

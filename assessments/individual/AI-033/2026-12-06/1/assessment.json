@@ -1,0 +1,84 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-033-CR-1",
+    "AI-033-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence for further investigation. Confirm entitlement and controls, freeze a rights-cleared synthetic sample, and agree the quality and cost thresholds before Trial. Review on contractual detail, paired evidence or material API changes.",
+  "deployment": "Hosted text translation API",
+  "edition": "Growth candidate",
+  "evidence_ids": [
+    "AI-033-S01",
+    "AI-033-S02",
+    "AI-033-S03"
+  ],
+  "geography": "Processing region unverified for the selected plan",
+  "id": "AS-AI-033-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No installation, tenant, output quality, operating performance or effective controls were tested."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Text API v2",
+  "recommendation": "Assess",
+  "scenario": "The assessed subject is text translation through API v2, separate from the web and desktop translator. Growth is a candidate plan, with tenant price, quota and region unverified. [AI-033-S01, AI-033-S02]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare professional human translation of the same German support articles against machine translation followed by human editing. Publication owner sets critical-error tolerance. Measure reviewer minutes per accepted 1,000 source words and terminology adherence. Translation leads, product owners, IT, Operations, Privacy, procurement and readers are affected. Speed versus accuracy is owned by Content Operations."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-033-S01"
+      ],
+      "text": "API documentation lists glossary, context and tag handling options. Confirm supported combinations in the chosen language pair and entitlement. Test preservation of placeholders, markup and glossary terms. [AI-033-S01]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-033-S01",
+        "AI-033-S02"
+      ],
+      "text": "The assessed subject is text translation through API v2, separate from the web and desktop translator. Growth is a candidate plan, with tenant price, quota and region unverified. [AI-033-S01, AI-033-S02]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-033-S01",
+        "AI-033-S02"
+      ],
+      "text": "Maturity is U for the proposed workflow. The endpoint and plans are documented, but plan-specific support, upgrade notifications and operational continuity are unconfirmed. Verify availability and contract before relying on them. [AI-033-S01, AI-033-S02]"
+    },
+    "production_readiness": {
+      "evidence_ids": [
+        "AI-033-S01",
+        "AI-033-S02"
+      ],
+      "text": "Plan a paired held-out test covering consistency, retries, placeholder round-trip, quota exhaustion and manual fallback. Meter billed characters and review time, and examine usage and the agreed contract rather than assuming an old API Pro rate. No performance or cost was measured. [AI-033-S01, AI-033-S02]"
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Exclude regulated and safety-critical publication from the initial test. Have qualified reviewers adjudicate omissions, inclusive wording and terminology across document types. Test accessible output and guard against release without review."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-033-S02",
+        "AI-033-S03"
+      ],
+      "text": "Source text and optional context enter a hosted processing boundary. Verify actual regions, retention for the selected features, credentials, subprocessors, contractual terms and deletion. Establish content rights and lawful basis where necessary. Provider statements do not prove this tenant's controls. [AI-033-S02, AI-033-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-033-S01",
+        "AI-033-S02"
+      ],
+      "text": "Strength: documented API and terminology control. Weakness: operational dependence on a hosted service. Opportunity: reduce repetitive editing effort. Threat: a fluent translation can change safety-critical instructions or strip placeholders. These are scoped judgments. [AI-033-S01, AI-033-S02]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence for further investigation. Confirm entitlement and controls, freeze a rights-cleared synthetic sample, and agree the quality and cost thresholds before Trial. Review on contractual detail, paired evidence or material API changes."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-033",
+  "version": "1.0.0"
+}

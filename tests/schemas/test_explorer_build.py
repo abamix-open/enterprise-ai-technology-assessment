@@ -60,10 +60,17 @@ class ExplorerBuildTests(unittest.TestCase):
             fixture = (ROOT / "tests/fixtures/valid-bundle.json").read_text()
             index_path = root / "catalogue/index.json"
             index = json.loads(index_path.read_text())
-            index["tools"].extend(f"TOOL-{number:03d}" for number in range(1, 68))
+            index["tools"] = sorted([*index["tools"], *(f"TOOL-{number:03d}" for number in range(1, 68))])
             index_path.write_text(json.dumps(index) + "\n")
 
-            expected = {"AS-AI-021-20261205-01"}
+            expected = {
+                json.loads(path.read_text())["id"]
+                for path in (root / "assessments").rglob("assessment.json")
+            }
+            expected_radar = {
+                json.loads(path.read_text())["assessment_id"]
+                for path in (root / "radar").glob("*.json")
+            }
             for number in range(1, 68):
                 suffix = f"{number:03d}"
                 bundle = json.loads(fixture.replace("-001", f"-{suffix}"))
@@ -72,6 +79,7 @@ class ExplorerBuildTests(unittest.TestCase):
                 radar, = bundle["radar"]
                 manifest, = bundle["manifests"]
                 expected.add(assessment["id"])
+                expected_radar.add(radar["assessment_id"])
                 snapshot = root / "assessments/individual" / tool["id"] / assessment["date"] / "1"
                 snapshot.mkdir(parents=True)
                 records = {
@@ -99,10 +107,10 @@ class ExplorerBuildTests(unittest.TestCase):
             parser = EmbeddedData()
             parser.feed((output / "index.html").read_text())
             data = json.loads("".join(parser.content))
-            self.assertEqual(len(data["tools"]), 68)
+            self.assertEqual([tool["id"] for tool in data["tools"]], index["tools"])
             self.assertEqual(set(data["assessments"]), expected)
             criterion, = data["assessments"]["AS-067"]["criteria"]
             self.assertEqual(criterion["id"], "CR-067")
             self.assertEqual(criterion["observation"], "No results")
-            self.assertEqual({entry["assessment_id"] for entry in data["radar"]}, expected)
+            self.assertEqual({entry["assessment_id"] for entry in data["radar"]}, expected_radar)
             self.assertTrue(all((output / row["report"]).is_file() for row in data["assessments"].values()))

@@ -1,0 +1,58 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents local inference, local documents and local server behavior after model download."
+    ],
+    "grade": "G3",
+    "id": "AI-026-S01",
+    "independence": "Provider",
+    "issuer": "LM Studio",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Offline Operation",
+    "url": "https://lmstudio.ai/docs/app/offline",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents API-token support from 0.4.0 and states authentication is not enforced by default."
+    ],
+    "grade": "G3",
+    "id": "AI-026-S02",
+    "independence": "Provider",
+    "issuer": "LM Studio",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Authentication",
+    "url": "https://lmstudio.ai/docs/developer/core/authentication",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents network exposure, authentication and optional integration controls."
+    ],
+    "grade": "G3",
+    "id": "AI-026-S03",
+    "independence": "Provider",
+    "issuer": "LM Studio",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Server settings",
+    "url": "https://lmstudio.ai/docs/developer/core/server/settings",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Provider terms dated 23 August 2026 for desktop app and corporate scope."
+    ],
+    "grade": "G3",
+    "id": "AI-026-S04",
+    "independence": "Provider",
+    "issuer": "LM Studio",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Desktop App Terms",
+    "url": "https://lmstudio.ai/app-terms",
+    "version_or_date": "Not recorded"
+  }
+]

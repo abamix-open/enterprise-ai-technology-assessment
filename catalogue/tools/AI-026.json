@@ -1,0 +1,13 @@
+{
+  "aliases": [],
+  "category_ids": [
+    "D03"
+  ],
+  "id": "AI-026",
+  "lifecycle": "unknown",
+  "name": "LM Studio",
+  "url": "https://lmstudio.ai/docs/app/offline",
+  "url_checked_on": "2026-12-06",
+  "url_status": "verified",
+  "vendor": "LM Studio (Element Labs)"
+}

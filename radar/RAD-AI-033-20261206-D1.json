@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-033-20261206-D1",
+  "blockers": [
+    "Approve matched baseline, acceptance metrics and bounded scenario",
+    "Confirm term and placeholder fidelity in tenant",
+    "Verify processing, retention and glossary treatment",
+    "Exercise human-review fallback and quota limits"
+  ],
+  "category_id": "D12",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-033-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence for further investigation. Confirm entitlement and controls, freeze a rights-cleared synthetic sample, and agree the quality and cost thresholds before Trial. Review on contractual detail, paired evidence or material API changes.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-033"
+}

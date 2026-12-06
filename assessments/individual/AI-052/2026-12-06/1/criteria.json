@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-052-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-052-S01"
+    ],
+    "id": "AI-052-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Obsidian stores notes as local Markdown files in a vault and creates configuration and cached metadata.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-052-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-052-CR-2",
+    "indicator": "Broken evidence links, files recovered and median lookup time",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]

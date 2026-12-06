@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Obsidian stores notes as local Markdown files in a vault and creates configuration and cached metadata."
+    ],
+    "grade": "G3",
+    "id": "AI-052-S01",
+    "independence": "Provider",
+    "issuer": "Obsidian",
+    "limitations": "Standard editors can read the files. Application-specific link and note features need portability checks.",
+    "title": "How Obsidian stores data",
+    "url": "https://obsidian.md/help/data-storage",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Obsidian documents encryption for remote Sync vaults and distinguishes that from local vault storage."
+    ],
+    "grade": "G3",
+    "id": "AI-052-S02",
+    "independence": "Provider",
+    "issuer": "Obsidian",
+    "limitations": "The remote vault encryption options do not secure a local workstation.",
+    "title": "Security and privacy",
+    "url": "https://obsidian.md/help/sync/security",
+    "version_or_date": "Not recorded"
+  }
+]

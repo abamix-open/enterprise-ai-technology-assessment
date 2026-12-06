@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-026-20261206-D1",
+  "blockers": [
+    "Approve matched baseline, acceptance metrics and bounded scenario",
+    "Verify client commands and exact build, model and memory fit",
+    "Verify binding, authentication, egress and model rights",
+    "Exercise unload, restart and baseline fallback"
+  ],
+  "category_id": "D03",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-026-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence for further investigation. Pin the build, model and workstation, verify an offline authorized scope, and run bounded interoperability and recovery checks. Review on an approved configuration or material build or terms change.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-026"
+}

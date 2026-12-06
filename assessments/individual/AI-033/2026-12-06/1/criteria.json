@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-033-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-033-S01",
+      "AI-033-S02"
+    ],
+    "id": "AI-033-CR-1",
+    "indicator": "Terminology-aware text translation",
+    "observation": "Documented context, glossary and tag options",
+    "status": "pass",
+    "threshold": "Documentary fit for further screening",
+    "unit": "required interface options",
+    "value": "Integration"
+  },
+  {
+    "assessment_id": "AS-AI-033-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-033-CR-2",
+    "indicator": "Quality and editorial effort",
+    "observation": "No test performed",
+    "status": "unknown",
+    "threshold": "Unapproved; define against matched baseline",
+    "unit": "minutes per 1,000 accepted source words",
+    "value": "Operational value"
+  }
+]

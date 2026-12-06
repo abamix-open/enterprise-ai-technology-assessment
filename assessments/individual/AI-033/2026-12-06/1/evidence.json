@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Authenticates API requests and documents target language, context, glossary and tag options."
+    ],
+    "grade": "G3",
+    "id": "AI-033-S01",
+    "independence": "Provider",
+    "issuer": "DeepL",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Translate Text API",
+    "url": "https://developers.deepl.com/api-reference/translate/request-translation",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents Developer, Growth and Enterprise offers; legacy API Pro and Free are no longer sold."
+    ],
+    "grade": "G3",
+    "id": "AI-033-S02",
+    "independence": "Provider",
+    "issuer": "DeepL",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "DeepL API plans",
+    "url": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Provider description of processing and residency options, subject to entitlement and terms."
+    ],
+    "grade": "G3",
+    "id": "AI-033-S03",
+    "independence": "Provider",
+    "issuer": "DeepL",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Security and data residency whitepaper",
+    "url": "https://support.deepl.com/hc/en-us/article_attachments/27532887446428",
+    "version_or_date": "Not recorded"
+  }
+]

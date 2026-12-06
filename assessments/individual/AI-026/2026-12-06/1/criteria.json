@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-026-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-026-S01",
+      "AI-026-S02"
+    ],
+    "id": "AI-026-CR-1",
+    "indicator": "Local API and authentication controls",
+    "observation": "Token configuration documented for 0.4.0 or newer; default off",
+    "status": "pass",
+    "threshold": "Documentary fit for further screening",
+    "unit": "documented authentication requirement",
+    "value": "Integration"
+  },
+  {
+    "assessment_id": "AS-AI-026-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-026-CR-2",
+    "indicator": "Local workstation feasibility",
+    "observation": "No test performed",
+    "status": "unknown",
+    "threshold": "Unapproved; define against matched baseline",
+    "unit": "milliseconds to first token and peak memory",
+    "value": "Operational value"
+  }
+]

@@ -1,0 +1,1 @@
+Desk assessment based on public provider documentation. The Assess rating supports further investigation. No installation, tenant, output quality, operating performance or effective controls were tested.

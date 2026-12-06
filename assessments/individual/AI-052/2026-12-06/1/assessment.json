@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-052-CR-1",
+    "AI-052-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D04 for the local notebook use case. Trial depends on measured retrieval and portable handover.",
+  "deployment": "Local Markdown vault, sync and community plugins excluded",
+  "edition": "Desktop",
+  "evidence_ids": [
+    "AI-052-S01",
+    "AI-052-S02"
+  ],
+  "geography": "No operating region assessed",
+  "id": "AS-AI-052-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No installation, tenant, output quality, operating performance or effective controls were tested."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Exact build unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope is one managed desktop and synthetic Markdown notes, with local-only storage [AI-052-S01, AI-052-S02].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare source lookup and cross-note navigation against the current Markdown editor and repository search."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-052-S01"
+      ],
+      "text": "Use a plain file vault, portable relative links and stable evidence IDs. Check attachments and metadata [AI-052-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-052-S01",
+        "AI-052-S02"
+      ],
+      "text": "Scope is one managed desktop and synthetic Markdown notes, with local-only storage [AI-052-S01, AI-052-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record tested app version and note conventions. Treat sync and team workflows as separate decisions."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure broken links after moves and restores, retrieval time and access in a second editor."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Tag uncertainty and evidence provenance directly in notes. Reviewer judgment remains part of source selection."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-052-S01",
+        "AI-052-S02"
+      ],
+      "text": "Inspect vault files, cache and backup boundaries. Confirm workstation encryption and test that configured operation stays local [AI-052-S01, AI-052-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Plain files preserve direct access. Plugin reliance and app-specific syntax can increase migration effort."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D04 for the local notebook use case. Trial depends on measured retrieval and portable handover."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-052",
+  "version": "1.0.0"
+}
