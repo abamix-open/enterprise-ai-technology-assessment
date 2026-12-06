@@ -1,0 +1,75 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-005-CR-1",
+    "AI-005-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess only read-only review of public pages in an isolated profile. No sign-ins or external actions. Verify the actual data boundary before Trial.",
+  "deployment": "Desktop browser with provider processing",
+  "edition": "Comet Assistant in an isolated browser profile",
+  "evidence_ids": [
+    "AI-005-S01",
+    "AI-005-S02",
+    "AI-005-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-005-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use public test pages only. Exclude credentials, private tabs, connected accounts and all write actions. Verify effective data scope, citations and access controls before Trial."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Client and assistant build unverified",
+  "recommendation": "Assess",
+  "scenario": "Comet for supervised, read-only research over a fixed set of public documentation in a disposable browser profile.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare tasks with manual browsing, using the same query, approved sources and factual answer rubric."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-005-S01",
+        "AI-005-S03"
+      ],
+      "text": "Observe what content the assistant uses, which URLs it cites and whether it stops when interrupted [AI-005-S01]. Perplexity documents tab summarization and describes that current-tab and relevant history data may be transmitted to its service. [AI-005-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-005-S01"
+      ],
+      "text": "Scope covers supervised reading and synthesis from public documents. Connected apps, sign-ins and transactions are outside scope [AI-005-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record browser version and assistant mode. Recheck permissions after upgrades."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Check statement-to-source support and completion time, including a task with intentionally insufficient information."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check whether conflicting public sources are represented accurately. Treat summaries as research drafts requiring human verification."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-005-S02"
+      ],
+      "text": "Use a clean profile without cookies from existing accounts, connections or imported data. Verify privacy settings and inspect test behavior [AI-005-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Integrated synthesis can shorten orientation. Incorrect citations or unintended context can increase review and governance effort."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess only read-only review of public pages in an isolated profile. No sign-ins or external actions. Verify the actual data boundary before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-005",
+  "version": "1.0.0"
+}

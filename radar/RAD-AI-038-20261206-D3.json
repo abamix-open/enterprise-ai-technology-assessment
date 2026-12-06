@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-038-20261206-D3",
+  "blockers": [
+    "Approve isolated endpoints, a benign event checklist and reference event viewer.",
+    "Agree coverage and overhead limits. Compare the console record to the expected sequence.",
+    "Verify reader and administrator boundaries, audit evidence and applicable telemetry handling before use on business endpoints.",
+    "Export a bounded evidence sample and remove the test sensor through the documented administrative process. Verify test endpoints recover."
+  ],
+  "category_id": "D11",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-038-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess documented defensive console workflows against benign, isolated endpoints. Verify event completeness, controls and approved handling before Trial.",
+  "review_trigger": "Review on console, endpoint or retention changes, or on controlled observation results.",
+  "ring": "Assess",
+  "tool_id": "AI-038"
+}

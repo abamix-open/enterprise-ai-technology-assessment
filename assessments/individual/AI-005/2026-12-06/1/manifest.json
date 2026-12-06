@@ -1,0 +1,47 @@
+{
+  "approval_reference": "Release authorization is recorded separately for the exact publication diff.",
+  "date": "2026-12-06",
+  "files": [
+    {
+      "path": "assessments/individual/AI-005/2026-12-06/1/assessment.json",
+      "sha256": "8f6ecb2af87b6b49517fa409f165c8a65c4c7f59981201870499b08c82dc8648"
+    },
+    {
+      "path": "assessments/individual/AI-005/2026-12-06/1/criteria.json",
+      "sha256": "844ac92123c4f4ef7a89d9933eb0411c230ccfe9a4e5407fece50c78b5edd423"
+    },
+    {
+      "path": "assessments/individual/AI-005/2026-12-06/1/evidence.json",
+      "sha256": "023078e6413afbfccc873f262d0a378953f3f1357943235b5fd88c5da9b47cfe"
+    },
+    {
+      "path": "assessments/individual/AI-005/2026-12-06/1/report.md",
+      "sha256": "b62e7bd2e49e62bbed29a0e7839f5a8beb834c3473ea224d3f97de584233c97a"
+    },
+    {
+      "path": "assessments/individual/AI-005/2026-12-06/1/review-summary.md",
+      "sha256": "56994902ccc2e591be7ad0d47f5de8f7a68fbae2560320a7fa5efb20c9dc0b1b"
+    },
+    {
+      "path": "catalogue/history/PUB-AI-005-20261206-01/index.json",
+      "sha256": "36294c06c4aafd9d6945b960569ef6486c7e13dd897c496c927fbf7c25b99364"
+    },
+    {
+      "path": "catalogue/index.json",
+      "sha256": "36294c06c4aafd9d6945b960569ef6486c7e13dd897c496c927fbf7c25b99364"
+    },
+    {
+      "path": "catalogue/tools/AI-005.json",
+      "sha256": "5af5e00b7525c4265a8757178ac980a5bbff6f0a3cd93c816152d3d1082c3f65"
+    },
+    {
+      "path": "radar/RAD-AI-005-20261206-D3.json",
+      "sha256": "44397c78e7d2b05b51efa95ce67142234c19c462a21c74fb4f079501db793e61"
+    }
+  ],
+  "id": "PUB-AI-005-20261206-01",
+  "methodology_version": "1.0.0",
+  "review_summary": "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+  "schema_version": "1.0.0",
+  "taxonomy_version": "1.0.0"
+}

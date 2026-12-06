@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes endpoint telemetry and an analyst investigation console."
+    ],
+    "grade": "G5",
+    "id": "AI-038-S01",
+    "independence": "Provider",
+    "issuer": "CrowdStrike",
+    "limitations": "Provider claims do not establish coverage, operational overhead or data residency in the proposed tenant.",
+    "title": "Falcon Insight XDR",
+    "url": "https://www.crowdstrike.com/en-us/platform/endpoint-security/falcon-insight-xdr/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The technical walkthrough shows defensive analysts reviewing detection context and associated event details in the console."
+    ],
+    "grade": "G3",
+    "id": "AI-038-S02",
+    "independence": "Provider",
+    "issuer": "CrowdStrike",
+    "limitations": "The workflow does not establish sensor coverage, actual entitlement, overhead or residency in the selected tenant.",
+    "title": "Falcon Insight XDR walkthrough",
+    "url": "https://www.crowdstrike.com/en-us/resources/tech-hub/endpoint-security/falcon-insight-xdr-walkthrough/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

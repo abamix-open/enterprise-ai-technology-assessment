@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes assistant activity indicators, stop controls and per-task browsing permission."
+    ],
+    "grade": "G5",
+    "id": "AI-005-S01",
+    "independence": "Provider",
+    "issuer": "Perplexity",
+    "limitations": "These descriptions do not establish control coverage or reliability for the intended build.",
+    "title": "Comet Assistant puts you in control",
+    "url": "https://www.perplexity.ai/en-GB/hub/blog/comet-assistant-puts-you-in-control",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes browser privacy preferences and user choices."
+    ],
+    "grade": "G1",
+    "id": "AI-005-S02",
+    "independence": "Provider",
+    "issuer": "Perplexity",
+    "limitations": "Tenant controls and assistant processing of selected context need separate verification.",
+    "title": "Perplexity Privacy Notice",
+    "url": "https://www.perplexity.ai/en-GB/hub/legal/privacy-notice",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Perplexity documents tab summarization and describes that current-tab and relevant history data may be transmitted to its service."
+    ],
+    "grade": "G3",
+    "id": "AI-005-S03",
+    "independence": "Provider",
+    "issuer": "Perplexity",
+    "limitations": "The description is provider evidence. Actual egress, access restrictions, permission enforcement and retention are unverified.",
+    "title": "Introducing Privacy Snapshot",
+    "url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-privacy-snapshot",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

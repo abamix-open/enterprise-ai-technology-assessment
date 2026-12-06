@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-038-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-038-S01",
+      "AI-038-S02"
+    ],
+    "id": "AI-038-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The technical walkthrough shows defensive analysts reviewing detection context and associated event details in the console.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-038-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-038-CR-2",
+    "indicator": "Expected events captured, retrieval minutes and endpoint overhead",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts, minutes and percent",
+    "value": "Decision readiness"
+  }
+]

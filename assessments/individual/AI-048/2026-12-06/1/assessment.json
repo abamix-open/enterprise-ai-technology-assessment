@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-048-CR-1",
+    "AI-048-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess German product-copy drafting from fictional records and an independent file handoff. Verify factual attributes, rights, output mapping and review effort before Trial.",
+  "deployment": "Hosted copywriting service",
+  "edition": "Product copy with file import and export, plan unverified",
+  "evidence_ids": [
+    "AI-048-S01",
+    "AI-048-S02",
+    "AI-048-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-048-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use synthetic German product records only. Exclude live shop, analytics and publishing connectors. Verify rights, stable item IDs, factual consistency and editorial effort."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and model unverified",
+  "recommendation": "Assess",
+  "scenario": "German product titles and descriptions based on synthetic e-commerce catalogue data.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare identical fictional catalogue rows under assisted and manual workflows. Measure time to an editor-approved result."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-048-S01",
+        "AI-048-S03"
+      ],
+      "text": "Check titles, dimensions, materials and caveats against the source record. Keep the approved content linked to its product ID [AI-048-S01]. The provider lists CSV and XML import and export alongside product content features. [AI-048-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-048-S01",
+        "AI-048-S02"
+      ],
+      "text": "Scope covers draft text only. Image generation, analytics integration and automated publication are excluded [AI-048-S01, AI-048-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify current editor features and content export for the intended plan."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Exercise duplicate, incomplete and revised catalogue rows. Record fact carryover errors across variants."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review German terminology, accessibility of descriptions and unsupported comparative language. Do not infer conversion impact from a drafting test."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic records. Review intellectual-property and processing terms, workspace access and deletion before introducing real catalogue data."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Templates may reduce repetitive editing. Unsupported marketing or safety assertions can add review effort."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess German product-copy drafting from fictional records and an independent file handoff. Verify factual attributes, rights, output mapping and review effort before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-048",
+  "version": "1.0.0"
+}

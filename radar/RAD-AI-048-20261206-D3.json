@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-048-20261206-D3",
+  "blockers": [
+    "Approve fictional product records and a German editorial template comparator.",
+    "Require source-accurate attributes and compare review time after correcting a shared product field.",
+    "Verify workspace and data handling. Keep live shop, analytics and publishing connectors outside the test.",
+    "Export approved text with stable item IDs and reproduce the reference workflow from the same source records."
+  ],
+  "category_id": "D09",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-048-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess German product-copy drafting from fictional records and an independent file handoff. Verify factual attributes, rights, output mapping and review effort before Trial.",
+  "review_trigger": "Review on export, plan or rights changes, or on controlled editorial results.",
+  "ring": "Assess",
+  "tool_id": "AI-048"
+}
