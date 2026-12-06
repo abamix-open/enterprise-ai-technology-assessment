@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider documents a custom Power BI visual and event logs with case ID, activity and timestamp."
+    ],
+    "grade": "G5",
+    "id": "AI-022-S01",
+    "independence": "Provider",
+    "issuer": "Process.Science",
+    "limitations": "Compatibility and row-level security claims need verification in the intended environment.",
+    "title": "Power BI integration",
+    "url": "https://www.process-science.com/products/power-bi-integration",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes process maps and variant-analysis capabilities."
+    ],
+    "grade": "G5",
+    "id": "AI-022-S02",
+    "independence": "Provider",
+    "issuer": "Process.Science",
+    "limitations": "The described features do not establish completeness on imperfect event logs.",
+    "title": "Process mining tool",
+    "url": "https://www.process-science.com/knowledge-insights/process-mining-tool",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Microsoft corroborates event-log input conventions for its native process-mining capability."
+    ],
+    "grade": "G3",
+    "id": "AI-022-S03",
+    "independence": "Provider",
+    "issuer": "Microsoft",
+    "limitations": "This source supports comparator design and does not establish third-party visual row-level security or fidelity.",
+    "title": "Data requirements for the native comparison",
+    "url": "https://learn.microsoft.com/en-nz/power-automate/process-mining-processes-and-data",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

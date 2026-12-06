@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-022-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-022-S01",
+      "AI-022-S03"
+    ],
+    "id": "AI-022-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Microsoft corroborates event-log input conventions for its native process-mining capability.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-022-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-022-CR-2",
+    "indicator": "Incorrect variant counts, duration errors and refresh time",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]

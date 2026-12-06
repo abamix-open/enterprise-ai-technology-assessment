@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-062-20261206-D3",
+  "blockers": [
+    "Approve a fictional onboarding script, one stock avatar and a captioned narrated-slide reference.",
+    "Set thresholds for timing, comprehension and editing time. Verify accurate captions before and after a script revision.",
+    "Confirm project visibility, rights and retention. Keep real people, voice cloning and publication out of scope.",
+    "Check offline readability and timing of rendered captions. Keep the approved script and baseline slides independently."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-062-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess a fictional Studio avatar clip with rendered captions for offline playback. Separate caption files and toggleable subtitles are outside this scope.",
+  "review_trigger": "Review on captions, rights or sharing changes, or on controlled playback results.",
+  "ring": "Assess",
+  "tool_id": "AI-062"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-062-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-062-S01",
+      "AI-062-S02"
+    ],
+    "id": "AI-062-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider distinguishes stylized captions rendered in avatar video from separately toggleable closed captions.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-062-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-062-CR-2",
+    "indicator": "Mistimed cues, script errors and revision minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

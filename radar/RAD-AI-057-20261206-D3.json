@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-057-20261206-D3",
+  "blockers": [
+    "Approve the fictional brand, synthetic decision brief and native deck comparator.",
+    "Require source accuracy and measure author time and template fidelity, including setup and a revision cycle.",
+    "Verify entitlement, workspace roles and data and asset handling with synthetic materials only.",
+    "Open the exported deck offline and complete changes in PowerPoint. Preserve the template and brief outside Prezent."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-057-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess synthetic branded drafting and PowerPoint handoff. Verify that the selected edition exposes both capabilities and that the artifact can be edited before Trial.",
+  "review_trigger": "Review on generation, template or export changes, or on controlled handoff results.",
+  "ring": "Assess",
+  "tool_id": "AI-057"
+}

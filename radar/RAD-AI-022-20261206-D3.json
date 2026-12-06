@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-022-20261206-D3",
+  "blockers": [
+    "Approve a synthetic log with known variants, missing events and role partitions.",
+    "Agree error and refresh tolerances. Compare counts and durations with reference SQL and the native report.",
+    "Verify role isolation and visual data egress in the intended Power BI environment.",
+    "Remove the visual and confirm that the original model and native reference report still work."
+  ],
+  "category_id": "D06",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-022-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess the documented Process.Science Power BI visual and event-log inputs. Confirm role isolation, output counts, refresh and egress before Trial.",
+  "review_trigger": "Review on visual, data model or access changes, or on controlled process-map results.",
+  "ring": "Assess",
+  "tool_id": "AI-022"
+}

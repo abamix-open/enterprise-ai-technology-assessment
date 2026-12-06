@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-062-CR-1",
+    "AI-062-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess a fictional Studio avatar clip with rendered captions for offline playback. Separate caption files and toggleable subtitles are outside this scope.",
+  "deployment": "Hosted studio with offline video playback",
+  "edition": "AI Studio with built-in avatar and rendered captions",
+  "evidence_ids": [
+    "AI-062-S01",
+    "AI-062-S02",
+    "AI-062-S03"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-062-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use fictional onboarding material. Exclude real people, voice cloning, separate caption delivery and public sharing. Rights, default access, timing, readability and retention remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and subscription unverified",
+  "recommendation": "Assess",
+  "scenario": "Synthetic avatar clip with rendered AI Studio captions and offline playback.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare the revised result against the existing narrated-slide workflow using the same script and accessibility checks."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-062-S01",
+        "AI-062-S02"
+      ],
+      "text": "Inspect the exported video and verify the timing and readability of its rendered captions [AI-062-S01, AI-062-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [],
+      "text": "Use one synthetic onboarding clip with a built-in avatar and rendered AI Studio captions. Exclude separate caption tracks and public sharing."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm selected plan, project type and export entitlement."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure render and correction times and compare caption completeness before and after the edit."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Disclose synthetic presentation. Review pronunciation, reading speed and caption alternatives."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-062-S03"
+      ],
+      "text": "Verify private access, asset permissions and project deletion with a synthetic script. Keep share links and actual learner data outside scope [AI-062-S03]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Script revisions can avoid a recording session. Caption delivery and project visibility add verification work."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess a fictional Studio avatar clip with rendered captions for offline playback. Separate caption files and toggleable subtitles are outside this scope."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-062",
+  "version": "1.0.0"
+}

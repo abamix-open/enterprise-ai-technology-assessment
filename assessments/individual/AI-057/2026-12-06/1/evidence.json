@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes generating structured, brand-aligned presentations from prompts, documents and data."
+    ],
+    "grade": "G5",
+    "id": "AI-057-S01",
+    "independence": "Provider",
+    "issuer": "Prezent",
+    "limitations": "Provider material does not establish claim accuracy or template compliance.",
+    "title": "Presentation automation",
+    "url": "https://www.prezent.ai/astrid-ai",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Prezent describes brand onboarding and exports for PowerPoint and Google Slides."
+    ],
+    "grade": "G3",
+    "id": "AI-057-S02",
+    "independence": "Provider",
+    "issuer": "Prezent",
+    "limitations": "The selected edition, onboarding effort and export fidelity remain unverified.",
+    "title": "Prezent pricing and platform questions",
+    "url": "https://www.prezent.ai/pricing",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The documented automated workflow supports template parameters and PPTX export."
+    ],
+    "grade": "G3",
+    "id": "AI-057-S03",
+    "independence": "Provider",
+    "issuer": "Prezent",
+    "limitations": "API documentation does not establish UI entitlement, brand compliance, object editability or fidelity.",
+    "title": "Prezent AI Builder API",
+    "url": "https://docs.prezent.ai/docs/auto-generate",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]
