@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-034-20261206-D2",
+  "blockers": [
+    "Approve a rights-cleared synthetic sample, recognition model and authorized workspace.",
+    "Set acceptable character error and reviewer time thresholds. Compare against manual transcription.",
+    "Verify project access, processing terms and handling before any upload.",
+    "Verify PAGE XML page links, reading order, retained text and manual fallback."
+  ],
+  "category_id": "D12",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-034-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence for documented workflow fit. Trial requires an authorized workspace and controlled evidence for character error rate, reviewer effort and structured export fidelity.",
+  "review_trigger": "Review on account access, export or terms changes, or on controlled accuracy and handoff results.",
+  "ring": "Assess",
+  "tool_id": "AI-034"
+}

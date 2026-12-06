@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes tenant-hosted deployment, multiple models and enterprise integrations."
+    ],
+    "grade": "G5",
+    "id": "AI-023-S01",
+    "independence": "Provider",
+    "issuer": "plugnpl.ai",
+    "limitations": "The advertised boundary does not independently verify each inference path or tenant configuration.",
+    "title": "plugnpl.ai platform",
+    "url": "https://www.plugnpl.ai/en/platform",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The publisher describes Azure-hosted Supporthub and retrieval and access features."
+    ],
+    "grade": "G5",
+    "id": "AI-023-S02",
+    "independence": "Provider",
+    "issuer": "just experts GmbH",
+    "limitations": "Marketplace listing contains publisher claims. Confirm availability, support and terms for the selected offer.",
+    "title": "Microsoft Marketplace listing",
+    "url": "https://marketplace.microsoft.com/en-us/product/justexperts.plugnpl_ai_01",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider identifies the tenant deployment model and distinguishes the customer, deployer, Azure and model provider roles."
+    ],
+    "grade": "G3",
+    "id": "AI-023-S03",
+    "independence": "Provider",
+    "issuer": "just experts GmbH",
+    "limitations": "Publisher documentation describes the design. It does not verify installed isolation, real model traffic, terms or roadmap delivery.",
+    "title": "plugnpl.ai security architecture",
+    "url": "https://www.plugnpl.ai/en/security",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

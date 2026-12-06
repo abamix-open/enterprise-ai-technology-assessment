@@ -1,0 +1,71 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-006-CR-1",
+    "AI-006-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess only the documented fictional note drafting and reviewer workflow. Clinical recommendations, billing submission and use of patient records are excluded.",
+  "deployment": "Provider-hosted documentation assistant",
+  "edition": "Dental note drafting and reviewer workflow",
+  "evidence_ids": [
+    "AI-006-S01",
+    "AI-006-S02",
+    "AI-006-S03"
+  ],
+  "geography": "Processing, storage and transfer locations unverified",
+  "id": "AS-AI-006-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Desk assessment of documentation workflow only, with fictional materials. No real records, clinical decisions, execution of transfers or billing submission. The terms describe customer approval before transfer. Effective enforcement, clinical accuracy, interoperability and tenant handling remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Version and practice-system entitlements unverified",
+  "recommendation": "Assess",
+  "scenario": "Documented dental note drafting and human review using fictional case material.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a fictional encounter script with a clinician-written note. Have a separate reviewer reconcile discrepancies."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-006-S02",
+        "AI-006-S03"
+      ],
+      "text": "Review template completeness and material fact preservation against a fictional reference. Published terms describe customer approval before transfer [AI-006-S02]. The company describes a dental note draft and a review workflow. Its published terms separately require customer approval before transfer. [AI-006-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [],
+      "text": "Scope covers documented dental note drafting and human review of fictional cases. Clinical advice, billing and patient records are excluded."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm intended product, current terms, approved interfaces and whether a disconnected test is possible."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure material factual errors and correction time across scripted accents, interruptions and qualifiers."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Preserve clinician control and check that ambiguous statements are flagged. Review the intended-purpose regulatory classification before clinical deployment."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use no patient data. Verify lawful basis, confidentiality, processing and retention before considering future real use."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Structured drafting could save time. Unsupported facts and mistaken billing suggestions would add material review burden."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess only the documented fictional note drafting and reviewer workflow. Clinical recommendations, billing submission and use of patient records are excluded."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-006",
+  "version": "1.0.0"
+}

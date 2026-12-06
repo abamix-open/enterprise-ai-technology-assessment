@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-023-20261206-D3",
+  "blockers": [
+    "Approve synthetic policies, isolated Azure scope and a minimal reference workflow.",
+    "Set thresholds for source support, latency, operating effort and document update propagation.",
+    "Verify role separation, deployed resources, data paths and region. Stop on unapproved service calls or changes.",
+    "Export configuration and approved evidence. Remove the test deployment and rerun the comparison from independent fixtures."
+  ],
+  "category_id": "D05",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-023-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess the documented current read-only assistant design for fictional policy documents. Exclude roadmap features, connectors with write access and real deployment.",
+  "review_trigger": "Review on offer, boundaries or model-provider changes, or on controlled test evidence.",
+  "ring": "Assess",
+  "tool_id": "AI-023"
+}

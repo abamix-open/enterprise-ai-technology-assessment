@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-041-CR-1",
+    "AI-041-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess only documented team invitation, administration and headshot handoff. No image upload or personal participation. Trial requires an authorized rights-cleared test route and verification of access and deletion.",
+  "deployment": "Provider-hosted team service",
+  "edition": "Teams administration and headshot handoff",
+  "evidence_ids": [
+    "AI-041-S01",
+    "AI-041-S02",
+    "AI-041-S03"
+  ],
+  "geography": "Processing and deletion locations unverified",
+  "id": "AS-AI-041-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Desk assessment of Teams workflow only. No personal images, participants, uploads or processing. A rights-cleared fixture route, actual admin and member access, retention, deletion and portrait suitability remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Enterprise entitlement and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Documentary review of Teams administration and download, without image ingestion.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare operational effort and visual consistency against a conventional approved photo workflow. Use non-personal fixture material only if the product permits it."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-041-S01",
+        "AI-041-S03"
+      ],
+      "text": "Verify how images are received, reviewed and exported under the intended team roles [AI-041-S01]. The published release note lists admin-configurable retention, remix and editing settings for Enterprise teams. [AI-041-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-041-S01",
+        "AI-041-S02"
+      ],
+      "text": "Scope covers team directory portraits and administrative controls [AI-041-S01, AI-041-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm current team plan, fixture acceptance and contractual obligations."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure output acceptance, correction effort and the ability to replace or revoke a generated portrait."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check unexpected changes to visual characteristics. Require individual review before replacing any official portrait."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Review lawful basis, image rights, processing location and deletion before any real photo use. Keep the existing photo option available."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Remote participation may simplify scheduling. Altered likeness and administrative access can outweigh that benefit."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess only documented team invitation, administration and headshot handoff. No image upload or personal participation. Trial requires an authorized rights-cleared test route and verification of access and deletion."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-041",
+  "version": "1.0.0"
+}

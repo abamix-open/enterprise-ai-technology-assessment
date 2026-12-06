@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes browser recognition, review and export."
+    ],
+    "grade": "G3",
+    "id": "AI-034-S01",
+    "independence": "Provider",
+    "issuer": "READ-COOP",
+    "limitations": "Does not establish the chosen model’s accuracy or processing entitlement.",
+    "title": "Beginner’s Guide to Transkribus",
+    "url": "https://help.transkribus.org/beginners-guide-to-transkribus",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Lists PAGE XML among document download formats."
+    ],
+    "grade": "G3",
+    "id": "AI-034-S02",
+    "independence": "Provider",
+    "issuer": "READ-COOP",
+    "limitations": "Exact account availability and exported page linkage were not tested.",
+    "title": "Downloading",
+    "url": "https://help.transkribus.org/downloading",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes image-to-transcription alignment in Transkribus PAGE XML and ALTO exports."
+    ],
+    "grade": "G3",
+    "id": "AI-034-S03",
+    "independence": "External publication",
+    "issuer": "Freiburg University repository",
+    "limitations": "Historical workflow evidence does not establish current account access, export fidelity or recognition accuracy.",
+    "title": "Exploring Data Provenance",
+    "url": "https://freidok.uni-freiburg.de/data/233784",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

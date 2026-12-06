@@ -1,0 +1,30 @@
+[
+  {
+    "assessment_id": "AS-AI-034-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-034-S01",
+      "AI-034-S02",
+      "AI-034-S03"
+    ],
+    "id": "AI-034-CR-1",
+    "indicator": "Documented recognition, correction and export",
+    "observation": "Browser workflow and PAGE XML download are documented. No account or file output was observed.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-034-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-034-CR-2",
+    "indicator": "Character error, reviewer minutes and export fidelity",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "rates, minutes and completeness",
+    "value": "Decision readiness"
+  }
+]

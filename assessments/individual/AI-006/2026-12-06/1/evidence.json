@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes structured dental documentation and draft billing suggestions."
+    ],
+    "grade": "G5",
+    "id": "AI-006-S01",
+    "independence": "Provider",
+    "issuer": "Sonia",
+    "limitations": "Accuracy, integration compatibility and privacy claims require verification.",
+    "title": "Sonia documentation assistance",
+    "url": "https://sonia.so/produkt/ki-dokumentations-assistenz",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The terms describe customer review before transfer of documentation and billing suggestions."
+    ],
+    "grade": "G1",
+    "id": "AI-006-S02",
+    "independence": "Provider",
+    "issuer": "Sonia",
+    "limitations": "Confirm the applicable current contract and observe the actual transfer controls.",
+    "title": "Sonia terms, October 2025",
+    "url": "https://sonia.so/AGB-Sonia-Solutions.pdf#page=1",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The company describes a dental note draft and a review workflow. Its published terms separately require customer approval before transfer."
+    ],
+    "grade": "G3",
+    "id": "AI-006-S03",
+    "independence": "Provider",
+    "issuer": "Sonia Solutions GmbH",
+    "limitations": "Documentary scope only. Clinical accuracy, billing correctness, enforcement, deletion and practice-system interoperability remain unverified.",
+    "title": "Sonia Solutions dental documentation workflow",
+    "url": "https://sonia.so/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]
