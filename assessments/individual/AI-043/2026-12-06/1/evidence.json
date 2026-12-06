@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The vendor describes stock avatars, scripted narration and downloadable MP4 rendering."
+    ],
+    "grade": "G5",
+    "id": "AI-043-S01",
+    "independence": "Provider",
+    "issuer": "Synthesys",
+    "limitations": "Provider claims leave export entitlement, quality and accessibility unverified.",
+    "title": "AI avatar video generator",
+    "url": "https://synthesys.io/ai-avatar-video-generator/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The support guide describes script review and a downloadable finished cut with narration and captions."
+    ],
+    "grade": "G3",
+    "id": "AI-043-S02",
+    "independence": "Provider",
+    "issuer": "Synthesys",
+    "limitations": "The guide does not establish exact caption tracks, MP4 entitlement, asset rights or accessible playback.",
+    "title": "Meet the Video Agent",
+    "url": "https://flipcast.freshdesk.com/support/solutions/articles/13000120775-meet-the-video-agent",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

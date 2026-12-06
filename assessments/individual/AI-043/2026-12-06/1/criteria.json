@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-043-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-043-S01",
+      "AI-043-S02"
+    ],
+    "id": "AI-043-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The support guide describes script review and a downloadable finished cut with narration and captions.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-043-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-043-CR-2",
+    "indicator": "Script defects, caption errors and correction minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

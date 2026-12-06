@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-054-20261206-D3",
+  "blockers": [
+    "Approve two synthetic profiles, a human-reviewed reference register and a defined question set.",
+    "Require every material finding to trace to evidence and record differences from the human reference.",
+    "Verify each tester's tenant and role boundaries, including exports. Keep confidential client materials outside scope.",
+    "Export risks, tasks and evidence identifiers. Reconstruct the approved decision record independently and remove test data."
+  ],
+  "category_id": "D11",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-054-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess document-backed risk review for two fictional organizations. Require evidence tracing, reviewer decisions, separate workspaces and portable outputs before Trial.",
+  "review_trigger": "Review on permissions, assessment or evidence export changes, or on controlled review results.",
+  "ring": "Assess",
+  "tool_id": "AI-054"
+}

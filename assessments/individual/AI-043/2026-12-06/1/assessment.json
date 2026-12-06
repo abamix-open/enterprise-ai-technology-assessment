@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-043-CR-1",
+    "AI-043-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess a fictional training clip and downloadable video. Verify the selected workflow, caption quality, format and asset rights before Trial.",
+  "deployment": "Hosted video generation",
+  "edition": "Scripted video workflow with stock assets",
+  "evidence_ids": [
+    "AI-043-S01",
+    "AI-043-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-043-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a fictional training script and stock assets only. Exclude real recordings and voice clones. Verify stock rights, private settings and caption and export formats before Trial."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Plan and service build unverified",
+  "recommendation": "Assess",
+  "scenario": "Synthesys scripted training video with a built-in avatar and fictional content.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a fictional lesson and one correction against an equivalent set of narrated slides."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-043-S01",
+        "AI-043-S02"
+      ],
+      "text": "Check script rendering and MP4 playback. Verify caption support or add a separately authored caption file [AI-043-S01]. The support guide describes script review and a downloadable finished cut with narration and captions. [AI-043-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-043-S01"
+      ],
+      "text": "Scope covers one stock avatar, one short scripted lesson and offline playback [AI-043-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record selected plan, avatar and voice. Verify download and permitted audience before relying on them."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure time to an approved render, synchronization errors and the effort to patch a corrected line."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Use clear synthetic-media disclosure and review intelligibility, captions and text alternatives."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Keep scripts synthetic and avoid personal images, uploaded voices and real participant footage. Verify applicable usage rights and deletion."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Stock avatars can simplify recording logistics. Render issues, caption correction and rights review may reduce savings."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess a fictional training clip and downloadable video. Verify the selected workflow, caption quality, format and asset rights before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-043",
+  "version": "1.0.0"
+}

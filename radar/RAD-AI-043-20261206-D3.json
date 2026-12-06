@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-043-20261206-D3",
+  "blockers": [
+    "Approve a fictional lesson and comparison with narrated slides, including a planned revision.",
+    "Set targets for intelligibility, timing and correction effort. Verify captions in the learner player.",
+    "Verify stock asset usage rights and private workspace settings. Use no personal recordings or voice clones.",
+    "Open the MP4 offline with the caption and transcript package. Recreate the lesson from the retained script if the service is removed."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-043-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess a fictional training clip and downloadable video. Verify the selected workflow, caption quality, format and asset rights before Trial.",
+  "review_trigger": "Review on video, asset or caption changes, or on controlled learner playback results.",
+  "ring": "Assess",
+  "tool_id": "AI-043"
+}
