@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-030-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-030-S01"
+    ],
+    "id": "AI-030-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Daytona documents reusable snapshots from images and snapshot lifecycle management.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-030-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-030-CR-2",
+    "indicator": "Build mismatches, startup time and orphaned resources",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]

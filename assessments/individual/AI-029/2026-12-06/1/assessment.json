@@ -1,0 +1,82 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-029-CR-1",
+    "AI-029-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence for further investigation. Confirm entitlement and permitted query/retention boundary, then exercise a synthetic research set with defined quality and failure gates. Review on service-term or retrieval evidence changes.",
+  "deployment": "Hosted search of public sources",
+  "edition": "Search API candidate",
+  "evidence_ids": [
+    "AI-029-S01",
+    "AI-029-S02",
+    "AI-029-S03"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-029-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Documented domain filters do not establish completeness, ranking quality or freshness. Provider output terms do not establish rights to republish third-party source material."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Hosted build unverified",
+  "recommendation": "Assess",
+  "scenario": "Assess the hosted Search endpoint, excluding agent execution, crawling, and private search integrations. Target SaaS build is not disclosed in the material. Provider is identified in its policy; exact purchased plan, rates and support are unknown. [AI-029-S01, AI-029-S02]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare with the current curated search workflow on identical public research questions. Procurement owner measures minutes per verified answer; research staff check primary-source precision at 5 and broken or stale URLs. Operations owns timeouts and cost caps, Security/Privacy owns query boundaries, and analysts judge citation usability."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-029-S01"
+      ],
+      "text": "Search documents domain inclusion/exclusion, search depth, and returned results. Test effective filter behavior, link resolution, relevance, and the behavior of optional answer or raw-content fields before enabling them. Scope search responses as retrieval inputs. [AI-029-S01] The documented domain restriction and preference modes have different search boundaries. Verify the configured mode before relying on any domain constraint. [AI-029-S01]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-029-S01",
+        "AI-029-S02"
+      ],
+      "text": "Assess the hosted Search endpoint, excluding agent execution, crawling, and private search integrations. Target SaaS build is not disclosed in the material. Provider is identified in its policy; exact purchased plan, rates and support are unknown. [AI-029-S01, AI-029-S02]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-029-S01"
+      ],
+      "text": "Maturity is U for the target entitlement and support arrangement. The API is documented, while a pinned service contract, change-notification and availability commitments remain unknown. [AI-029-S01]"
+    },
+    "production_readiness": {
+      "evidence_ids": [
+        "AI-029-S01"
+      ],
+      "text": "Use a fixed query set and dated source labels. Compare precision at 5, p95 request latency, costs per useful result, failed retrievals and reproducibility on rerun. Set timeouts and try manual fallback. No calls, pricing conclusion or operational measurement performed. [AI-029-S01]"
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check source diversity and coverage for German versus English queries. Require human verification of supplier facts against primary material and decline unsupported summaries. Exclude individual profiling."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-029-S02",
+        "AI-029-S03"
+      ],
+      "text": "The privacy policy describes processing and possible query sharing with search-index providers in limited situations. Confirm exact tenant terms, region, retention and subprocessors. Documentation about saving results does not independently establish rights to underlying third-party content. Limit initial inputs to public queries and verify reuse rights before storing or republishing content. [AI-029-S02, AI-029-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-029-S01"
+      ],
+      "text": "Strength: documented controls support a constrained integration. Weakness: external search rankings are time dependent. Opportunity: reduce effort locating public supplier information. Threat: stale or externally manipulated pages may be mistaken for verified evidence. [AI-029-S01]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence for further investigation. Confirm entitlement and permitted query/retention boundary, then exercise a synthetic research set with defined quality and failure gates. Review on service-term or retrieval evidence changes."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-029",
+  "version": "1.0.0"
+}

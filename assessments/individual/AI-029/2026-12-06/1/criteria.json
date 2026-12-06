@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-029-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-029-S01",
+      "AI-029-S02"
+    ],
+    "id": "AI-029-CR-1",
+    "indicator": "Documented domain filtering",
+    "observation": "Provider documents include/exclude domain controls",
+    "status": "pass",
+    "threshold": "Documentary fit for further screening",
+    "unit": "filter interface",
+    "value": "Integration"
+  },
+  {
+    "assessment_id": "AS-AI-029-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-029-CR-2",
+    "indicator": "Search effectiveness",
+    "observation": "No test performed",
+    "status": "unknown",
+    "threshold": "Unapproved; define against matched baseline",
+    "unit": "primary-source precision at 5 and minutes per verified answer",
+    "value": "Operational value"
+  }
+]

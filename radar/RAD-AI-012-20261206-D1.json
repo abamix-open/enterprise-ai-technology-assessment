@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-012-20261206-D1",
+  "blockers": [
+    "Approve matched manual baseline and acceptance rubric",
+    "Observe separated review roles and editable export",
+    "Verify tenant sharing, data processing and deletion",
+    "Demonstrate PowerPoint fallback and access revocation"
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-012-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence. Approve a synthetic review workflow and verify role boundaries, export fidelity and an exit plan before Trial. Revisit on tenant terms or controlled results.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-012"
+}

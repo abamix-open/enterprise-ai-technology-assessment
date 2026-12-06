@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents creator, commenter and administrative roles that depend on the plan."
+    ],
+    "grade": "G3",
+    "id": "AI-012-S01",
+    "independence": "Provider",
+    "issuer": "Pitch",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Workspace roles",
+    "url": "https://help.pitch.com/en/articles/4460746-manage-workspace-roles",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents PowerPoint export and paid workspace controls."
+    ],
+    "grade": "G3",
+    "id": "AI-012-S02",
+    "independence": "Provider",
+    "issuer": "Pitch",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Paid plans",
+    "url": "https://help.pitch.com/en/articles/9364636-learn-about-our-paid-plans",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Defines contractual processing scope for presentation collaboration, engagement data and some AI features."
+    ],
+    "grade": "G3",
+    "id": "AI-012-S03",
+    "independence": "Provider",
+    "issuer": "Pitch",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Data Processing Agreement",
+    "url": "https://pitch.com/dpa",
+    "version_or_date": "Not recorded"
+  }
+]

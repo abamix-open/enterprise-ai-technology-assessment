@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Daytona documents reusable snapshots from images and snapshot lifecycle management."
+    ],
+    "grade": "G3",
+    "id": "AI-030-S01",
+    "independence": "Provider",
+    "issuer": "Daytona",
+    "limitations": "Compatibility and cleanup remain unverified for the intended organization.",
+    "title": "Daytona Snapshots",
+    "url": "https://www.daytona.io/docs/en/snapshots/",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Daytona documents workspace lifecycle states and automatic lifecycle settings."
+    ],
+    "grade": "G3",
+    "id": "AI-030-S02",
+    "independence": "Provider",
+    "issuer": "Daytona",
+    "limitations": "The documented lifecycle does not establish practical isolation, recovery time or cost.",
+    "title": "Daytona Sandboxes",
+    "url": "https://www.daytona.io/docs/en/sandboxes/",
+    "version_or_date": "Not recorded"
+  }
+]

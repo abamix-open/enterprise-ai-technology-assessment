@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-029-20261206-D1",
+  "blockers": [
+    "Approve matched baseline, acceptance metrics and bounded scenario",
+    "Exercise effective filters and freshness on fixed public queries",
+    "Confirm query-sharing, retention and content reuse boundaries",
+    "Exercise timeout, cost cap and manual search fallback"
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-029-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence for further investigation. Confirm entitlement and permitted query/retention boundary, then exercise a synthetic research set with defined quality and failure gates. Review on service-term or retrieval evidence changes.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-029"
+}

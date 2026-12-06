@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-012-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-012-S01"
+    ],
+    "id": "AI-012-CR-1",
+    "indicator": "Role support",
+    "observation": "The provider distinguishes authoring permissions from commenting roles.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-012-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-012-CR-2",
+    "indicator": "Review and portability",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "minutes per approved deck and number of export corrections",
+    "value": "Decision readiness"
+  }
+]

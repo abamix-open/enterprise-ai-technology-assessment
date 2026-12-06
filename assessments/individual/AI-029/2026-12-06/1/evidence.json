@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents domain filters, search depth, response fields and usage settings."
+    ],
+    "grade": "G3",
+    "id": "AI-029-S01",
+    "independence": "Provider",
+    "issuer": "Tavily",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Tavily Search API",
+    "url": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes processing and limited onward sharing of query data."
+    ],
+    "grade": "G3",
+    "id": "AI-029-S02",
+    "independence": "Provider",
+    "issuer": "Tavily",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Tavily Privacy Policy",
+    "url": "https://www.tavily.com/privacy",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes provider permissions for storing outputs."
+    ],
+    "grade": "G3",
+    "id": "AI-029-S03",
+    "independence": "Provider",
+    "issuer": "Tavily",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Storing, Caching & Retaining Output",
+    "url": "https://help.tavily.com/articles/1612400809-storing-caching-retaining-output",
+    "version_or_date": "Not recorded"
+  }
+]

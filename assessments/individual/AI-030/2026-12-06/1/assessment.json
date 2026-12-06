@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-030-CR-1",
+    "AI-030-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D05. Trial depends on reproducible builds, resource controls and independent exit.",
+  "deployment": "Hosted container workspace for a synthetic build",
+  "edition": "Managed container workspace candidate",
+  "evidence_ids": [
+    "AI-030-S01",
+    "AI-030-S02"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-030-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Snapshot and workspace lifecycle documentation does not establish effective isolation, egress controls, cleanup or artifact parity for the proposed configuration."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Runtime and image unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope covers one managed container workspace for a synthetic build. No agent or production integration is required [AI-030-S01, AI-030-S02].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Run the same known-answer build locally and in a Daytona workspace from a fixed image. Record startup time and artifact equality."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-030-S01",
+        "AI-030-S02"
+      ],
+      "text": "Verify repeat build results from a pinned snapshot and observe deliberate workspace expiry [AI-030-S01, AI-030-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-030-S01",
+        "AI-030-S02"
+      ],
+      "text": "Scope covers one managed container workspace for a synthetic build. No agent or production integration is required [AI-030-S01, AI-030-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record selected plan, class, runtime and image digest. Confirm region and quotas before a test."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Compare cold build time, expected test output and cleanup of disposable resources."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Keep logs reviewable and limit benchmarks to synthetic project data. Require a human decision on any expansion."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Verify workspace ownership, visibility and approved network access. Use no real secrets or repositories."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Reusable environments may speed setup. Hosted lifecycle and retention add operating responsibilities."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D05. Trial depends on reproducible builds, resource controls and independent exit."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-030",
+  "version": "1.0.0"
+}

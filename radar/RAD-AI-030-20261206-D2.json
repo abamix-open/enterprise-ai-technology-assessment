@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-030-20261206-D2",
+  "blockers": [
+    "Approve synthetic project, pinned image and local container comparator.",
+    "Require matching test artifacts and measure setup, repeated startup and cleanup.",
+    "Verify access, network limits and automatic shutdown in an isolated workspace with no sensitive inputs.",
+    "Delete the test workspace and snapshot. Rebuild independently from the retained image definition and source."
+  ],
+  "category_id": "D05",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-030-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D05. Trial depends on reproducible builds, resource controls and independent exit.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-030"
+}
