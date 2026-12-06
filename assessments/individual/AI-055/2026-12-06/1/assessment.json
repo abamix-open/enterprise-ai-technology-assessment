@@ -1,0 +1,83 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-055-CR-1",
+    "AI-055-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence. Confirm plan and data boundary, then test numerical fidelity, accessibility and export. Review on controlled results or change to export entitlements.",
+  "deployment": "Hosted document-to-visual workflow",
+  "edition": "Business plan candidate",
+  "evidence_ids": [
+    "AI-055-S01",
+    "AI-055-S02",
+    "AI-055-S03"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-055-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "The documented workflow supports text-based inputs and excludes scanned PDFs. Output editability within the editor does not establish editability in every export, accessibility conformance or factual fidelity."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Build and entitlement unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope is a Business-plan visual generation and export workflow. Exact billing, build, regions and plan permissions are unknown. Exclude external embedding and publication. [AI-055-S01, AI-055-S02, AI-055-S03]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare with a manually built accessible PowerPoint or PDF infographic from the same synthetic figures. Measure reviewer minutes, data discrepancies and accessibility corrections. Communications owns accuracy and brand, design owns accessibility, IT and Privacy own upload boundaries, Finance confirms entitlement, and readers judge understandable labels."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-055-S01",
+        "AI-055-S02"
+      ],
+      "text": "Provider documents generation from supported text documents and plan-dependent exports. Scanned material is outside the initial use case. Test layout, chart values, units, text alternatives and editability in the final format. [AI-055-S01, AI-055-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-055-S01",
+        "AI-055-S02",
+        "AI-055-S03"
+      ],
+      "text": "Scope is a Business-plan visual generation and export workflow. Exact billing, build, regions and plan permissions are unknown. Exclude external embedding and publication. [AI-055-S01, AI-055-S02, AI-055-S03]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-055-S01",
+        "AI-055-S02"
+      ],
+      "text": "Target maturity is U. Published workflow guidance does not establish the chosen plan's availability, model version, operational continuity or support commitments. [AI-055-S01, AI-055-S02]"
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Use synthetic input with decimals, dates, source labels and missing values. Compare generated and manual deliverables against a field-level truth set and test PowerPoint/PDF fallback. No performance, fidelity or cost measurements were made."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Inspect unit labels, scale and denominators, alternative text and reading order. Provide a text equivalent for non-readable charts. Require a human reviewer to sign off exact figures before distribution."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-055-S03"
+      ],
+      "text": "Document uploads and generated visuals are hosted. Confirm retention, access, generative processing, regions, subprocessors, deletion and rights in actual terms. Use synthetic material only until lawful basis and content rights are resolved. [AI-055-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-055-S01",
+        "AI-055-S02"
+      ],
+      "text": "Strength: documented source-to-visual and offline export paths. Weakness: output fidelity may require manual checks. Opportunity: reduce layout effort on recurring internal briefs. Threat: a visual can misstate numerators, units or caveats. [AI-055-S01, AI-055-S02]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence. Confirm plan and data boundary, then test numerical fidelity, accessibility and export. Review on controlled results or change to export entitlements."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-055",
+  "version": "1.0.0"
+}

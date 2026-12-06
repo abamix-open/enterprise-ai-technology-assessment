@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents generating an editable visual from supported uploaded source documents."
+    ],
+    "grade": "G3",
+    "id": "AI-055-S01",
+    "independence": "Provider",
+    "issuer": "Piktochart",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Document-to-visual workflow",
+    "url": "https://support.piktochart.com/article/656-upload-a-document-convert-it-into-a-visual",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes plan-dependent PNG, PDF and PowerPoint exports."
+    ],
+    "grade": "G3",
+    "id": "AI-055-S02",
+    "independence": "Provider",
+    "issuer": "Piktochart",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Visual export help",
+    "url": "https://support.piktochart.com/article/418-downloading-visual",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Provider-facing guidance on privacy and responsibility for AI inputs and outputs."
+    ],
+    "grade": "G3",
+    "id": "AI-055-S03",
+    "independence": "Provider",
+    "issuer": "Piktochart",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Privacy and security guidance",
+    "url": "https://support.piktochart.com/article/645-privacy-and-security",
+    "version_or_date": "Not recorded"
+  }
+]

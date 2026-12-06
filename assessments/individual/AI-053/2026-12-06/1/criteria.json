@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-053-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-053-S01"
+    ],
+    "id": "AI-053-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Replit documents Agent checkpoints and restoring project state.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-053-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-053-CR-2",
+    "indicator": "Acceptance cases passed, operator recovery time and mismatched fixture outputs",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

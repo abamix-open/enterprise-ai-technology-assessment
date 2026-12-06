@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-055-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-055-S01"
+    ],
+    "id": "AI-055-CR-1",
+    "indicator": "Document-to-visual workflow",
+    "observation": "The provider documents creating visuals from uploaded supported material.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-055-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-055-CR-2",
+    "indicator": "Source fidelity and editing",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "incorrect values or labels and minutes per accepted visual",
+    "value": "Decision readiness"
+  }
+]

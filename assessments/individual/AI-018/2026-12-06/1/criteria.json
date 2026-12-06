@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-018-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-018-S01"
+    ],
+    "id": "AI-018-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Meeting reports can provide transcript and recap downloads. Workspace download controls have an exception for outside viewers with access.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-018-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-018-CR-2",
+    "indicator": "Incorrect decision statements, unauthorized report accesses and correction minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Meeting reports can provide transcript and recap downloads. Workspace download controls have an exception for outside viewers with access."
+    ],
+    "grade": "G3",
+    "id": "AI-018-S01",
+    "independence": "Provider",
+    "issuer": "Read AI",
+    "limitations": "The behavior of the selected workspace and external sharing settings requires a controlled check.",
+    "title": "Download meeting reports and transcripts",
+    "url": "https://support.read.ai/hc/en-us/articles/23833171061139-How-do-I-download-meeting-reports-transcripts-and-more",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Read documents disabling automatic calendar joins and changing individual meeting settings."
+    ],
+    "grade": "G3",
+    "id": "AI-018-S02",
+    "independence": "Provider",
+    "issuer": "Read AI",
+    "limitations": "Another attendee may be able to invite the assistant. The host configuration needs its own test.",
+    "title": "Control which meetings Read joins",
+    "url": "https://support.read.ai/hc/en-us/articles/15107064280851-I-don-t-want-Read-to-join-all-my-meetings-what-are-my-options",
+    "version_or_date": "Not recorded"
+  }
+]

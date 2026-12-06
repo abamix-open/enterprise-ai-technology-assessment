@@ -1,0 +1,75 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-018-CR-1",
+    "AI-018-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D07. Trial depends on verifiable report access and fewer errors or less editing effort than manual minutes.",
+  "deployment": "Hosted meeting recaps and transcripts",
+  "edition": "Workspace candidate",
+  "evidence_ids": [
+    "AI-018-S01",
+    "AI-018-S02"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-018-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "The documented workspace download setting does not prevent outside viewers who already have report access from downloading. Invite behavior, access revocation and transcript accuracy remain untested."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Configuration unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope covers one managed test workspace and a scripted meeting with authorized speakers. Participant analytics are outside scope [AI-018-S01, AI-018-S02].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a transcript-linked recap with human notes. Check dates, names, decision outcomes and action owners against the script."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-018-S01",
+        "AI-018-S02"
+      ],
+      "text": "Use invite-only attendance, verify who can reach the report and confirm which artifacts can be downloaded [AI-018-S01, AI-018-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-018-S01",
+        "AI-018-S02"
+      ],
+      "text": "Scope covers one managed test workspace and a scripted meeting with authorized speakers. Participant analytics are outside scope [AI-018-S01, AI-018-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record plan, meeting client and supported toggles. Entitlements and defaults need checking in the intended environment."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure missed statements and false action items in a multilingual, overlapping-speaker fixture."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Compare transcription errors by speaker and language pattern. Keep analytics outside personnel evaluation."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-018-S01"
+      ],
+      "text": "Confirm lawful basis, notices, rights to recordings and retention before any real meeting use. Verify test roles and external report access [AI-018-S01]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Draft recaps may reduce note-taking. An external viewer with report access changes the practical download boundary."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D07. Trial depends on verifiable report access and fewer errors or less editing effort than manual minutes."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-018",
+  "version": "1.0.0"
+}

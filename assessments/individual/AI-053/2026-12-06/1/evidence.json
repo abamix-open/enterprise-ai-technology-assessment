@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Replit documents Agent checkpoints and restoring project state."
+    ],
+    "grade": "G3",
+    "id": "AI-053-S01",
+    "independence": "Provider",
+    "issuer": "Replit",
+    "limitations": "Recovery scope varies by component. Workspace rollback and deployment recovery need separate verification.",
+    "title": "Checkpoints and Rollbacks",
+    "url": "https://docs.replit.com/features/version-control/checkpoints-and-rollbacks",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Replit documents monitoring and release status for hosted apps."
+    ],
+    "grade": "G3",
+    "id": "AI-053-S02",
+    "independence": "Provider",
+    "issuer": "Replit",
+    "limitations": "No hosted deployment was performed. Access settings and runtime behavior remain unverified.",
+    "title": "Monitoring your app",
+    "url": "https://docs.replit.com/features/publishing/monitoring-a-deployment",
+    "version_or_date": "Not recorded"
+  }
+]

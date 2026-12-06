@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-053-CR-1",
+    "AI-053-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D05. Trial depends on portable source, visibility controls and reproducible recovery.",
+  "deployment": "Hosted development workspace",
+  "edition": "Replit Agent and Project Editor",
+  "evidence_ids": [
+    "AI-053-S01",
+    "AI-053-S02"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-053-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Checkpoint rollback is a workspace feature. It does not automatically restore production databases. Independent build and export reproducibility remain unverified. External publication is outside scope."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Runtime and configuration unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope covers development with Replit Agent and one recoverable change to a synthetic inventory app [AI-053-S01].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare the same read-only filter and detail view against the team's starter repository. Track setup, fixes and recovery separately."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-053-S01"
+      ],
+      "text": "Use the Project Editor to inspect generated code and the documented checkpoints to plan restoration of a prior version [AI-053-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-053-S01"
+      ],
+      "text": "Scope covers development with Replit Agent and one recoverable change to a synthetic inventory app [AI-053-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-053-S02"
+      ],
+      "text": "Record tested plan, runtime versions and any generated platform configuration. Confirm monitoring entitlement if hosted Trial is ever approved [AI-053-S02]."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Check a clean external build and restore a prior code state after a deliberately incorrect filter change. Compare fixture outputs."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check keyboard navigation, consistent labels and reviewer sign-off on changes. Exclude real records and third-party integrations."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use a disposable project with synthetic fixtures. Verify project visibility and separate credentials and routes before any authorized hosting."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Integrated editing and previews can reduce local setup. Hosted runtime assumptions can complicate independent builds."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D05. Trial depends on portable source, visibility controls and reproducible recovery."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-053",
+  "version": "1.0.0"
+}

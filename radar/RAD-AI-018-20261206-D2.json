@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-018-20261206-D2",
+  "blockers": [
+    "Approve fixture, test workspace, recorded-participant permissions and reference minutes.",
+    "Agree accuracy and correction benchmarks. Compare recap and transcript against the same script and adjudicate action owners.",
+    "Verify invite-only attendance, host controls and inability of unauthorized people to view or download reports. Stop on unauthorized capture or disclosure.",
+    "Export the authorized transcript and recap, revoke links and integration access, and verify disposal according to policy."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-018-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D07. Trial depends on verifiable report access and fewer errors or less editing effort than manual minutes.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-018"
+}

@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-055-20261206-D1",
+  "blockers": [
+    "Approve synthetic facts, quality rubric and manual baseline",
+    "Verify values, units and editable or accessible export",
+    "Confirm upload, sharing and data retention boundaries",
+    "Exercise manual fallback and asset cleanup"
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-055-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence. Confirm plan and data boundary, then test numerical fidelity, accessibility and export. Review on controlled results or change to export entitlements.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-055"
+}
