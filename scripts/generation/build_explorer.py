@@ -29,13 +29,13 @@ def write_reading_view(output, report, assessment_id, title):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <title>{label} · Assessment report</title>
 <link rel="stylesheet" href="{prefix}style.css">
 </head>
 <body class="report-page">
 <main>
-<a class="back" href="{back}">← Back to {label} in the catalogue</a>
+<a class="back" lang="de" href="{back}">← Zurück zu {label} im Katalog</a>
 <div class="report-body">{body}</div>
 </main>
 </body>
@@ -73,6 +73,7 @@ def build(output):
     )
     for name in ("app.js", "style.css"):
         shutil.copyfile(ROOT / "explorer" / name, output / name)
+    shutil.copytree(ROOT / "explorer/fonts", output / "fonts")
     reports = set(report_sources.values())
     legacy_phoenix = "assessments/AI-021/arize-phoenix-assessment-v1.0.md"
     if (ROOT / legacy_phoenix).is_file():

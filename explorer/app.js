@@ -32,7 +32,7 @@ for (const [id, name] of domainNames) {
   add(legend, 'dd', name);
 }
 for (const value of rings) ring.add(new Option(value));
-ring.add(new Option('Unassessed', 'Unassessed'));
+ring.add(new Option('Ohne Bewertung', 'Unassessed'));
 
 function add(parent, tag, content) {
   const element = document.createElement(tag);
@@ -52,40 +52,41 @@ function renderRecord(record) {
   top.className = 'card-header';
   article.append(top);
   add(top, 'h3', tool.name);
-  add(top, 'span', recommendation(record)).className = 'ring';
+  add(top, 'span', assessment ? recommendation(record) : 'Ohne Bewertung').className = 'ring';
   add(article, 'p', domains.map(id => domainNames.get(id)).join(' · ')).className = 'muted';
   if (!assessment) return article;
 
-  add(article, 'p', assessment.scenario);
-  add(article, 'p', entry?.rationale ?? assessment.decision_basis);
+  add(article, 'p', assessment.scenario).lang = 'en';
+  add(article, 'p', entry?.rationale ?? assessment.decision_basis).lang = 'en';
   const detail = document.createElement('details');
   article.append(detail);
-  add(detail, 'summary', 'Evidence and conditions for Trial');
+  add(detail, 'summary', 'Evidenz und Voraussetzungen für Trial');
   const blockers = add(detail, 'ul', '');
-  for (const blocker of entry?.blockers ?? assessment.limitations) add(blockers, 'li', blocker);
-  if (entry?.review_trigger) add(detail, 'p', entry.review_trigger);
-  add(detail, 'p', 'Assessment: ' + assessment.date +
-    (entry ? ' · Next review: ' + entry.next_review : '') +
-    ' · Confidence: ' + assessment.confidence).className = 'muted';
+  for (const blocker of entry?.blockers ?? assessment.limitations) add(blockers, 'li', blocker).lang = 'en';
+  if (entry?.review_trigger) add(detail, 'p', entry.review_trigger).lang = 'en';
+  add(detail, 'p', 'Bewertungsdatum: ' + assessment.date +
+    (entry ? ' · Nächste Prüfung: ' + entry.next_review : '') +
+    ' · Konfidenz: ' + assessment.confidence).className = 'muted';
   if (assessment.criteria.length) {
-    add(detail, 'h4', 'Assessment criteria');
+    add(detail, 'h4', 'Bewertungskriterien');
     const criteria = add(detail, 'dl', '');
     for (const criterion of assessment.criteria) {
       add(criteria, 'dt', criterion.value + ' · ' + criterion.indicator);
       const description = add(criteria, 'dd', '');
       const status = criterion.status.replaceAll('_', ' ');
-      add(description, 'p', 'Result: ' + status + ' · Confidence: ' + criterion.confidence);
-      add(description, 'p', 'Threshold: ' + criterion.threshold);
-      add(description, 'p', criterion.observation);
+      add(description, 'p', 'Ergebnis: ' + status + ' · Konfidenz: ' + criterion.confidence);
+      add(description, 'p', 'Schwellenwert: ' + criterion.threshold);
+      add(description, 'p', criterion.observation).lang = 'en';
     }
   }
-  add(detail, 'h4', 'Public evidence');
+  add(detail, 'h4', 'Öffentliche Quellen');
   const sources = add(detail, 'ul', '');
   for (const source of assessment.evidence) {
     const item = add(sources, 'li', '');
     const url = new URL(source.url);
     if (url.protocol === 'https:' || url.protocol === 'http:') {
-      add(item, 'a', source.title).href = url.href;
+      const sourceLink = add(item, 'a', source.title);
+      sourceLink.href = url.href;
     } else {
       add(item, 'span', source.title);
     }
@@ -93,9 +94,9 @@ function renderRecord(record) {
   }
   const actions = add(detail, 'div', '');
   actions.className = 'card-actions';
-  const link = add(actions, 'a', 'Read full assessment');
+  const link = add(actions, 'a', 'Bericht lesen (Englisch)');
   link.href = assessment.report;
-  const compare = add(actions, 'button', 'Add to comparison');
+  const compare = add(actions, 'button', 'Zum Vergleich hinzufügen');
   compare.type = 'button';
   compare.addEventListener('click', () => {
     if (!selectors.some(select => select.value === assessment.id)) {
@@ -180,9 +181,9 @@ function render() {
       (!domain.value || record.domains.includes(domain.value)) &&
       (!ring.value || recommendation(record) === ring.value);
   });
-  count.textContent = matching.length + ' of ' + records.length + ' catalogue entries';
+  count.textContent = matching.length + ' von ' + records.length + ' Katalogeinträgen';
   results.replaceChildren(...matching.map(renderRecord));
-  if (!matching.length) add(results, 'p', 'No entries match these filters.');
+  if (!matching.length) add(results, 'p', 'Keine Einträge entsprechen diesen Filtern.');
   renderRadar(matching);
 }
 
@@ -216,23 +217,23 @@ for (const select of selectors) {
 function renderComparison() {
   comparison.replaceChildren();
   if (comparableRecords.length < 2) {
-    comparison.textContent = 'Comparison opens when at least two published assessments are available.';
+    comparison.textContent = 'Der Vergleich ist verfügbar, sobald zwei Bewertungen veröffentlicht sind.';
     return;
   }
   const pair = selectors.map(select => comparableRecords.find(record => record.assessment.id === select.value));
   if (!pair.every(Boolean) || pair[0] === pair[1]) {
-    comparison.textContent = 'Choose two different assessment snapshots.';
+    comparison.textContent = 'Wählen Sie zwei unterschiedliche Bewertungsstände aus.';
     return;
   }
   const table = add(comparison, 'table', '');
   const header = table.createTHead().insertRow();
-  add(header, 'th', 'Decision field').scope = 'col';
+  add(header, 'th', 'Entscheidungsmerkmal').scope = 'col';
   for (const record of pair) add(header, 'th', record.tool.name).scope = 'col';
   const body = table.createTBody();
   for (const [label, value] of [
-    ['Scope', r => r.assessment.scenario], ['Edition', r => r.assessment.edition],
-    ['Date', r => r.assessment.date], ['Recommendation', recommendation],
-    ['Confidence', r => r.assessment.confidence], ['Evidence gaps', r => r.assessment.limitations.join(' ')],
+    ['Bewertungsumfang', r => r.assessment.scenario], ['Fassung', r => r.assessment.edition],
+    ['Datum', r => r.assessment.date], ['Empfehlung', recommendation],
+    ['Konfidenz', r => r.assessment.confidence], ['Evidenzlücken', r => r.assessment.limitations.join(' ')],
   ]) {
     const row = body.insertRow();
     add(row, 'th', label).scope = 'row';

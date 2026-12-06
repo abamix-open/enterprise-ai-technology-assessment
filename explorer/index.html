@@ -1,68 +1,68 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Browse evidence-backed enterprise AI technology assessments.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Enterprise AI Technology Catalogue</title>
+<meta name="description" content="KI-Technologien anhand veröffentlichter Bewertungen, Quellen und Voraussetzungen für einen Praxistest einordnen.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>KI-Technologiekatalog | abamix</title>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#browse">Skip to assessments</a>
+<a class="skip" href="#browse">Zu den Bewertungen</a>
 <div class="masthead">
-  <div class="mast-inner"><a class="brand" href="index.html">Enterprise AI<span> / </span>Assessment</a>
-  <nav aria-label="Catalogue"><a href="#browse">Catalogue</a><a href="#radar-title">Radar</a><a href="#comparison-title">Compare</a></nav></div>
+  <div class="mast-inner"><a class="brand" href="index.html">abamix<span> / </span>KI-Technologiekatalog</a>
+  <nav aria-label="Katalognavigation"><a href="#browse">Bewertungen</a><a href="#radar-title">Radar</a><a href="#comparison-title">Vergleichen</a></nav></div>
 </div>
 <main>
 <header class="hero">
   <div>
     <p class="edition">Version 1.0</p>
-    <h1>Enterprise AI<br>Technology Catalogue</h1>
-    <p class="intro">Find a technology, inspect the evidence behind its recommendation, and compare what each assessment actually covers.</p>
-    <div class="actions"><a class="primary" href="#browse">Explore assessments</a><a class="secondary" href="#radar-title">View technology radar <span aria-hidden="true">↗</span></a></div>
+    <h1>KI-Technologien<br>fundiert bewerten</h1>
+    <p class="intro">Prüfen Sie, für welchen Einsatz eine KI-Technologie bewertet wurde, worauf die Empfehlung beruht und welche Nachweise für einen Praxistest fehlen.</p>
+    <div class="actions"><a class="primary" href="#browse">Bewertungen ansehen</a><a class="secondary" href="#radar-title">Technologieradar öffnen <span aria-hidden="true">↗</span></a></div>
   </div>
-  <aside class="snapshot" aria-label="Catalogue at a glance"><p>Published catalogue</p>
-    <strong id="snapshot-count"></strong><span>assessment snapshots</span><strong id="domain-count"></strong><span>represented technology domains</span>
+  <aside class="snapshot" aria-label="Katalog auf einen Blick"><p>Veröffentlichte Bewertungen</p>
+    <strong id="snapshot-count"></strong><span>Bewertungsstände</span><strong id="domain-count"></strong><span>Technologiebereiche</span>
   </aside>
 </header>
 <section aria-labelledby="browse">
-<div class="section-head"><h2 id="browse">Browse assessments</h2><p>Filter the catalogue, then open a record to review its evidence and what would move it to Trial.</p></div>
+<div class="section-head"><h2 id="browse">Bewertungen durchsuchen</h2><p>Filtern Sie nach Technologiebereich oder Empfehlung. Die Bewertungsinhalte und Berichte liegen auf Englisch vor.</p></div>
 <div class="filters">
-<label>Search<input id="search" type="search" placeholder="Technology, vendor or use case"></label>
-<label>Domain<select id="domain"><option value="">All domains</option></select></label>
-<label>Recommendation<select id="ring"><option value="">All recommendations</option></select></label>
-<button id="reset" type="button">Clear filters</button>
+<label>Suche<input id="search" type="search" placeholder="Technologie, Anbieter oder Anwendungsfall"></label>
+<label>Technologiebereich<select id="domain"><option value="">Alle Bereiche</option></select></label>
+<label>Empfehlung<select id="ring"><option value="">Alle Empfehlungen</option></select></label>
+<button id="reset" type="button">Filter zurücksetzen</button>
 </div>
 <p id="count" role="status"></p>
-<noscript><p>JavaScript is required for catalogue filters. <a href="assessments/AI-021/arize-phoenix-assessment-v1.0.md">Read the Phoenix assessment</a>.</p></noscript>
+<noscript><p>Die Katalogfilter benötigen JavaScript. <a href="assessments/AI-021/arize-phoenix-assessment-v1.0.md">Phoenix-Bewertung lesen (Englisch)</a>.</p></noscript>
 <div id="results"></div>
 </section>
 <section class="radar" aria-labelledby="radar-title">
-<h2 id="radar-title">Technology radar</h2>
-<p>From the center outward: Adopt, Trial, Assess, Hold. Select a point or list entry to open its assessment. The radar follows your catalogue filters.</p>
+<h2 id="radar-title">Technologieradar</h2>
+<p>Die Ringe zeigen von innen nach außen die Empfehlungen Adopt, Trial, Assess und Hold. Öffnen Sie eine Bewertung über einen Punkt oder die Liste. Ihre Katalogfilter gelten auch für das Radar.</p>
 <div class="radar-layout">
-<svg id="radar-chart" viewBox="0 0 440 440" role="group" aria-label="Technology radar by domain and recommendation"></svg>
+<svg id="radar-chart" viewBox="0 0 440 440" role="group" aria-label="Technologieradar nach Bereich und Empfehlung"></svg>
 <div>
-<h3>Assessments on the radar</h3>
-<p id="radar-empty" hidden>No assessed radar entries match these filters.</p>
-<p id="radar-overflow" hidden>Some entries appear only in the list to keep nearby points selectable.</p>
+<h3>Bewertungen im Radar</h3>
+<p id="radar-empty" hidden>Keine Radareinträge entsprechen diesen Filtern.</p>
+<p id="radar-overflow" hidden>Einige Einträge erscheinen nur in der Liste, damit benachbarte Punkte auswählbar bleiben.</p>
 <ul id="radar-list"></ul>
-<details><summary>Technology domains</summary><dl id="radar-domains"></dl></details>
+<details><summary>Technologiebereiche</summary><dl id="radar-domains"></dl></details>
 </div>
 </div>
 </section>
 <section class="comparison" aria-labelledby="comparison-title">
-<h2 id="comparison-title">Compare assessment scopes</h2>
-<p>Inspect decisions and limitations side by side. Different use cases and evidence bases may prevent a direct performance comparison.</p>
+<h2 id="comparison-title">Bewertungen vergleichen</h2>
+<p>Vergleichen Sie Empfehlungen, Einsatzszenarien und Evidenzlücken. Ein Leistungsvergleich setzt vergleichbare Szenarien und Nachweise voraus.</p>
 <div class="filters">
-<label>First assessment<select id="compare-first"><option value="">Select a snapshot</option></select></label>
-<label>Second assessment<select id="compare-second"><option value="">Select a snapshot</option></select></label>
+<label>Erste Bewertung<select id="compare-first"><option value="">Bewertungsstand auswählen</option></select></label>
+<label>Zweite Bewertung<select id="compare-second"><option value="">Bewertungsstand auswählen</option></select></label>
 </div>
-<div class="table-scroll" id="comparison-result" role="region" aria-label="Comparison results" tabindex="0"></div>
+<div class="table-scroll" id="comparison-result" role="region" aria-label="Vergleichsergebnis" tabindex="0"></div>
 </section>
-<footer>Enterprise AI Technology Catalogue · Version 1.0</footer>
+<footer><a href="https://abamix.com/tools/tool-explorer/">Zum abamix Tool Explorer</a> · Version 1.0</footer>
 </main>
 <script type="application/json" id="data">@@PUBLIC_RECORDS@@</script>
 </body></html>

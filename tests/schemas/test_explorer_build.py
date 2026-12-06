@@ -45,7 +45,12 @@ class ExplorerBuildTests(unittest.TestCase):
             paths = {Path(item["report"]) for item in assessments.values()}
             paths |= {path.with_suffix(".md") for path in paths}
             paths.add(Path("assessments/AI-021/arize-phoenix-assessment-v1.0.md"))
-            self.assertEqual(files, paths | {Path(name) for name in ("index.html", "app.js", "style.css", "LICENSE")})
+            assets = {
+                "index.html", "app.js", "style.css", "LICENSE", "fonts/LICENSE",
+                "fonts/ibm-plex-sans-latin-400-normal.woff2",
+                "fonts/ibm-plex-sans-latin-600-normal.woff2",
+            }
+            self.assertEqual(files, paths | {Path(name) for name in assets})
             phoenix = assessments["AS-AI-021-20261205-01"]
             self.assertEqual(len(phoenix["evidence"]), 10)
             self.assertEqual(phoenix["criteria"], [])
