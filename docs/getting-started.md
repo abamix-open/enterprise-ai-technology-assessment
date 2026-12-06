@@ -13,3 +13,16 @@ python -m unittest discover -s tests/schemas -v
 ```
 
 Dependency installation uses a configured package source. Validation itself uses repository files and performs no network requests. Validate an authorized candidate with `--bundle`. Use `--staging` with a bundle containing one manifest to verify exact staged paths and digests. The validator checks structure and references. Review rights, claims, disclosure and approval separately.
+
+## Build the static Explorer
+
+After installing the pinned validation dependencies, run:
+
+```sh
+python scripts/generation/build_explorer.py dist/explorer
+python -m http.server 8000 --bind 127.0.0.1 --directory dist/explorer
+```
+
+Open `http://127.0.0.1:8000/`. The builder expects a new output directory. It validates the installed public catalogue before rendering and copies only versioned reports linked by the structured records and the existing Phoenix report. Serve the generated directory at a static site's root or under a path prefix. The bundle requires no API or CDN. This build command performs no deployment.
+
+The Explorer shares search, domain and recommendation filters between browse results and the technology radar. Published radar points link to their exact assessment cards. Use the radar's text list on narrow screens or when points are too close to select individually. Tools without an approved radar entry can still appear in browse results.

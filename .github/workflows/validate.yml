@@ -18,3 +18,5 @@ jobs:
       - name: Validate installed catalogue, manifests and example bundle
         run: python scripts/validation/validate.py --bundle tests/fixtures/valid-bundle.json
       - run: python -m unittest discover -s tests/schemas -v
+      - name: Build static Explorer
+        run: python scripts/generation/build_explorer.py "${{ runner.temp }}/assessment-explorer"
