@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-031-20261206-D2",
+  "blockers": [
+    "Approve a sample of public documentation services and a first-party lookup comparator.",
+    "Set thresholds for current verified pointers and analyst effort.",
+    "Confirm first-party ownership and read-only scope without connecting accounts or installing any entries.",
+    "Export a local vendor-link register and demonstrate that direct lookup remains available."
+  ],
+  "category_id": "D05",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-031-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess Smithery as a public discovery directory. The managed proxy and identity service are excluded. Verify issuer ownership and portability of pointers before Trial.",
+  "review_trigger": "Review on registry ownership or service-term changes, or on documented pointer checks.",
+  "ring": "Assess",
+  "tool_id": "AI-031"
+}

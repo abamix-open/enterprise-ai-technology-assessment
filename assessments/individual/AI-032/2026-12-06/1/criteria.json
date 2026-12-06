@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-032-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-032-S01"
+    ],
+    "id": "AI-032-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The upstream documentation describes configurable workspace boundaries and project permissions.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-032-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-032-CR-2",
+    "indicator": "Unsupported statements, unexpected activity and reviewer minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

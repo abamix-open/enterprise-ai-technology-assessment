@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-032-CR-1",
+    "AI-032-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D02. Trial requires evidence of restricted operation and improved review efficiency.",
+  "deployment": "Hosted project sessions",
+  "edition": "Project runtime with read-only scope to verify",
+  "evidence_ids": [
+    "AI-032-S01",
+    "AI-032-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-032-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use only fictional documents. Treat manifest and runtime controls as documented designs. Verify actual isolation, credentials, outbound traffic and retention before Trial. No production connector or external action is in scope."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Runtime revision unverified",
+  "recommendation": "Assess",
+  "scenario": "Kortix project sessions for summarizing fictional policy documents in a read-only workspace under human review.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a five-document summary with a simple reference prompt and manual citation review."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-032-S01"
+      ],
+      "text": "Inspect the documented project boundary and record expected outputs and denied side effects before any Trial [AI-032-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-032-S01",
+        "AI-032-S02"
+      ],
+      "text": "Scope covers a restricted synthetic document workflow in the current repository. Hosted-system integrations are excluded [AI-032-S01, AI-032-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Identify and pin the selected revision, runtime and model. Keep the legacy inventory reference."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure unsupported statements, run recovery and time to reviewer approval."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review omissions and uncertainty. Require a human decision before any output is circulated."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Allow only fictional documents. Verify access, outbound behavior and data retention with no production credentials."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Session-level configuration may help restrict scope. Runtime complexity and defaults create verification work."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D02. Trial requires evidence of restricted operation and improved review efficiency."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-032",
+  "version": "1.0.0"
+}

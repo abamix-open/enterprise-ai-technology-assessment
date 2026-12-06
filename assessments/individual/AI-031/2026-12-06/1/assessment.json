@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-031-CR-1",
+    "AI-031-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess Smithery as a public discovery directory. The managed proxy and identity service are excluded. Verify issuer ownership and portability of pointers before Trial.",
+  "deployment": "Public provider-hosted directory",
+  "edition": "Public MCP directory only",
+  "evidence_ids": [
+    "AI-031-S01",
+    "AI-031-S02"
+  ],
+  "geography": "Hosting and retention locations unverified",
+  "id": "AS-AI-031-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Discovery only. The managed proxy and identity service are outside scope. No endpoints were invoked. Verify issuer ownership, link currency and whether the directory adds value over direct vendor documentation."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Directory snapshot viewed 2026-12-06",
+  "recommendation": "Assess",
+  "scenario": "Public Smithery directory for locating official documentation and ownership of read-only MCP services.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a fixed list of read-only documentation services with direct vendor discovery."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-031-S01",
+        "AI-031-S02"
+      ],
+      "text": "Verify owner, canonical URL and status using first-party documentation for each selected entry [AI-031-S01]. The public directory displays a direct provider URL on this example entry and identifies the proxy shutdown. [AI-031-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-031-S01"
+      ],
+      "text": "Scope covers public registry discovery after the announced managed service shutdown [AI-031-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record date, provenance and current direct URL. Never count former proxy links as usable endpoints."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure time to identify the official provider and the rate of mismatched or outdated pointers."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Distinguish a directory listing from an endorsement and preserve the vendor evidence for reviewers."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Independently verify service owners. Keep credentials and installation outside the evaluation."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Central discovery may save research time. Stale and third-party listings can mislead readers."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess Smithery as a public discovery directory. The managed proxy and identity service are excluded. Verify issuer ownership and portability of pointers before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-031",
+  "version": "1.0.0"
+}
