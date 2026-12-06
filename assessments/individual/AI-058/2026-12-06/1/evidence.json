@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The public product site describes guided drafting and editing of pitch decks."
+    ],
+    "grade": "G5",
+    "id": "AI-058-S01",
+    "independence": "Provider",
+    "issuer": "Beemer",
+    "limitations": "The site does not establish operational availability, fidelity or an editable export path.",
+    "title": "Beemer product site",
+    "url": "https://www.beemerdocs.com/",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Current provider documentation describes editable hosted slides and PDF export."
+    ],
+    "grade": "G3",
+    "id": "AI-058-S02",
+    "independence": "Provider",
+    "issuer": "Beemer",
+    "limitations": "Current editable exports to PowerPoint or Google Slides were not established and are excluded from scope.",
+    "title": "Current Beemer deck and export options",
+    "url": "https://www.beemerdocs.com/pricing/",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

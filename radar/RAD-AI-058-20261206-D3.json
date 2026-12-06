@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-058-20261206-D3",
+  "blockers": [
+    "Confirm current service access and approve a fictional founder brief and reference deck.",
+    "Require factual fidelity and compare correction time. Verify all material text and charts in the static PDF.",
+    "Verify privacy and sharing defaults and terms before any test. Keep confidential financing and personal data outside scope.",
+    "Open the PDF offline and retain the source facts and assets so the standard editor remains a fallback."
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-058-20261206-D3",
+  "next_review": "2027-03-06",
+  "rationale": "Assess drafting and editing a fictional hosted pitch deck and retaining a static PDF. Verify fidelity, correction effort, account controls and an independent archive before Trial.",
+  "review_trigger": "Review after a material export, account or access change, or on controlled PDF results.",
+  "ring": "Assess",
+  "tool_id": "AI-058"
+}

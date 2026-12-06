@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-058-CR-1",
+    "AI-058-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess drafting and editing a fictional hosted pitch deck and retaining a static PDF. Verify fidelity, correction effort, account controls and an independent archive before Trial.",
+  "deployment": "Hosted slide drafting",
+  "edition": "Hosted deck editor and static PDF export",
+  "evidence_ids": [
+    "AI-058-S01",
+    "AI-058-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-058-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use a fictional founder brief and static archive only. Keep real financing, live fundraising and editable offline handoff outside scope. Verify entitlement, fidelity, rights and sharing before Trial."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and package unverified",
+  "recommendation": "Assess",
+  "scenario": "A fictional hosted pitch draft with static PDF archive.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare against the existing investor-deck template with an identical brief and fixed slide requirements."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-058-S02"
+      ],
+      "text": "Check that required text and charts survive in the documented static PDF export [AI-058-S02]. Current provider documentation describes editable hosted slides and PDF export. [AI-058-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-058-S01",
+        "AI-058-S02"
+      ],
+      "text": "Use a fictional founder brief to draft and edit inside the hosted service. Retain the static PDF and source facts separately [AI-058-S01, AI-058-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Confirm current onboarding, support and export eligibility before any controlled activity."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure correction time in the hosted editor and verify the resulting PDF against the corrected content."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Review invented numbers, implied endorsements and misleading visuals against the approved brief."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic facts only. Verify sharing defaults, output rights and the handling of prompts and uploaded assets."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "A prescribed layout can speed drafting. Unknown access and limited public support evidence reduce decision confidence."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess drafting and editing a fictional hosted pitch deck and retaining a static PDF. Verify fidelity, correction effort, account controls and an independent archive before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-058",
+  "version": "1.0.0"
+}
