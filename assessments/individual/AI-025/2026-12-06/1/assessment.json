@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-025-CR-1",
+    "AI-025-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D06. Trial needs control of persistent writes and measured operating value.",
+  "deployment": "Hosted orchestration of one unattended test robot",
+  "edition": "Automation Cloud Orchestrator candidate",
+  "evidence_ids": [
+    "AI-025-S01",
+    "AI-025-S02"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-025-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Documented robot settings do not establish least privilege, retry safety or audit completeness in an actual tenant."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Robot and runtime versions unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope is one unattended robot in an isolated Automation Cloud folder [AI-025-S01, AI-025-S02].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Use a manual checklist and reconciliation script as references for elapsed time, exception handling and output correctness."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-025-S01"
+      ],
+      "text": "Orchestrator coordinates robot identity, runtime and job assets. Use synthetic data with a disposable target [AI-025-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-025-S01",
+        "AI-025-S02"
+      ],
+      "text": "Scope is one unattended robot in an isolated Automation Cloud folder [AI-025-S01, AI-025-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Pin the robot and activity package versions and confirm support and entitlement."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure job pickup, execution and operator recovery. Check interruption and deduplication scenarios."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Route mismatches to human review with no downstream decision or real transaction."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-025-S02"
+      ],
+      "text": "Validate robot and operator separation, credential scope and audit visibility [AI-025-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Central job tracking can support operation. Runtime capacity and process maintenance can offset time savings."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D06. Trial needs control of persistent writes and measured operating value."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-025",
+  "version": "1.0.0"
+}

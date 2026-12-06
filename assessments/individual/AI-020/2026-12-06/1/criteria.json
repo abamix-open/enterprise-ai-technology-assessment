@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-020-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-020-S01"
+    ],
+    "id": "AI-020-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "W&B Artifacts versions run inputs and outputs, and W&B runs can record metrics and metadata.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-020-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-020-CR-2",
+    "indicator": "Correct lineage links, export hash matches and operator minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

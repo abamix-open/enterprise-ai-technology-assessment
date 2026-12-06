@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-014-20261206-D2",
+  "blockers": [
+    "Approve a short training fixture with an independently timed transcript and a manual reference workflow.",
+    "Set timing, term accuracy and correction-effort criteria. Test before and after a video edit.",
+    "Verify viewer and editor scope, download permissions and deletion in the test tenant.",
+    "Recover the approved caption file and verify timing in a second player. Document fallback to manual captioning."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-014-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D07. Trial depends on correction efficiency, accessible playback and caption portability.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-014"
+}

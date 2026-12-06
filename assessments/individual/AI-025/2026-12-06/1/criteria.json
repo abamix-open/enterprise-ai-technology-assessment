@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-025-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-025-S01"
+    ],
+    "id": "AI-025-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "UiPath documents orchestration with folder-scoped machine templates, robot identities and a licensed runtime.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-025-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-025-CR-2",
+    "indicator": "Unresolved exceptions, duplicate outputs and operator minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

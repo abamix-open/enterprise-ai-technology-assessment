@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "UiPath documents orchestration with folder-scoped machine templates, robot identities and a licensed runtime."
+    ],
+    "grade": "G3",
+    "id": "AI-025-S01",
+    "independence": "Provider",
+    "issuer": "UiPath",
+    "limitations": "Tenant entitlement, performance and local security setup remain unverified.",
+    "title": "How is unattended automation performed",
+    "url": "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/how-is-unattended-automation-performed",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "UiPath documents robot resource and account management through modern folders."
+    ],
+    "grade": "G3",
+    "id": "AI-025-S02",
+    "independence": "Provider",
+    "issuer": "UiPath",
+    "limitations": "Folder configuration alone does not establish target-system access boundaries.",
+    "title": "Managing robots in modern folders",
+    "url": "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/managing-robots-modern-folders",
+    "version_or_date": "Not recorded"
+  }
+]

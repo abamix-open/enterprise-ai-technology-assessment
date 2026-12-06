@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Panopto documents applying automatic captions to videos in its editor."
+    ],
+    "grade": "G3",
+    "id": "AI-014-S01",
+    "independence": "Provider",
+    "issuer": "Panopto",
+    "limitations": "Language and site settings affect behavior. Accuracy is unverified.",
+    "title": "Add automatic speech recognition captions",
+    "url": "https://support.panopto.com/s/article/ASR-Generated-Captions",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The editor supports text corrections and highlights some low-confidence ASR words."
+    ],
+    "grade": "G3",
+    "id": "AI-014-S02",
+    "independence": "Provider",
+    "issuer": "Panopto",
+    "limitations": "Editing support does not establish completeness or accessibility of final captions.",
+    "title": "Edit captions and audio descriptions",
+    "url": "https://support.panopto.com/s/article/How-to-Edit-or-Delete-Captions",
+    "version_or_date": "Not recorded"
+  }
+]

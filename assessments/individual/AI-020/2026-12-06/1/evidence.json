@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "W&B Artifacts versions run inputs and outputs, and W&B runs can record metrics and metadata."
+    ],
+    "grade": "G3",
+    "id": "AI-020-S01",
+    "independence": "Provider",
+    "issuer": "CoreWeave",
+    "limitations": "Product documentation provides examples without tenant-specific operating or migration measurements.",
+    "title": "Artifacts overview",
+    "url": "https://docs.coreweave.com/products/wandb/artifacts",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes SDK run creation and offline metrics capture for later synchronization."
+    ],
+    "grade": "G3",
+    "id": "AI-020-S02",
+    "independence": "Provider",
+    "issuer": "Weights & Biases",
+    "limitations": "The documented default and offline behavior need confirmation for the selected SDK and endpoint.",
+    "title": "Support for W&B Models",
+    "url": "https://docs.wandb.ai/support",
+    "version_or_date": "Not recorded"
+  }
+]

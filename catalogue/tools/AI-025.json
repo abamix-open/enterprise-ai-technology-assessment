@@ -1,0 +1,13 @@
+{
+  "aliases": [],
+  "category_ids": [
+    "D06"
+  ],
+  "id": "AI-025",
+  "lifecycle": "unknown",
+  "name": "UiPath",
+  "url": "https://docs.uipath.com/orchestrator/automation-cloud/latest/user-guide/how-is-unattended-automation-performed",
+  "url_checked_on": "2026-12-06",
+  "url_status": "verified",
+  "vendor": "UiPath"
+}

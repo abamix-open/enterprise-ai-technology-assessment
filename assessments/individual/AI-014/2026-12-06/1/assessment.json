@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-014-CR-1",
+    "AI-014-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D07. Trial depends on correction efficiency, accessible playback and caption portability.",
+  "deployment": "Hosted captioning and human review",
+  "edition": "Automatic captioning candidate",
+  "evidence_ids": [
+    "AI-014-S01",
+    "AI-014-S02"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-014-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "The documented workflow does not establish language accuracy, timing, export portability, accessibility conformance or authorized access in the intended environment."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Tenant and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope covers one training video, one caption language and human review [AI-014-S01, AI-014-S02].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare automatic-plus-reviewed captions with a manual caption file authored from the same script and timing references."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-014-S01",
+        "AI-014-S02"
+      ],
+      "text": "Generate captions, correct critical terms and verify playback in the intended learner view [AI-014-S01, AI-014-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-014-S01",
+        "AI-014-S02"
+      ],
+      "text": "Scope covers one training video, one caption language and human review [AI-014-S01, AI-014-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record tenant settings, caption language and receiving player. Confirm available export options before testing."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure words missing or incorrect and cue timing errors. Include an edited segment and a quiet sentence."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check learner navigation and speaker identification. Review captions manually, including meaningful non-speech cues."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use a rights-cleared synthetic recording. Verify creator and learner roles, download visibility and retention before handling real recordings."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Automatic drafts can reduce transcription work. Timing and recognition errors can still make the result hard to follow."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D07. Trial depends on correction efficiency, accessible playback and caption portability."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-014",
+  "version": "1.0.0"
+}

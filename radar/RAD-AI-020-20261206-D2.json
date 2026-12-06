@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-020-20261206-D2",
+  "blockers": [
+    "Approve synthetic configurations, runs, artifacts and a reference MLflow workflow.",
+    "Set required lineage and effort thresholds. Verify metrics, artifact versions and run restart behavior.",
+    "Verify tenant roles, outbound endpoints and retention for artifacts and metadata using synthetic material.",
+    "Export run metadata and artifact bytes, verify digests, and regenerate the lineage record outside W&B."
+  ],
+  "category_id": "D03",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-020-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D03 pending parity, control and portability evidence against the local MLflow reference.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-020"
+}

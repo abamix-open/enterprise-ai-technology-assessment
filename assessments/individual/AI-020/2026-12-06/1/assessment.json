@@ -1,0 +1,74 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-020-CR-1",
+    "AI-020-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D03 pending parity, control and portability evidence against the local MLflow reference.",
+  "deployment": "Hosted experiment tracking and artifacts",
+  "edition": "Managed W&B Models candidate",
+  "evidence_ids": [
+    "AI-020-S01",
+    "AI-020-S02"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-020-20261206-D2",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Documented artifact lineage does not establish recovery, export completeness, isolation or retention for an actual tenant."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "SDK and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Scope covers managed W&B Models runs and Artifacts. Weave and hosting alternatives are separate decisions [AI-020-S01, AI-020-S02].",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Repeat the Phase 4 MLflow-style reference with identical synthetic runs. Compare traceable lineage, setup effort and recovery."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-020-S01"
+      ],
+      "text": "Log parameters and metrics, version synthetic inputs and outputs, and resolve a recorded model back to its dataset [AI-020-S01]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-020-S01",
+        "AI-020-S02"
+      ],
+      "text": "Scope covers managed W&B Models runs and Artifacts. Weave and hosting alternatives are separate decisions [AI-020-S01, AI-020-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Pin SDK and selected tenant features. Verify quota, documented limits and support for the intended plan."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Exercise transient disconnection, resumed logging and artifact verification. Record duplicates and unexpected loss."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Tracking supports an audit trail. The workflow must separately preserve subgroup measures, test-set definitions and reviewer conclusions."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-020-S02"
+      ],
+      "text": "Measure outbound traffic and identity boundaries. Exclude customer content and secrets from metrics, files and configuration [AI-020-S02]."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Managed tooling can reduce infrastructure work. SDK and hosted artifact dependencies can raise exit cost."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D03 pending parity, control and portability evidence against the local MLflow reference."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-020",
+  "version": "1.0.0"
+}

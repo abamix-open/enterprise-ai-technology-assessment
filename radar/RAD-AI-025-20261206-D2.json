@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-025-20261206-D2",
+  "blockers": [
+    "Approve a disposable test folder, a synthetic reconciliation fixture and a human exception owner.",
+    "Set correctness and operator-effort tolerances. Compare against the manual checklist and reference script.",
+    "Verify least privilege, credential rotation and auditable job actions in the authorized test setup.",
+    "Demonstrate that interrupting or retrying a job creates no duplicate output and operators can restore the reference procedure."
+  ],
+  "category_id": "D06",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-025-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D06. Trial needs control of persistent writes and measured operating value.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-025"
+}
