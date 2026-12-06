@@ -1,0 +1,72 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-001-CR-1",
+    "AI-001-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess short animations of fictional product illustrations. Verify expected content, export and authorized usage before Trial.",
+  "deployment": "Hosted video generation",
+  "edition": "Image-to-video workflow, plan unverified",
+  "evidence_ids": [
+    "AI-001-S01",
+    "AI-001-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-001-20261206-D3",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Use synthetic product illustrations only. Exclude real people, third-party work and commercial reuse. Actual model, asset rights, metadata, fidelity and export remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Image-to-video animation of a fictional product illustration with no people or third-party assets.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare a controlled camera movement with an equivalent keyframe animation using the same synthetic frame."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-001-S01",
+        "AI-001-S02"
+      ],
+      "text": "Inspect key frames for label, colour and shape preservation. Check the export in the standard video editor [AI-001-S01]. The provider describes an image-to-video workflow with a photo or illustration and a motion prompt. [AI-001-S02]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-001-S01"
+      ],
+      "text": "Scope covers one short image-to-video clip and offline viewing [AI-001-S01]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Record interface, model, plan and output settings at the time of any test."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Measure artifact frequency, time to accepted render and export compatibility."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Disclose synthetic visuals where required and reject misleading depictions. Provide a motion-free alternative."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Use synthetic, rights-cleared artwork only. Verify usage rights and storage before actual projects."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Automatic motion may reduce editing. Generated content can introduce misleading product features."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess short animations of fictional product illustrations. Verify expected content, export and authorized usage before Trial."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-001",
+  "version": "1.0.0"
+}

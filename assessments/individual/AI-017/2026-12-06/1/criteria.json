@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-017-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-017-S01",
+      "AI-017-S03"
+    ],
+    "id": "AI-017-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "Integration-partner documentation describes a setup using Kore.ai Voice Gateway and separate transfer and timeout settings.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-017-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-017-CR-2",
+    "indicator": "Wrong routes, incomplete transfers and time to human response",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and seconds",
+    "value": "Decision readiness"
+  }
+]

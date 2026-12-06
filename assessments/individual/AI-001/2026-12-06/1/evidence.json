@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The interface describes image and prompt inputs, generation and video download."
+    ],
+    "grade": "G3",
+    "id": "AI-001-S01",
+    "independence": "Provider",
+    "issuer": "DeeVid AI",
+    "limitations": "Fidelity to the supplied frame and export specifications remain unverified.",
+    "title": "DeeVid image-to-video interface",
+    "url": "https://app.deevid.ai/image-to-video",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The provider describes an image-to-video workflow with a photo or illustration and a motion prompt."
+    ],
+    "grade": "G3",
+    "id": "AI-001-S02",
+    "independence": "Provider",
+    "issuer": "DeeVid AI",
+    "limitations": "Model choice, download terms, fidelity and export characteristics require verification.",
+    "title": "DeeVid image-to-video workflow",
+    "url": "https://deevid.ai/app/landing/ai-video-generator",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

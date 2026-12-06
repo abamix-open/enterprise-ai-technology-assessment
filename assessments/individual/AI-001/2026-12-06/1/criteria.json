@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-001-20261206-D3",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-001-S01",
+      "AI-001-S02"
+    ],
+    "id": "AI-001-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The provider describes an image-to-video workflow with a photo or illustration and a motion prompt.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-001-20261206-D3",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-001-CR-2",
+    "indicator": "Unexpected feature changes, usable clips and editing minutes",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]

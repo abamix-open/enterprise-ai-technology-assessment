@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Kore.ai documents voice channel transfer and describes context transfer to supported receiving systems."
+    ],
+    "grade": "G3",
+    "id": "AI-017-S01",
+    "independence": "Provider",
+    "issuer": "Kore.ai",
+    "limitations": "Release notes do not establish feature coverage for the chosen edition or integration.",
+    "title": "Kore.ai agent platform release notes",
+    "url": "https://github.com/Koredotcom/docs-v2/blob/main/agent-platform/release-notes/recent-updates.mdx",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The architecture guide describes conditional dialog handoff to a live agent."
+    ],
+    "grade": "G3",
+    "id": "AI-017-S02",
+    "independence": "Provider",
+    "issuer": "Kore.ai",
+    "limitations": "Historical provider documentation. Confirm current product and integration boundaries.",
+    "title": "Virtual Assistant Platform Architecture",
+    "url": "https://catalogartifact.azureedge.net/publicartifacts/koredotai.xo_platform_public-e46cb44d-73bb-4030-8b55-c212e191b501/Artifacts/Documents/Kore.ai_Virtual_Assistant_Platform_Architecture.pdf#page=12",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Integration-partner documentation describes a setup using Kore.ai Voice Gateway and separate transfer and timeout settings."
+    ],
+    "grade": "G3",
+    "id": "AI-017-S03",
+    "independence": "Provider",
+    "issuer": "Zoom",
+    "limitations": "Applies to the documented Zoom integration. Tenancy, edition, effective controls and actual transfer results remain unverified.",
+    "title": "Kore.ai Virtual Assistant connector",
+    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057638",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]
