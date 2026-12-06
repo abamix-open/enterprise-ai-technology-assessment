@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-037-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-037-S01"
+    ],
+    "id": "AI-037-CR-1",
+    "indicator": "PPTX handoff",
+    "observation": "The provider documents a PowerPoint export path.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-037-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-037-CR-2",
+    "indicator": "Approved-deck effort",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "minutes per accepted deck and material factual corrections",
+    "value": "Decision readiness"
+  }
+]

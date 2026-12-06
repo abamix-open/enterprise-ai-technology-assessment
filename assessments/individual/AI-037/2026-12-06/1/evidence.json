@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents PowerPoint and PDF export, watermark behavior and export settings."
+    ],
+    "grade": "G3",
+    "id": "AI-037-S01",
+    "independence": "Provider",
+    "issuer": "Gamma",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Export options",
+    "url": "https://help.gamma.app/en/articles/8022861-what-s-the-easiest-way-to-export-my-gamma",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes Business and Enterprise defaults for workspace training exclusion."
+    ],
+    "grade": "G3",
+    "id": "AI-037-S02",
+    "independence": "Provider",
+    "issuer": "Gamma",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Training data controls",
+    "url": "https://help.gamma.app/en/articles/12281928-does-gamma-use-my-content-to-train-its-ai-features",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes collaboration and how workspace sharing defaults can affect access."
+    ],
+    "grade": "G3",
+    "id": "AI-037-S03",
+    "independence": "Provider",
+    "issuer": "Gamma",
+    "limitations": "Rolling provider documentation. No tenant-specific or measured result.",
+    "title": "Workspace collaboration and sharing",
+    "url": "https://help.gamma.app/en/articles/11047226-how-do-collaboration-and-sharing-settings-work-in-gamma",
+    "version_or_date": "Not recorded"
+  }
+]

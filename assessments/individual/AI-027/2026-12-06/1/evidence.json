@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes supported Docker installation path."
+    ],
+    "grade": "G3",
+    "id": "AI-027-S01",
+    "independence": "Provider",
+    "issuer": "Mintplex Labs",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "AnythingLLM Docker installation",
+    "url": "https://docs.anythingllm.com/installation-docker/overview",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents Docker multi-user mode and per-user permissions."
+    ],
+    "grade": "G3",
+    "id": "AI-027-S02",
+    "independence": "Provider",
+    "issuer": "Mintplex Labs",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Security and access",
+    "url": "https://github.com/Mintplex-Labs/anythingllm-docs/blob/main/pages/features/security-and-access.mdx",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes container persistence plus local model and vector storage options."
+    ],
+    "grade": "G3",
+    "id": "AI-027-S03",
+    "independence": "Provider",
+    "issuer": "Mintplex Labs",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Docker usage guide",
+    "url": "https://github.com/Mintplex-Labs/anything-llm/blob/master/docker/HOW_TO_USE_DOCKER.md?plain=1",
+    "version_or_date": "Not recorded"
+  }
+]

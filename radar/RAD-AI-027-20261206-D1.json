@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-027-20261206-D1",
+  "blockers": [
+    "Approve matched baseline, acceptance metrics and bounded scenario",
+    "Exercise isolated role separation and citation behavior",
+    "Verify storage, egress, retention and corpus rights",
+    "Exercise restore and saved-content cleanup with manual fallback"
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-027-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence for further investigation. Pin the deployment and components, confirm rights and role controls, then run isolated synthetic workspace and restore tests. Review on image, model, storage or permission changes.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-027"
+}

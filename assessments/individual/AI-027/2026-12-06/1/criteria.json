@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-027-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-027-S01",
+      "AI-027-S02"
+    ],
+    "id": "AI-027-CR-1",
+    "indicator": "Documented multi-user configuration",
+    "observation": "Docker documentation describes per-user permissions",
+    "status": "pass",
+    "threshold": "Documentary fit for further screening",
+    "unit": "role controls",
+    "value": "Integration"
+  },
+  {
+    "assessment_id": "AS-AI-027-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-027-CR-2",
+    "indicator": "Retrieval and isolation",
+    "observation": "No test performed",
+    "status": "unknown",
+    "threshold": "Unapproved; define against matched baseline",
+    "unit": "correct cited-answer rate and zero cross-workspace exposures",
+    "value": "Operational value"
+  }
+]

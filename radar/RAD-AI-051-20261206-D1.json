@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-051-20261206-D1",
+  "blockers": [
+    "Approve matched baseline, acceptance metrics and bounded scenario",
+    "Exercise matching citations for authorized pages and denial cases",
+    "Verify selected model retention, permissions and synthetic-only scope",
+    "Exercise permission changes, manual search fallback and cleanup"
+  ],
+  "category_id": "D04",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-051-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence for further investigation. Confirm tenant entitlement and model/retention settings, then run controlled synthetic citation and role-boundary tests. Review when authorized tenant or control evidence becomes available.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-051"
+}

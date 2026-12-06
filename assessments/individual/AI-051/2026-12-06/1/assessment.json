@@ -1,0 +1,84 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-051-CR-1",
+    "AI-051-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence for further investigation. Confirm tenant entitlement and model/retention settings, then run controlled synthetic citation and role-boundary tests. Review when authorized tenant or control evidence becomes available.",
+  "deployment": "Hosted Enterprise Search",
+  "edition": "Enterprise workspace candidate",
+  "evidence_ids": [
+    "AI-051-S01",
+    "AI-051-S02",
+    "AI-051-S03"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-051-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Provider describes citations and scoped search. Citation quality, permission enforcement after changes, connector deletion and model-specific retention remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Model and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Assess Notion AI Enterprise Search within a candidate Enterprise tenant. Business and Enterprise availability is documented. Exact tenant, processing geography, selected model and procurement terms remain unknown. The broader Notion workspace is outside this assessment decision. [AI-051-S01]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare existing workspace search and manual reading against natural-language search over the same synthetic pages. Measure citation-supported answers and active retrieval time. Knowledge owner sets acceptable evidence quality, workspace admins own access settings, Security/Privacy owns processing controls, and readers assess clarity. Procurement confirms edition and cost."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-051-S01"
+      ],
+      "text": "Documentation describes source constraints and linked sources for answers grounded in workspace or connected content. Model choice may change source availability. Freeze a workspace-only configuration, validate explicit citations and retain a manual search baseline. [AI-051-S01]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-051-S01"
+      ],
+      "text": "Assess Notion AI Enterprise Search within a candidate Enterprise tenant. Business and Enterprise availability is documented. Exact tenant, processing geography, selected model and procurement terms remain unknown. The broader Notion workspace is outside this assessment decision. [AI-051-S01]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-051-S01"
+      ],
+      "text": "Maturity is U for the proposed tenant and process. A plan-scoped feature is documented; selected model behavior, support and operational change process remain unverified. [AI-051-S01]"
+    },
+    "production_readiness": {
+      "evidence_ids": [
+        "AI-051-S01",
+        "AI-051-S02",
+        "AI-051-S03"
+      ],
+      "text": "Run a synthetic two-role scenario: authorized query, inaccessible page, changed permission and expected abstention. Compare citations with approved pages and test index freshness and recovery to manual search. Assess plan and admin effort without assuming a rate. No tenant test performed. [AI-051-S01, AI-051-S02, AI-051-S03]"
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Test citation readability, German-language response quality and abstention on missing or conflicting sources. Exclude employee assessment or automated policy decisions. Make content owners responsible for outdated and contradictory sources."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-051-S02",
+        "AI-051-S03"
+      ],
+      "text": "Provider describes permission enforcement and says retention varies by model even for Enterprise. Confirm exact model, terms, regions, subprocessors, settings, logging and deletion. Keep connectors disabled in this scope and separately review grants, retention and data flows before expansion. Verify rights and lawful basis before real data. [AI-051-S02, AI-051-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-051-S01",
+        "AI-051-S02"
+      ],
+      "text": "Strength: integrated search over workspace content. Weakness: dependent on page quality, permissions and model configuration. Opportunity: faster orientation for employees. Threat: stale or incomplete pages can yield misleading summarized answers. [AI-051-S01, AI-051-S02]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence for further investigation. Confirm tenant entitlement and model/retention settings, then run controlled synthetic citation and role-boundary tests. Review when authorized tenant or control evidence becomes available."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-051",
+  "version": "1.0.0"
+}

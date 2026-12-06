@@ -1,0 +1,44 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Documents plan availability, scoped search, cited answers and model selection."
+    ],
+    "grade": "G3",
+    "id": "AI-051-S01",
+    "independence": "Provider",
+    "issuer": "Notion",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Enterprise Search",
+    "url": "https://www.notion.com/help/enterprise-search",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes model-specific retention, default training treatment and permission claims."
+    ],
+    "grade": "G3",
+    "id": "AI-051-S02",
+    "independence": "Provider",
+    "issuer": "Notion",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Notion AI security and privacy practices",
+    "url": "https://www.notion.com/en-gb/help/notion-ai-security-practices",
+    "version_or_date": "Not recorded"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Describes connector indexing and disconnection behavior with connector-specific limitations."
+    ],
+    "grade": "G3",
+    "id": "AI-051-S03",
+    "independence": "Provider",
+    "issuer": "Notion",
+    "limitations": "Documentary evidence only. No account or environment verification.",
+    "title": "Notion AI connectors",
+    "url": "https://www.notion.com/help/category/notion-ai-connectors",
+    "version_or_date": "Not recorded"
+  }
+]

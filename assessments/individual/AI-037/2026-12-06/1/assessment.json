@@ -1,0 +1,83 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-037-CR-1",
+    "AI-037-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence. Require an approved synthetic workspace and proof of fact preservation, access boundaries, export quality and fallback before a bounded Trial. Review on entitlement or test evidence.",
+  "deployment": "Hosted drafting and export",
+  "edition": "Business workspace candidate",
+  "evidence_ids": [
+    "AI-037-S01",
+    "AI-037-S02",
+    "AI-037-S03"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-037-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Training exclusion is a provider-described plan setting. It does not establish retention, access restrictions, export fidelity or asset rights."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Build unverified",
+  "recommendation": "Assess",
+  "scenario": "Evaluate Business workspace as a candidate SaaS configuration, with actual entitlement, build and regions unknown. Scope is draft generation and export. Hosted link sharing, integrations and image generation are excluded. [AI-037-S01, AI-037-S02, AI-037-S03]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare with manual PowerPoint authoring from the same constrained outline and source fact sheet. Measure factual corrections and author/editor minutes per approved deck. Communications owns brand and claims, design and IT own export fidelity, Privacy owns workspace processing, Finance checks plan costs, and editors and readers judge usability."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-037-S01"
+      ],
+      "text": "Provider documents PPTX and PDF export, with specific presentation and table settings. Verify typography, editable tables, charts and notes in the installed PowerPoint client before relying on format compatibility. [AI-037-S01]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-037-S01",
+        "AI-037-S02",
+        "AI-037-S03"
+      ],
+      "text": "Evaluate Business workspace as a candidate SaaS configuration, with actual entitlement, build and regions unknown. Scope is draft generation and export. Hosted link sharing, integrations and image generation are excluded. [AI-037-S01, AI-037-S02, AI-037-S03]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-037-S01",
+        "AI-037-S02"
+      ],
+      "text": "Workflow maturity is U. Current help documentation establishes a published feature, while exact generation model, support commitments, version continuity and reproducibility remain unknown. [AI-037-S01, AI-037-S02]"
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Freeze deck rubric and fact sheet. Capture generated draft, corrections, approval time and exported file. Compare against the manual deck at equal quality. Test disabled links and manual rebuild. No controlled run, throughput or pricing estimate."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Check factual citations, misleading visuals, alt text and reading order. Keep external publication and consequential statements under human approval. Note whether generated text systematically omits constraints from the source brief."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-037-S02",
+        "AI-037-S03"
+      ],
+      "text": "Vendor describes training exclusion for the scoped plans and warns that workspace defaults affect access. Confirm terms, provider regions, subprocessors, retention, deletion and training scope for the exact workspace. Establish lawful basis and content rights before any real input. [AI-037-S02, AI-037-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-037-S01",
+        "AI-037-S03"
+      ],
+      "text": "Strength: documented export supports handoff. Weakness: generated layout changes can obscure edits or weaken source traceability. Opportunity: rapid internal framing of decks. Threat: reviewer misses fabricated claims or sharing defaults expose drafts. [AI-037-S01, AI-037-S03]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence. Require an approved synthetic workspace and proof of fact preservation, access boundaries, export quality and fallback before a bounded Trial. Review on entitlement or test evidence."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-037",
+  "version": "1.0.0"
+}

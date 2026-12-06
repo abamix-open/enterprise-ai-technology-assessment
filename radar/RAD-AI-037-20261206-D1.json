@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-037-20261206-D1",
+  "blockers": [
+    "Freeze identical source facts, brand rules and baseline",
+    "Test controlled draft generation and editable PPTX fidelity",
+    "Confirm workspace sharing, model data and retention settings",
+    "Verify manual reconstruction and cleanup"
+  ],
+  "category_id": "D10",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-037-20261206-D1",
+  "next_review": "2027-03-06",
+  "rationale": "Assess, medium confidence. Require an approved synthetic workspace and proof of fact preservation, access boundaries, export quality and fallback before a bounded Trial. Review on entitlement or test evidence.",
+  "review_trigger": "Review on new evidence or material product change.",
+  "ring": "Assess",
+  "tool_id": "AI-037"
+}

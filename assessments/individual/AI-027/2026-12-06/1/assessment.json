@@ -1,0 +1,85 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-027-CR-1",
+    "AI-027-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess, medium confidence for further investigation. Pin the deployment and components, confirm rights and role controls, then run isolated synthetic workspace and restore tests. Review on image, model, storage or permission changes.",
+  "deployment": "Self-hosted Docker evaluation",
+  "edition": "Docker multi-user candidate",
+  "evidence_ids": [
+    "AI-027-S01",
+    "AI-027-S02",
+    "AI-027-S03"
+  ],
+  "geography": "Operating geography unverified",
+  "id": "AS-AI-027-20261206-D1",
+  "limitations": [
+    "Desk assessment based on provider documentation. No runtime, tenant or operating outcome was tested.",
+    "Role definitions describe the Docker configuration. Effective role isolation, hosted model traffic and restoration remain unverified."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Image and build unverified",
+  "recommendation": "Assess",
+  "scenario": "Assess Mintplex Labs AnythingLLM in candidate self-hosted Docker multi-user mode. Scope excludes hosted editions and external agents. Installed image, component licenses, model terms and operating geography must be verified before deployment. [AI-027-S01, AI-027-S02, AI-027-S03]",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare an authorized synthetic corpus against shared file search with manual citation. Measure correct attributable answers, refusals where evidence is absent, time to answer and operator effort. Knowledge owner resolves convenience versus segregation; platform operations owns backups, Security owns role isolation, and document owners and readers validate rights and usability."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-027-S01",
+        "AI-027-S02",
+        "AI-027-S03"
+      ],
+      "text": "Provider documents Docker deployment, per-user permissions and local model/vector storage options. Validate chosen provider, embedding and persistence settings. Separate document retrieval from tool or agent execution. [AI-027-S01, AI-027-S02, AI-027-S03]"
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-027-S01",
+        "AI-027-S02",
+        "AI-027-S03"
+      ],
+      "text": "Assess Mintplex Labs AnythingLLM in candidate self-hosted Docker multi-user mode. Scope excludes hosted editions and external agents. Installed image, component licenses, model terms and operating geography must be verified before deployment. [AI-027-S01, AI-027-S02, AI-027-S03]"
+    },
+    "maturity": {
+      "evidence_ids": [
+        "AI-027-S01",
+        "AI-027-S03"
+      ],
+      "text": "Target maturity remains U. Docker support is documented, but pinned image lifecycle, upgrade behavior, support expectations and compatibility across selected inference/storage components remain unverified. [AI-027-S01, AI-027-S03]"
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Test ingest, citation coverage, upload limits, concurrency, backup/restore, delete-to-reindex behavior and fallback manual lookup. Measure operational cost by compute, storage, backup and administrator effort. No deployment or runtime measurements performed."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Test unsupported-question abstention and citation accuracy. Compare performance across in-scope languages and document layouts. Keep consequential decisions with reviewers and disable agent actions for the scoped assessment."
+    },
+    "security_privacy": {
+      "evidence_ids": [
+        "AI-027-S02",
+        "AI-027-S03"
+      ],
+      "text": "Map documents, embeddings, prompts, model output and backups. Verify network egress, storage encryption, backup scope, auditability, workspace role boundaries and deletion across derived stores. Local configuration is an option, not proof of isolation. Resolve rights and lawful basis before using client data. [AI-027-S02, AI-027-S03]"
+    },
+    "swot": {
+      "evidence_ids": [
+        "AI-027-S02",
+        "AI-027-S03"
+      ],
+      "text": "Strength: configurable self-hosted architecture. Weakness: more components to operate and version together. Opportunity: bounded Q&A over a team corpus. Threat: incorrect workspace assignments or provider settings could expand the data boundary. [AI-027-S02, AI-027-S03]"
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess, medium confidence for further investigation. Pin the deployment and components, confirm rights and role controls, then run isolated synthetic workspace and restore tests. Review on image, model, storage or permission changes."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-027",
+  "version": "1.0.0"
+}

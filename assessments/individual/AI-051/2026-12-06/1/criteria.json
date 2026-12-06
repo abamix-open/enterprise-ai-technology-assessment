@@ -1,0 +1,29 @@
+[
+  {
+    "assessment_id": "AS-AI-051-20261206-D1",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-051-S01",
+      "AI-051-S02"
+    ],
+    "id": "AI-051-CR-1",
+    "indicator": "Documented workspace-only search",
+    "observation": "Provider documents search scopes and citations for supported workspace answers",
+    "status": "pass",
+    "threshold": "Documentary fit for further screening",
+    "unit": "search-source option",
+    "value": "Integration"
+  },
+  {
+    "assessment_id": "AS-AI-051-20261206-D1",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-051-CR-2",
+    "indicator": "Tenant evidence fidelity",
+    "observation": "No test performed",
+    "status": "unknown",
+    "threshold": "Unapproved; define against matched baseline",
+    "unit": "correct citations and zero unauthorized disclosures",
+    "value": "Operational value"
+  }
+]
