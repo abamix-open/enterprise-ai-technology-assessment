@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "The web interface generates image variants from text and supports image references."
+    ],
+    "grade": "G3",
+    "id": "AI-065-S01",
+    "independence": "Provider",
+    "issuer": "Adobe",
+    "limitations": "Provider description. Visual quality and rights for a specific output remain unverified.",
+    "title": "Firefly text to image",
+    "url": "https://www.adobe.com/de/products/firefly/features/text-to-image.html",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Adobe distinguishes partner model processing and describes Content Credentials."
+    ],
+    "grade": "G3",
+    "id": "AI-065-S02",
+    "independence": "Provider",
+    "issuer": "Adobe",
+    "limitations": "Verify the model choice, applicable terms and credentials for the selected export path.",
+    "title": "Partner models in Adobe products",
+    "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/non-adobe-models-in-adobe-products.html",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

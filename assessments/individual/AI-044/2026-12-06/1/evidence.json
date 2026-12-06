@@ -1,0 +1,30 @@
+[
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Murf documents custom IPA, alternative spelling and locale controls for supported voices."
+    ],
+    "grade": "G3",
+    "id": "AI-044-S01",
+    "independence": "Provider",
+    "issuer": "Murf AI",
+    "limitations": "Voice-specific support and reusable library entitlement require verification.",
+    "title": "Murf pronunciation controls",
+    "url": "https://help.murf.ai/pronunciation",
+    "version_or_date": "Public documentation, revision unpinned"
+  },
+  {
+    "access_date": "2026-12-06",
+    "claims": [
+      "Murf documents WAV, MP3 and FLAC formats on paid plans with configurable audio quality."
+    ],
+    "grade": "G3",
+    "id": "AI-044-S02",
+    "independence": "Provider",
+    "issuer": "Murf AI",
+    "limitations": "Check the selected plan, settings and compatibility with the production editor.",
+    "title": "Voice export",
+    "url": "https://help.murf.ai/voice-only",
+    "version_or_date": "Public documentation, revision unpinned"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-065-20261206-D2",
+  "blockers": [
+    "Approve prompts, reference asset rights, named Adobe model and a stock-image comparison.",
+    "Set acceptance criteria before execution. Compare usable asset yield, revision time and export quality.",
+    "Verify applicable terms, data handling and approved endpoints. Keep client imagery and personal data outside the test.",
+    "Keep editable approved assets and provenance records in the asset library. Verify the reference workflow remains available."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-065-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D08. Trial depends on evidence of quality, provenance and approved handling.",
+  "review_trigger": "Review on Adobe model, terms or Content Credentials changes, or on controlled illustration and export results.",
+  "ring": "Assess",
+  "tool_id": "AI-065"
+}

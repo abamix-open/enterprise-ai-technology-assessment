@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-044-20261206-D2",
+  "blockers": [
+    "Approve bilingual fictional scripts, a pronunciation glossary and a reference narration workflow.",
+    "Set tolerated term errors and editing effort. Reuse the glossary across revisions and check for regressions.",
+    "Confirm plan options, built-in voice rights and workspace handling. Exclude cloning and real participant voice inputs.",
+    "Import audio into the standard editor and retain scripts and glossary in portable formats. Demonstrate fallback to the reference narration."
+  ],
+  "category_id": "D08",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-044-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D08. Trial depends on repeatable terminology, operating effort and independent audio handoff.",
+  "review_trigger": "Review on changes to the selected voice, pronunciation controls or export options, or on controlled narration results.",
+  "ring": "Assess",
+  "tool_id": "AI-044"
+}

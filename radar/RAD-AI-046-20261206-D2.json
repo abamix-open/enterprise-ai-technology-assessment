@@ -1,0 +1,18 @@
+{
+  "assessment_id": "AS-AI-046-20261206-D2",
+  "blockers": [
+    "Approve a versioned fictional corpus, reference passages, keyword comparator and escalation criteria.",
+    "Set targets for claim support, suitable abstention and update delay. Retest after replacing and removing a source.",
+    "Verify the private workspace and approved source visibility. Stop if a restricted fixture is disclosed.",
+    "Rebuild the reference search from independently held source files and verify that discarded sources no longer influence answers."
+  ],
+  "category_id": "D07",
+  "confidence": "medium",
+  "date": "2026-12-06",
+  "id": "RAD-AI-046-20261206-D2",
+  "next_review": "2027-03-06",
+  "rationale": "Assess in D07. Trial requires evidence of source accuracy and controlled content lifecycle.",
+  "review_trigger": "Review on changes to source management, citation or access settings, or on controlled retrieval and deletion results.",
+  "ring": "Assess",
+  "tool_id": "AI-046"
+}

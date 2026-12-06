@@ -1,0 +1,73 @@
+{
+  "confidence": "medium",
+  "criterion_ids": [
+    "AI-044-CR-1",
+    "AI-044-CR-2"
+  ],
+  "date": "2026-12-06",
+  "decision_basis": "Assess in D08. Trial depends on repeatable terminology, operating effort and independent audio handoff.",
+  "deployment": "Provider-hosted web service",
+  "edition": "Studio with a built-in voice, plan unverified",
+  "evidence_ids": [
+    "AI-044-S01",
+    "AI-044-S02"
+  ],
+  "geography": "Processing and retention locations unverified",
+  "id": "AS-AI-044-20261206-D2",
+  "limitations": [
+    "Desk assessment based on public documentation. The Assess rating supports further investigation. No controlled operating outcome was tested.",
+    "Scope is fictional bilingual narration using a built-in voice. Confirm voice and plan entitlement, usage rights, glossary reuse and compatibility with the receiving editor. Audio export supports editing the rendered file. Editable Studio project transfer remains unverified. Voice cloning and real voice inputs are excluded."
+  ],
+  "methodology_version": "1.0.0",
+  "product_version": "Service build and voice version unverified",
+  "recommendation": "Assess",
+  "scenario": "Murf Studio with a built-in voice for repeatable internal training updates using a synthetic bilingual glossary.",
+  "schema_version": "1.0.0",
+  "sections": {
+    "business_value": {
+      "evidence_ids": [],
+      "text": "Compare human narration and Murf using two short synthetic scripts with reused English and German terminology."
+    },
+    "capabilities": {
+      "evidence_ids": [
+        "AI-044-S01",
+        "AI-044-S02"
+      ],
+      "text": "Check term-level pronunciation changes and suitable audio formats. Record the chosen voice and locale per clip [AI-044-S01, AI-044-S02]."
+    },
+    "general_information": {
+      "evidence_ids": [
+        "AI-044-S01",
+        "AI-044-S02"
+      ],
+      "text": "Scope covers Studio narration using one built-in voice and revised modules [AI-044-S01, AI-044-S02]."
+    },
+    "maturity": {
+      "evidence_ids": [],
+      "text": "Verify available voice versions, pronunciation-library support and WAV options for the intended plan."
+    },
+    "production_readiness": {
+      "evidence_ids": [],
+      "text": "Retest glossary accuracy across two revisions and examine import format, runtime and level consistency."
+    },
+    "responsible_ai": {
+      "evidence_ids": [],
+      "text": "Have bilingual listeners check mispronunciations and unintentional accent shifts. Provide a text alternative."
+    },
+    "security_privacy": {
+      "evidence_ids": [],
+      "text": "Review usage rights for the chosen voice, script processing and project deletion. Keep customer media and identifying material outside scope."
+    },
+    "swot": {
+      "evidence_ids": [],
+      "text": "Reusable term controls could reduce repeat corrections. Entitlement or voice changes could undermine reuse."
+    },
+    "technology_radar": {
+      "evidence_ids": [],
+      "text": "Assess in D08. Trial depends on repeatable terminology, operating effort and independent audio handoff."
+    }
+  },
+  "taxonomy_version": "1.0.0",
+  "tool_id": "AI-044",
+  "version": "1.0.0"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "assessment_id": "AS-AI-065-20261206-D2",
+    "confidence": "medium",
+    "evidence_ids": [
+      "AI-065-S01"
+    ],
+    "id": "AI-065-CR-1",
+    "indicator": "Documented interface for scoped workflow",
+    "observation": "The web interface generates image variants from text and supports image references.",
+    "status": "pass",
+    "threshold": "Supports further screening",
+    "unit": "documented fit",
+    "value": "Capability"
+  },
+  {
+    "assessment_id": "AS-AI-065-20261206-D2",
+    "confidence": "low",
+    "evidence_ids": [],
+    "id": "AI-065-CR-2",
+    "indicator": "Approved images, reviewer minutes and exports retaining provenance",
+    "observation": "No controlled observation",
+    "status": "unknown",
+    "threshold": "Pending owner approval",
+    "unit": "counts and minutes",
+    "value": "Decision readiness"
+  }
+]
